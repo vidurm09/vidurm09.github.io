@@ -4,9 +4,44 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Breathing Guide — THE VIDUR.US</title>
-  <meta name="description" content="Browser breathing pacer placeholder paired with Vidur's ATTiny85 LED-ring breathing guide project." />
+  <meta name="description" content="Interactive 12-LED WS2812B breathing pacer simulator (v3 Lung Bloom vs Original v1) paired with Vidur's ATtiny85 hardware build." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .sim-frame-wrap {
+      border: 1.5px solid var(--rule-strong);
+      background: #0d0c0b;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .sim-frame-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      background: var(--paper-alt);
+      border-bottom: 1px solid var(--rule-strong);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+    }
+
+    .sim-iframe {
+      display: block;
+      width: 100%;
+      height: 780px;
+      border: 0;
+      background: #0d0c0b;
+    }
+
+    @media (max-width: 640px) {
+      .sim-iframe {
+        height: 920px;
+      }
+    }
+  </style>
 </head>
 <body>
   <div class="page">
@@ -22,9 +57,9 @@
         </a>
 
         <div class="masthead-center">
-          <div class="masthead-kicker">Companion Placeholder · breathing_guide</div>
+          <div class="masthead-kicker">v3 Lung Bloom · ATtiny85 + 12-LED Ring</div>
           <div class="masthead-title"><a href="../">THE VIDUR.US</a></div>
-          <div class="masthead-sub">Physiological Sigh &amp; Paced Breathing Visual</div>
+          <div class="masthead-sub">Interactive 12-LED WS2812B Breathing Pacer Simulator</div>
         </div>
 
         <a href="../commute/" class="ear">
@@ -46,124 +81,117 @@
           <a href="./" aria-current="page">Breathe</a>
           <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
         </nav>
-        <span>PLACEHOLDER · SYNCING REPO</span>
+        <span>BREATHING GUIDE V3</span>
       </div>
     </header>
 
     <main>
-      <div class="breathe-stage">
-        <div>
-          <div class="kicker green">Interactive Placeholder · ATTiny85 Companion</div>
-          <h1 class="headline" style="margin-bottom: 6px;">Breathing Guide</h1>
-          <p class="deck" style="margin-bottom: 0; max-width: 520px;">
-            Ready to swap in your updated <span class="mono">vidurm09/breathing_guide</span> repo once it lands.
-          </p>
-        </div>
-
-        <div class="btn-group" role="group" aria-label="Breathing pattern">
-          <button type="button" class="btn mode-btn" data-mode="sigh" aria-pressed="true">Physiological Sigh</button>
-          <button type="button" class="btn mode-btn" data-mode="box" aria-pressed="false">Box (4-4-4-4)</button>
-          <button type="button" class="btn mode-btn" data-mode="478" aria-pressed="false">4-7-8 Calm</button>
-        </div>
-
-        <div class="breathe-ring-wrap">
-          <svg viewBox="0 0 180 180" width="196" height="196" aria-hidden="true">
-            <circle cx="90" cy="90" r="76" fill="none" stroke="#cfc8b8" stroke-width="10" stroke-dasharray="10 6" />
-            <circle id="breathe-circle" cx="90" cy="90" r="56" fill="none" stroke="#14452f" stroke-width="6" class="breathe-ring-circle" />
-          </svg>
-          <div class="breathe-readout">
-            <div id="breathe-phase" style="font-weight: 700; font-size: 16px;">Ready</div>
-            <div id="breathe-timer" class="mono" style="font-size: 12px; color: var(--ink-muted);">Press Start</div>
+      <div class="sim-frame-wrap">
+        <div class="sim-frame-bar">
+          <span><strong>LIVE SIMULATOR</strong> · CYCLIC SIGH · COHERENT · BOX (V3 VS V1)</span>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="./simulator.html" target="_blank" rel="noreferrer" style="color: var(--green); font-weight: 700;">Fullscreen Simulator ↗</a>
+            <a href="https://github.com/vidurm09/breathing_guide" target="_blank" rel="noreferrer">Repo ↗</a>
           </div>
         </div>
-
-        <button id="breathe-toggle" type="button" class="btn primary">Start Pacer</button>
+        <iframe
+          id="breathe-sim-iframe"
+          class="sim-iframe"
+          src="./simulator.html"
+          title="ATtiny85 12-LED Breathing Guide Simulator"
+          loading="eager"
+        ></iframe>
       </div>
+
+      <section class="secondary-grid" style="margin-top: 24px; padding-top: 20px;">
+        <div>
+          <h2 class="section-rule">
+            <span>Modes &amp; Circadian Optics</span>
+            <span>Balban et al. 2023</span>
+          </h2>
+          <ul class="classifieds">
+            <li style="padding-top: 2px;">
+              <div class="classified-head">
+                <span class="classified-title">Cyclic Sighing (Default)</span>
+                <span class="classified-route">2.5–6s in / 5–12s out</span>
+              </div>
+              <p class="classified-desc">Double nasal inhale (steady 220 ms pause + capped 550–850 ms top-off) into a long passive-recoil exhale contracting to a 6 o'clock ember anchor.</p>
+            </li>
+            <li>
+              <div class="classified-head">
+                <span class="classified-title">Coherent &amp; Box Breathing</span>
+                <span class="classified-route">Optional PB1 Button</span>
+              </div>
+              <p class="classified-desc">Smooth 4.5–6.5 s resonance breathing (0.1 Hz HRV sync) or equal 3–6 s box breathing with subtle hold shimmer.</p>
+            </li>
+            <li>
+              <div class="classified-head">
+                <span class="classified-title">Night Warm (B = 0) &amp; 5-Min Standby</span>
+                <span class="classified-route">Zero Blue Light</span>
+              </div>
+              <p class="classified-desc">Strict zero-blue circadian palette + gentle 5:00 fade-out into watchdog low-power sleep (wakes on knob turn).</p>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="section-rule">
+            <span>Hardware &amp; 3D Enclosure</span>
+            <a href="../notes/">Full Build Log →</a>
+          </h2>
+          <ul class="classifieds">
+            <li style="padding-top: 2px;">
+              <a href="https://github.com/vidurm09/breathing_guide/blob/main/sigh.ino" target="_blank" rel="noreferrer">
+                <div class="classified-head">
+                  <span class="classified-title">ATtiny85 Firmware (sigh.ino)</span>
+                  <span class="classified-route">30 FPS Integer FSM ↗</span>
+                </div>
+                <p class="classified-desc">Uses tinyNeoPixel_Static at 8 MHz with EMA pot smoothing, optional PB1 button, and ISP-safe PB3 haptic motor driver.</p>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/vidurm09/breathing_guide/blob/main/enclosure.scad" target="_blank" rel="noreferrer">
+                <div class="classified-head">
+                  <span class="classified-title">White PLA Diffuser &amp; Case</span>
+                  <span class="classified-route">OpenSCAD + STLs ↗</span>
+                </div>
+                <p class="classified-desc">Support-free parametric diffuser cap + 2-piece drop-in case sized for the 37 mm 12-LED ring, WH148 pot, and 4×6 cm perfboard.</p>
+              </a>
+            </li>
+            <li>
+              <a href="https://wokwi.com/projects/new/attiny85" target="_blank" rel="noreferrer">
+                <div class="classified-head">
+                  <span class="classified-title">Wokwi AVR Circuit Sim</span>
+                  <span class="classified-route">diagram.json ↗</span>
+                </div>
+                <p class="classified-desc">Ready-to-run virtual ATtiny85 circuit included in the repository for testing firmware changes in-browser.</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
     </main>
 
     <footer class="colophon">
-      <span>INSPIRED BY VIDURM09/BREATHING_GUIDE (SIGH.INO)</span>
-      <span><a href="../notes/">READ HARDWARE LOG →</a></span>
+      <span>SOURCE: GITHUB.COM/VIDURM09/BREATHING_GUIDE (DOCS/INDEX.HTML)</span>
+      <span><a href="../notes/">READ FULL BUILD LOG →</a></span>
     </footer>
   </div>
 
   <script src="../app.js"></script>
   <script>
-    const PATTERNS = {
-      sigh: [
-        { label: "Inhale", sec: 3, scale: 1.06 },
-        { label: "Top-up Inhale", sec: 1, scale: 1.22 },
-        { label: "Long Exhale", sec: 6, scale: 0.72 }
-      ],
-      box: [
-        { label: "Inhale", sec: 4, scale: 1.18 },
-        { label: "Hold", sec: 4, scale: 1.18 },
-        { label: "Exhale", sec: 4, scale: 0.75 },
-        { label: "Hold", sec: 4, scale: 0.75 }
-      ],
-      "478": [
-        { label: "Inhale", sec: 4, scale: 1.18 },
-        { label: "Hold", sec: 7, scale: 1.18 },
-        { label: "Exhale", sec: 8, scale: 0.72 }
-      ]
-    };
-
-    let currentMode = "sigh";
-    let running = false;
-    let idx = 0;
-    let secLeft = 0;
-    let timerId = null;
-
-    function drawBreathe() {
-      const circle = document.getElementById("breathe-circle");
-      const phase = document.getElementById("breathe-phase");
-      const timer = document.getElementById("breathe-timer");
-      if (!running) {
-        circle.style.transform = "scale(1)";
-        phase.textContent = "Ready";
-        timer.textContent = "Press Start";
-        return;
-      }
-      const step = PATTERNS[currentMode][idx];
-      circle.style.transform = `scale(${step.scale})`;
-      phase.textContent = step.label;
-      timer.textContent = `${secLeft}s`;
-    }
-
-    document.getElementById("breathe-toggle").addEventListener("click", () => {
-      if (running) {
-        running = false;
-        clearInterval(timerId);
-        document.getElementById("breathe-toggle").textContent = "Start Pacer";
-        drawBreathe();
-        return;
-      }
-      running = true;
-      idx = 0;
-      secLeft = PATTERNS[currentMode][0].sec;
-      document.getElementById("breathe-toggle").textContent = "Pause";
-      drawBreathe();
-      timerId = setInterval(() => {
-        secLeft -= 1;
-        if (secLeft <= 0) {
-          idx = (idx + 1) % PATTERNS[currentMode].length;
-          secLeft = PATTERNS[currentMode][idx].sec;
-        }
-        drawBreathe();
-      }, 1000);
-    });
-
-    document.querySelectorAll(".mode-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        currentMode = btn.dataset.mode;
-        document.querySelectorAll(".mode-btn").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
-        if (running) {
-          idx = 0;
-          secLeft = PATTERNS[currentMode][0].sec;
-          drawBreathe();
-        }
+    const simFrame = document.getElementById("breathe-sim-iframe");
+    if (simFrame) {
+      simFrame.addEventListener("load", () => {
+        try {
+          const doc = simFrame.contentDocument;
+          if (doc && doc.documentElement) {
+            const h = Math.max(doc.documentElement.scrollHeight, 720);
+            simFrame.style.height = `${h + 12}px`;
+          }
+        } catch (_) {}
       });
-    });
+    }
 
     document.addEventListener("DOMContentLoaded", async () => {
       hydrateWeatherEar();

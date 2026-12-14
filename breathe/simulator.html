@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='11' fill='none' stroke='%23f59e0b' stroke-width='5'/></svg>" />
+  <title>Breathing Guide — Interactive 12-LED Ring Simulator</title>
+  <style>
+    :root {
+      --bg: #0b0e14;
+      --surface: #131823;
+      --border: #232b3b;
+      --text: #eef2f8;
+      --muted: #8b97ad;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --ok: #34d399;
+      --warn: #fbbf24;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      line-height: 1.45;
+    }
+    @media (max-width: 480px) { body { padding: 8px; } }
+    .app {
+      width: 100%;
+      max-width: 760px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .title h1 { font-size: 1.05rem; font-weight: 600; letter-spacing: -0.01em; }
+    .title p { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      overflow: hidden;
+      background: rgba(0, 0, 0, 0.25);
+    }
+    .seg button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 12px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s, color 0.15s;
+    }
+    .seg button.active {
+      background: var(--accent);
+      color: #111418;
+      font-weight: 600;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 24px;
+      align-items: center;
+      padding: 20px 0 8px;
+    }
+    @media (max-width: 640px) {
+      .grid { grid-template-columns: 1fr; gap: 16px; }
+    }
+    .ring-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+    canvas { width: 240px; height: 240px; display: block; }
+    .toggles {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .toggles label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      cursor: pointer;
+      user-select: none;
+    }
+    .toggles input { accent-color: var(--accent); cursor: pointer; }
+    .controls { display: flex; flex-direction: column; gap: 14px; min-width: 0; }
+    .phase-box .eyebrow {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .phase-box .phase-name {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .phase-box .phase-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .mode-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .mode-row span { font-size: 0.78rem; color: var(--muted); }
+    .slider-group { display: flex; flex-direction: column; gap: 6px; }
+    .slider-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-variant-numeric: tabular-nums; color: var(--text); }
+    input[type="range"] { width: 100%; accent-color: var(--accent); cursor: pointer; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding: 10px 12px;
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .metric-label { font-size: 0.72rem; color: var(--muted); }
+    .metric-val { font-size: 0.88rem; font-weight: 600; margin-top: 2px; }
+    .metric-val.ok { color: var(--ok); }
+    .metric-val.warn { color: var(--warn); }
+    .note {
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: var(--accent-soft);
+      border: 1px solid rgba(245, 158, 11, 0.25);
+      border-radius: 8px;
+      padding: 9px 11px;
+    }
+    .footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      margin-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 5px 12px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      cursor: pointer;
+    }
+    .btn:hover { background: rgba(255, 255, 255, 0.06); }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="app">
+    <div class="header">
+      <div class="title">
+        <h1>Breathing Guide — 12-LED Ring Simulator</h1>
+        <p>ATtiny85 + WS2812B physical breath pacer · interactive firmware preview</p>
+      </div>
+      <div class="seg" role="tablist" aria-label="Firmware Version">
+        <button id="btn-v3" class="active" role="tab" aria-selected="true">v3 Lung Bloom</button>
+        <button id="btn-v1" role="tab" aria-selected="false">Original v1</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="ring-wrap">
+        <canvas id="ring" width="260" height="260" aria-label="12-LED WS2812B breathing ring"></canvas>
+        <div class="toggles">
+          <label><input id="chk-diffuser" type="checkbox" checked /> 1mm White PLA Diffuser</label>
+          <label id="wrap-palette"><input id="chk-desk" type="checkbox" /> Desk Teal</label>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="phase-box">
+          <div class="eyebrow">Current Phase</div>
+          <div id="phase-name" class="phase-name">1st Inhale (Nose)</div>
+          <div id="phase-desc" class="phase-desc">Bilateral lung bloom from 6 o'clock · strict B = 0</div>
+        </div>
+
+        <div id="mode-row" class="mode-row">
+          <span>Mode (Optional PB1 Button)</span>
+          <div class="seg">
+            <button data-mode="sigh" class="active">Cyclic Sigh</button>
+            <button data-mode="coherent">Coherent</button>
+            <button data-mode="box">Box</button>
+          </div>
+        </div>
+
+        <div class="slider-group">
+          <div class="slider-head">
+            <span>Potentiometer (A2 / WH148)</span>
+            <span id="pot-readout" class="mono">3.5s + 0.72s / 8.8s</span>
+          </div>
+          <input id="pot-slider" type="range" min="0" max="1023" value="560" aria-label="Potentiometer ADC value" />
+        </div>
+
+        <div class="metrics">
+          <div>
+            <div class="metric-label">In / Out</div>
+            <div id="m-ratio" class="metric-val mono">4.4s / 8.8s</div>
+          </div>
+          <div>
+            <div class="metric-label">Pace</div>
+            <div id="m-bpm" class="metric-val mono">4.3/min</div>
+          </div>
+          <div>
+            <div class="metric-label">Blue Ch.</div>
+            <div id="m-blue" class="metric-val mono ok">B = 0</div>
+          </div>
+        </div>
+
+        <div id="note" class="note">
+          Cyclic Sigh (Balban et al. 2023): 1st inhale → 220ms steady plateau → capped 550–850ms top-off crest → passive-recoil exhale contracting to the 6 o'clock ember anchor.
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div id="session-text" class="mono">5:00 Session · 0:00 elapsed</div>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <button id="btn-reset" class="btn">Reset 5m</button>
+        <button id="btn-pause" class="btn">Pause</button>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    const NUM_LEDS = 12;
+    const BOTTOM_LED = 6;
+    const canvas = document.getElementById('ring');
+    const ctx = canvas.getContext('2d');
+
+    const btnV3 = document.getElementById('btn-v3');
+    const btnV1 = document.getElementById('btn-v1');
+    const btnPause = document.getElementById('btn-pause');
+    const btnReset = document.getElementById('btn-reset');
+    const chkDiffuser = document.getElementById('chk-diffuser');
+    const chkDesk = document.getElementById('chk-desk');
+    const wrapPalette = document.getElementById('wrap-palette');
+    const modeRow = document.getElementById('mode-row');
+    const modeBtns = Array.from(modeRow.querySelectorAll('button[data-mode]'));
+    const potSlider = document.getElementById('pot-slider');
+    const potReadout = document.getElementById('pot-readout');
+    const phaseName = document.getElementById('phase-name');
+    const phaseDesc = document.getElementById('phase-desc');
+    const mRatio = document.getElementById('m-ratio');
+    const mBpm = document.getElementById('m-bpm');
+    const mBlue = document.getElementById('m-blue');
+    const note = document.getElementById('note');
+    const sessionText = document.getElementById('session-text');
+
+    let fw = 'v3'; // 'v3' | 'v1'
+    let breathMode = 'sigh'; // 'sigh' | 'coherent' | 'box'
+    let paused = false;
+    let rawPot = 560;
+    let sessionMs = 0;
+    let leds = Array.from({ length: NUM_LEDS }, () => [0, 0, 0]);
+
+    // --- Original v1 (faithful to initial sigh.ino) ---
+    const v1 = { potValue: 560, inTime: Math.floor(560 / 102) + 2, phase: 'blue_pre', step: 0, waitMs: 0 };
+    function v1Bucket(adc) { return Math.floor(adc / 102) + 2; }
+    function v1CheckPot() {
+      if (v1Bucket(v1.potValue) !== v1Bucket(rawPot)) {
+        v1.potValue = rawPot;
+        v1.inTime = v1Bucket(rawPot);
+        leds = Array.from({ length: NUM_LEDS }, (_, i) => (i < v1.inTime ? [255, 255, 255] : [0, 0, 0]));
+        v1.phase = 'pot_freeze';
+        v1.waitMs = 2000;
+        v1.step = 0;
+        return true;
+      }
+      return false;
+    }
+    function stepV1(dt) {
+      v1.waitMs -= dt;
+      if (v1.waitMs > 0) return;
+      if (v1.phase === 'pot_freeze') {
+        if (v1CheckPot()) return;
+        leds = Array.from({ length: NUM_LEDS }, () => [0, 0, 0]);
+        v1.phase = 'blue_pre';
+      }
+      const lightUnit = Math.floor((v1.inTime * 1000) / 12);
+      if (v1.phase === 'blue_pre') {
+        if (v1CheckPot()) return;
+        leds = Array.from({ length: NUM_LEDS }, () => [0, 80, 255]);
+        v1.waitMs = 500; v1.phase = 'inhale'; v1.step = 0;
+      } else if (v1.phase === 'inhale') {
+        if (v1.step < NUM_LEDS) {
+          leds[v1.step++] = [0, 230, 65];
+          if (v1CheckPot()) return;
+          v1.waitMs = lightUnit;
+        } else {
+          leds = Array.from({ length: NUM_LEDS }, () => [0, 80, 255]);
+          if (v1CheckPot()) return;
+          v1.waitMs = 500; v1.phase = 'exhale'; v1.step = 0;
+        }
+      } else if (v1.phase === 'exhale') {
+        if (v1.step < NUM_LEDS) {
+          leds[v1.step++] = [255, 35, 35];
+          if (v1CheckPot()) return;
+          v1.waitMs = lightUnit * 2;
+        } else {
+          v1.waitMs = 500; v1.phase = 'blue_pre'; v1.step = 0;
+        }
+      }
+    }
+
+    // --- v3 Firmware (exact timing & easing parity with sigh.ino) ---
+    const v3 = { smoothedPot: 560, committedPot: 560, previewMs: 0, cycleMs: 0, standby: false };
+    const lerp = (a, b, t) => a + (b - a) * t;
+    const easeOutSine = (x) => Math.sin((Math.max(0, Math.min(1, x)) * Math.PI) / 2);
+    const easeOutRecoil = (x) => 1 - Math.pow(1 - Math.max(0, Math.min(1, x)), 1.6);
+
+    function sighParams(adc) {
+      const n = adc / 1023;
+      const totalIn = 2.5 + n * 3.5;
+      const topOff = 0.55 + n * 0.30;
+      const plateau = 0.22;
+      const inhale1 = totalIn - topOff - plateau;
+      const exhale = totalIn * 2.0;
+      const rest = 0.5 + n * 0.5;
+      return { totalIn, inhale1, plateau, topOff, exhale, rest, total: inhale1 + plateau + topOff + exhale + rest };
+    }
+
+    function renderBilateral(bloom, lum, col) {
+      const reach = bloom * 6.5; // Matches reachQ4 = bloom * 104 >> 8 (full 100% on LED 0)
+      for (let i = 0; i < NUM_LEDS; i++) {
+        const d = Math.min(Math.abs(i - BOTTOM_LED), NUM_LEDS - Math.abs(i - BOTTOM_LED));
+        const spatial = Math.max(0, Math.min(1, reach - d + 0.56));
+        const m = spatial * lum;
+        leds[i] = [col[0] * m, col[1] * m, chkDesk.checked ? col[2] * m : 0];
+      }
+    }
+
+    function stepV3(dt) {
+      // Frame-rate-independent EMA matching 30 FPS 0.25 alpha in sigh.ino
+      const alpha = 1 - Math.pow(0.75, dt / 33);
+      v3.smoothedPot = lerp(v3.smoothedPot, rawPot, alpha);
+      if (Math.abs(v3.smoothedPot - v3.committedPot) >= 12) {
+        v3.committedPot = v3.smoothedPot;
+        v3.previewMs = 700;
+        v3.standby = false;
+        sessionMs = 0;
+      }
+      if (v3.standby) {
+        leds = Array.from({ length: NUM_LEDS }, () => [0, 0, 0]);
+        return;
+      }
+      if (v3.previewMs > 0) {
+        v3.previewMs = Math.max(0, v3.previewMs - dt);
+        const frac = 1 + (v3.committedPot / 1023) * (NUM_LEDS - 1);
+        for (let i = 0; i < NUM_LEDS; i++) {
+          const lit = Math.max(0, Math.min(1, frac - i));
+          leds[i] = [255 * lit, 165 * lit, 0];
+        }
+        return;
+      }
+
+      const desk = chkDesk.checked;
+      let bloom = 0.08, lum = 0.22, col = [200, 35, 0];
+      let cycleDone = false;
+
+      if (breathMode === 'sigh') {
+        const p = sighParams(v3.committedPot);
+        const totalMs = p.total * 1000;
+        v3.cycleMs += dt;
+        if (v3.cycleMs >= totalMs) { v3.cycleMs %= totalMs; cycleDone = true; }
+        const t = v3.cycleMs / 1000;
+        const t1 = p.inhale1, t2 = t1 + p.plateau, t3 = t2 + p.topOff, t4 = t3 + p.exhale;
+        if (t < t1) {
+          const e = easeOutSine(t / t1);
+          bloom = 0.08 + e * 0.67; lum = 0.22 + e * 0.43;
+          col = desk ? [lerp(35, 70, e), lerp(165, 210, e), lerp(150, 185, e)] : [255, lerp(95, 145, e), 0];
+        } else if (t < t2) {
+          bloom = 0.75; lum = 0.65;
+          col = desk ? [70, 210, 185] : [255, 145, 0];
+        } else if (t < t3) {
+          const e = easeOutSine((t - t2) / p.topOff);
+          bloom = 0.75 + e * 0.25; lum = 0.65 + e * 0.35;
+          col = desk ? [lerp(70, 210, e), lerp(210, 245, e), lerp(185, 220, e)] : [255, lerp(145, 210, e), 0];
+        } else if (t < t4) {
+          const e = easeOutRecoil((t - t3) / p.exhale);
+          bloom = 1.0 - e * 0.92; lum = 1.0 - e * 0.78;
+          col = desk ? [lerp(210, 200, e), lerp(245, 35, e), lerp(220, 0, e)] : [lerp(255, 200, e), lerp(140, 35, e), 0];
+        } else {
+          bloom = 0.08; lum = 0.22; col = [200, 35, 0];
+        }
+      } else if (breathMode === 'coherent') {
+        const half = 4.5 + (v3.committedPot / 1023) * 2.0;
+        const totalMs = half * 2000;
+        v3.cycleMs += dt;
+        if (v3.cycleMs >= totalMs) { v3.cycleMs %= totalMs; cycleDone = true; }
+        const t = v3.cycleMs / 1000;
+        if (t < half) {
+          const e = easeOutSine(t / half);
+          bloom = 0.08 + e * 0.92; lum = 0.22 + e * 0.78;
+          col = desk ? [lerp(35, 160, e), lerp(170, 235, e), lerp(160, 210, e)] : [255, lerp(95, 195, e), 0];
+        } else {
+          const e = easeOutRecoil((t - half) / half);
+          bloom = 1.0 - e * 0.92; lum = 1.0 - e * 0.78;
+          col = desk ? [lerp(160, 200, e), lerp(235, 35, e), lerp(210, 0, e)] : [lerp(255, 200, e), lerp(145, 35, e), 0];
+        }
+      } else {
+        const ph = 3.0 + (v3.committedPot / 1023) * 3.0;
+        const totalMs = ph * 4000;
+        v3.cycleMs += dt;
+        if (v3.cycleMs >= totalMs) { v3.cycleMs %= totalMs; cycleDone = true; }
+        const t = v3.cycleMs / 1000;
+        const idx = Math.min(3, Math.floor(t / ph));
+        const u = (t - idx * ph) / ph;
+        const shimmer = 0.04 * Math.sin(t * Math.PI * 2);
+        if (idx === 0) {
+          const e = easeOutSine(u);
+          bloom = 0.08 + e * 0.92; lum = 0.22 + e * 0.78;
+          col = desk ? [lerp(35, 160, e), lerp(170, 235, e), lerp(160, 210, e)] : [255, lerp(95, 195, e), 0];
+        } else if (idx === 1) {
+          bloom = 1.0; lum = 0.92 + shimmer;
+          col = desk ? [160, 235, 210] : [255, 195, 0];
+        } else if (idx === 2) {
+          const e = easeOutRecoil(u);
+          bloom = 1.0 - e * 0.92; lum = 1.0 - e * 0.78;
+          col = desk ? [lerp(160, 200, e), lerp(235, 35, e), lerp(210, 0, e)] : [lerp(255, 200, e), lerp(145, 35, e), 0];
+        } else {
+          bloom = 0.08; lum = 0.22 + shimmer * 0.5;
+          col = [200, 35, 0];
+        }
+      }
+
+      if (sessionMs >= 300000 && cycleDone) {
+        v3.standby = true;
+        leds = Array.from({ length: NUM_LEDS }, () => [0, 0, 0]);
+        return;
+      }
+      renderBilateral(bloom, lum, col);
+    }
+
+    function updateUI() {
+      const sec = Math.floor(sessionMs / 1000);
+      const mm = Math.floor(sec / 60), ss = String(sec % 60).padStart(2, '0');
+      sessionText.textContent = v3.standby
+        ? '5:00 Session complete · standby (nudge knob or Reset)'
+        : (sec >= 300 ? `5:00 Session complete (${mm}:${ss}) · finishing breath` : `5:00 Session · ${mm}:${ss} elapsed`);
+
+      if (fw === 'v1') {
+        const b = v1.inTime;
+        const cyc = (0.5 + b + 0.5 + 2 * b + 0.5).toFixed(1);
+        potReadout.textContent = `ADC ${rawPot} · inTime ${b}s`;
+        mRatio.textContent = `${b}s / ${b * 2}s`;
+        mBpm.textContent = `${(60 / parseFloat(cyc)).toFixed(1)}/min`;
+        mBlue.textContent = 'B = 255';
+        mBlue.className = 'metric-val mono warn';
+        const map = {
+          blue_pre: ['Ready Flash (Blue 0.5s)', 'Extra blue flash before inhale'],
+          inhale: ['Inhale (Green)', `Discrete 1-LED tick every ${Math.floor((b * 1000) / 12)}ms`],
+          exhale: ['Exhale (Red)', 'Fills clockwise again instead of contracting'],
+          pot_freeze: ['Pot Freeze (2s)', 'Blocking delay(2000) white LEDs']
+        };
+        const [n, d] = map[v1.phase] || ['Running', ''];
+        phaseName.textContent = n; phaseDesc.textContent = d;
+        note.textContent = 'Original sigh.ino: discrete ticking, 2s blocking dial freeze, harsh primary RGB, and up to 37.5s cycles.';
+        return;
+      }
+
+      mBlue.textContent = chkDesk.checked ? 'Desk Teal' : 'B = 0';
+      mBlue.className = 'metric-val mono ok';
+
+      if (v3.standby) {
+        phaseName.textContent = 'Standby Sleep';
+        phaseDesc.textContent = '5-minute session complete — nudge knob or click Reset to wake';
+      } else if (v3.previewMs > 0) {
+        phaseName.textContent = 'Adjusting Pace';
+        phaseDesc.textContent = 'Instant non-blocking arc preview (debounced)';
+      }
+
+      if (breathMode === 'sigh') {
+        const p = sighParams(v3.committedPot);
+        potReadout.textContent = `${p.inhale1.toFixed(1)}s + ${p.topOff.toFixed(2)}s / ${p.exhale.toFixed(1)}s`;
+        mRatio.textContent = `${p.totalIn.toFixed(1)}s / ${p.exhale.toFixed(1)}s`;
+        mBpm.textContent = `${(60 / p.total).toFixed(1)}/min`;
+        if (!v3.standby && v3.previewMs === 0) {
+          const t = v3.cycleMs / 1000;
+          if (t < p.inhale1) { phaseName.textContent = '1st Inhale (Nose)'; phaseDesc.textContent = `Bilateral lung bloom to 75% (${p.inhale1.toFixed(1)}s)`; }
+          else if (t < p.inhale1 + p.plateau) { phaseName.textContent = 'Soft Pause (0.22s)'; phaseDesc.textContent = 'Steady plateau before top-off sniff'; }
+          else if (t < p.inhale1 + p.plateau + p.topOff) { phaseName.textContent = '2nd Top-Off Sniff'; phaseDesc.textContent = `Capped ${Math.round(p.topOff * 1000)}ms warm gold crest`; }
+          else if (t < p.inhale1 + p.plateau + p.topOff + p.exhale) { phaseName.textContent = 'Long Exhale (Mouth)'; phaseDesc.textContent = `Passive-recoil decay to bottom anchor (${p.exhale.toFixed(1)}s)`; }
+          else { phaseName.textContent = 'Full Exhale Rest'; phaseDesc.textContent = `${p.rest.toFixed(1)}s bottom ember anchor before next breath`; }
+        }
+        note.textContent = 'Cyclic Sigh (Balban et al. 2023): 1st inhale → 220ms steady plateau → capped 550–850ms top-off crest → passive-recoil exhale to the 6 o\'clock ember anchor.';
+      } else if (breathMode === 'coherent') {
+        const halfRaw = 4.5 + (v3.committedPot / 1023) * 2.0;
+        const half = halfRaw.toFixed(1);
+        potReadout.textContent = `${half}s in / ${half}s out`;
+        mRatio.textContent = `${half}s / ${half}s`;
+        mBpm.textContent = `${(60 / (halfRaw * 2)).toFixed(1)}/min`;
+        if (!v3.standby && v3.previewMs === 0) {
+          const t = v3.cycleMs / 1000;
+          phaseName.textContent = t < halfRaw ? 'Smooth Inhale' : 'Smooth Exhale';
+          phaseDesc.textContent = t < halfRaw ? `Continuous 1:1 bloom (${half}s)` : `Continuous recoil to bottom anchor (${half}s)`;
+        }
+        note.textContent = 'Coherent / Resonance Breathing (Lehrer & Gevirtz 2014; Steffen et al. 2017): smooth 4.5–6.5s 1:1 pacing centered on ~5.5s to maximize 0.1 Hz HRV resonance.';
+      } else {
+        const phRaw = 3.0 + (v3.committedPot / 1023) * 3.0;
+        const ph = phRaw.toFixed(1);
+        potReadout.textContent = `${ph}s × 4 phases`;
+        mRatio.textContent = `${ph}s / ${ph}s`;
+        mBpm.textContent = `${(60 / (phRaw * 4)).toFixed(1)}/min`;
+        if (!v3.standby && v3.previewMs === 0) {
+          const idx = Math.min(3, Math.floor((v3.cycleMs / 1000) / phRaw));
+          const names = ['Inhale', 'Hold Full', 'Exhale', 'Hold Empty'];
+          const descs = [`Bloom upward (${ph}s)`, `Subtle shimmer while full (${ph}s)`, `Contract to bottom anchor (${ph}s)`, `Subtle ember shimmer (${ph}s)`];
+          phaseName.textContent = names[idx]; phaseDesc.textContent = descs[idx];
+        }
+        note.textContent = 'Box Breathing (1:1:1:1): equal inhale, hold, exhale, and hold phases (3–6s) with subtle hold shimmer so the ring never feels frozen.';
+      }
+    }
+
+    // HiDPI canvas setup
+    const CSS_SIZE = 240;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    canvas.width = CSS_SIZE * dpr;
+    canvas.height = CSS_SIZE * dpr;
+    ctx.scale(dpr, dpr);
+
+    function draw() {
+      const w = CSS_SIZE, h = CSS_SIZE, cx = w / 2, cy = h / 2, ringR = 82;
+      ctx.clearRect(0, 0, w, h);
+
+      ctx.beginPath();
+      ctx.arc(cx, cy, ringR + 18, 0, Math.PI * 2);
+      ctx.fillStyle = '#0d111a';
+      ctx.fill();
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = '#242c3d';
+      ctx.stroke();
+
+      ctx.beginPath();
+      ctx.arc(cx, cy, ringR - 20, 0, Math.PI * 2);
+      ctx.fillStyle = '#090c12';
+      ctx.fill();
+
+      const diffused = chkDiffuser.checked;
+      for (let i = 0; i < NUM_LEDS; i++) {
+        const angle = -Math.PI / 2 + (i / NUM_LEDS) * Math.PI * 2;
+        const x = cx + Math.cos(angle) * ringR;
+        const y = cy + Math.sin(angle) * ringR;
+        const [r, g, b] = leds[i];
+        const mag = Math.max(r, g, b) / 255;
+
+        if (mag > 0.015) {
+          const glowR = diffused ? 40 : 18;
+          const grad = ctx.createRadialGradient(x, y, 2, x, y, glowR);
+          grad.addColorStop(0, `rgba(${r | 0}, ${g | 0}, ${b | 0}, ${diffused ? 0.72 : 0.45})`);
+          grad.addColorStop(1, `rgba(${r | 0}, ${g | 0}, ${b | 0}, 0)`);
+          ctx.fillStyle = grad;
+          ctx.beginPath(); ctx.arc(x, y, glowR, 0, Math.PI * 2); ctx.fill();
+        }
+        ctx.beginPath();
+        ctx.arc(x, y, diffused ? 12.5 : 7.5, 0, Math.PI * 2);
+        ctx.fillStyle = mag > 0.02
+          ? (diffused ? `rgba(${r | 0}, ${g | 0}, ${b | 0}, 0.88)` : `rgb(${r | 0}, ${g | 0}, ${b | 0})`)
+          : 'rgba(148, 163, 184, 0.09)';
+        ctx.fill();
+      }
+
+      ctx.fillStyle = '#eef2f8';
+      ctx.font = '600 13px system-ui, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.fillText(fw === 'v1' ? 'Original v1' : 'v3 Bloom', cx, cy - 8);
+      ctx.fillStyle = '#8b97ad';
+      ctx.font = '12px ui-monospace, monospace';
+      ctx.fillText(mRatio.textContent, cx, cy + 10);
+    }
+
+    function setFw(next) {
+      fw = next;
+      btnV3.classList.toggle('active', fw === 'v3');
+      btnV1.classList.toggle('active', fw === 'v1');
+      btnV3.setAttribute('aria-selected', String(fw === 'v3'));
+      btnV1.setAttribute('aria-selected', String(fw === 'v1'));
+      modeRow.style.display = fw === 'v3' ? 'flex' : 'none';
+      wrapPalette.style.display = fw === 'v3' ? 'inline-flex' : 'none';
+      chkDiffuser.checked = fw === 'v3';
+      v3.standby = false;
+      updateUI();
+    }
+
+    btnV3.addEventListener('click', () => setFw('v3'));
+    btnV1.addEventListener('click', () => setFw('v1'));
+    modeBtns.forEach((b) => b.addEventListener('click', () => {
+      breathMode = b.dataset.mode;
+      modeBtns.forEach((x) => x.classList.toggle('active', x === b));
+      v3.cycleMs = 0;
+      v3.standby = false;
+      sessionMs = 0;
+      updateUI();
+    }));
+    potSlider.addEventListener('input', (e) => { rawPot = parseInt(e.target.value, 10); updateUI(); });
+    btnPause.addEventListener('click', () => { paused = !paused; btnPause.textContent = paused ? 'Resume' : 'Pause'; });
+    btnReset.addEventListener('click', () => { sessionMs = 0; v3.cycleMs = 0; v3.standby = false; updateUI(); });
+
+    let last = performance.now();
+    function tick(now) {
+      const dt = Math.min(50, now - last);
+      last = now;
+      if (!paused) {
+        if (!v3.standby) sessionMs += dt;
+        if (fw === 'v1') stepV1(dt);
+        else stepV3(dt);
+      }
+      updateUI();
+      draw();
+      requestAnimationFrame(tick);
+    }
+    requestAnimationFrame(tick);
+  </script>
+</body>
+</html>

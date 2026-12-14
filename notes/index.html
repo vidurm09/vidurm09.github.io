@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Build Log &amp; Notes — THE VIDUR.US</title>
-  <meta name="description" content="Hardware build logs and engineering notes from Vidur Maheshwari, including the ATTiny85 LED-ring breathing guide." />
+  <meta name="description" content="Hardware build logs and engineering notes from Vidur Maheshwari, including the ATtiny85 LED-ring breathing guide v3 overhaul." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="stylesheet" href="../styles.css" />
 </head>
@@ -52,42 +52,57 @@
 
     <main>
       <article class="dispatch-article">
-        <div class="dispatch-meta">January 7, 2025 · Hardware · github.com/vidurm09/breathing_guide</div>
-        <h1 class="headline">Programming an ATTiny85 LED-Ring Breathing Guide</h1>
+        <div class="dispatch-meta">Updated December 13, 2026 · Hardware &amp; Firmware · github.com/vidurm09/breathing_guide</div>
+        <h1 class="headline">ATtiny85 LED-Ring Breathing Guide (v3 Overhaul)</h1>
         <p class="deck">
-          Bench notes from building a standalone 3.3V physiological-sigh pacer using an ATTiny85 microcontroller, a potentiometer for speed control, and an addressable LED ring (<span class="mono">sigh.ino</span>).
+          Screen-free ambient breathing pacer built around an ATtiny85, a 37 mm 12-LED WS2812B ring, a Taiss WH148 10 kΩ potentiometer, and a support-free 3D-printable white PLA diffuser. <a href="../breathe/" style="text-decoration: underline; color: var(--green);">Try the live v3 simulator →</a>
         </p>
 
+        <h2 class="section-rule" style="margin-top: 18px;">
+          <span>Log · 12/13/26 — v3 Firmware, Enclosure &amp; Web Simulator</span>
+          <span>sigh.ino · enclosure.scad</span>
+        </h2>
         <ul>
-          <li>Flashed initial Blink firmware to the ATTiny85 using an Arduino Uno as an ISP programmer.</li>
-          <li>Noted the decoupling capacitor recommendation to improve ATTiny85-20PU stability during programming.</li>
-          <li>Use <span class="mono">Sketch &gt; Upload Using Programmer</span> in Arduino IDE to flash cleanly.</li>
-          <li>Verified stable runtime operation at <strong>3.3V</strong>.</li>
-          <li>Next milestone: Smooth LED light-ring pacing curve + browser companion at <a href="../breathe/" style="text-decoration: underline;">/breathe/</a>.</li>
+          <li><strong>Firmware (<span class="mono">sigh.ino</span>)</strong>: Migrated from <span class="mono">FastLED</span> to <span class="mono">tinyNeoPixel_Static</span> (ATTinyCore, 8 MHz internal clock) for comfortable 8 KB flash headroom; replaced all floating-point math and blocking <span class="mono">delay()</span> calls with a 30 FPS non-blocking integer state machine.</li>
+          <li><strong>Potentiometer &amp; Pacing</strong>: Fixed boot initialization, added EMA smoothing + hysteresis deadband, and upgraded cyclic sigh timing to <span class="mono">2.5–6.0 s</span> total inhale (steady 220 ms pause + capped 550–850 ms top-off) / <span class="mono">5.0–12.0 s</span> exhale contracting to a 6 o'clock ember anchor with strict <span class="mono">B = 0</span> Night Warm palette + gamma ~2.2 LUT.</li>
+          <li><strong>Session Sleep &amp; Optional I/O</strong>: Added graceful 5-minute fade-out (Balban et al. 2023) into watchdog low-power sleep, plus plug-and-play optional <span class="mono">PB1</span> button (Cyclic Sigh / Coherent / Box + Night Warm ↔ Desk Teal) and ISP-safe <span class="mono">PB3</span> haptic coin motor output.</li>
+          <li><strong>3D Enclosure (<span class="mono">enclosure.scad</span> + STLs)</strong>: Parametric white PLA diffuser cap + optional 2-piece drop-in case sized for the 37 mm ring, WH148 pot, 4×6 cm perfboard, and AEDIKO CR2032 switch holder.</li>
+          <li><strong>Web Simulator (<span class="mono">docs/index.html</span>)</strong>: Zero-dependency 12-LED ring simulator comparing Original v1 vs v3 Lung Bloom — now live at <a href="../breathe/" style="text-decoration: underline;">/breathe/</a>.</li>
+        </ul>
+
+        <h2 class="section-rule" style="margin-top: 18px;">
+          <span>Log · 1/7/25 — First ATtiny85 Bring-Up</span>
+          <span>Arduino Uno ISP</span>
+        </h2>
+        <ul>
+          <li>Flashed initial Blink firmware to the ATtiny85 using an Arduino Uno as ISP (<span class="mono">Sketch &gt; Upload Using Programmer</span>) with a 10 µF capacitor on Uno RESET–GND.</li>
+          <li>Verified stable operation at <strong>3.3V</strong> and mapped initial LED ring wiring.</li>
         </ul>
 
         <div class="spec-tables">
           <table class="gazette-table">
-            <caption>ISP Programming Pinout</caption>
+            <caption>ISP Programming Pinout (8 MHz Internal)</caption>
             <thead>
-              <tr><th>Arduino Uno</th><th>ATTiny85</th></tr>
+              <tr><th>Arduino Uno</th><th>ATtiny85</th></tr>
             </thead>
             <tbody>
-              <tr><td>5V / 3.3V</td><td>5V</td></tr>
-              <tr><td>GND</td><td>GND</td></tr>
-              <tr><td>Pin 10</td><td>Reset</td></tr>
-              <tr><td>Pin 11 / 12 / 13</td><td>0 / 1 / 2</td></tr>
+              <tr><td>5V</td><td>VCC (Pin 8)</td></tr>
+              <tr><td>GND</td><td>GND (Pin 4)</td></tr>
+              <tr><td>Pin 10</td><td>RESET (Pin 1)</td></tr>
+              <tr><td>Pin 11 / 12 / 13</td><td>PB0 / PB1 / PB2</td></tr>
             </tbody>
           </table>
 
           <table class="gazette-table">
-            <caption>Runtime I/O Pinout</caption>
+            <caption>Runtime Pinout (sigh.ino v3)</caption>
             <thead>
-              <tr><th>ATTiny85 Pin</th><th>Connected Component</th></tr>
+              <tr><th>ATtiny85 Pin</th><th>Function</th></tr>
             </thead>
             <tbody>
-              <tr><td>4 / A2</td><td>Potentiometer Signal</td></tr>
-              <tr><td>0</td><td>LED Light Ring DI</td></tr>
+              <tr><td>PB0 (Pin 5)</td><td>LED Ring DI (via 330 Ω)</td></tr>
+              <tr><td>PB4 / A2 (Pin 3)</td><td>WH148 Pot Wiper</td></tr>
+              <tr><td>PB1 (Pin 6)</td><td>Optional Mode/Palette Button</td></tr>
+              <tr><td>PB3 (Pin 2)</td><td>Optional Haptic Coin Motor</td></tr>
             </tbody>
           </table>
         </div>
@@ -100,7 +115,7 @@
           Keeping personal projects zero-maintenance by splitting static web apps and API-backed servers across clean routes:
         </p>
         <ul>
-          <li><strong>vidur.us</strong> — Hosted directly from <span class="mono">vidurm09.github.io</span> on GitHub Pages with enforced HTTPS.</li>
+          <li><strong>vidur.us</strong> — Hosted directly from <span class="mono">vidurm09.github.io</span> on GitHub Pages with enforced HTTPS and a scheduled RSS Action for Morning Wire.</li>
           <li><strong>vidur.us/sf-mtv-weather/</strong> &amp; <strong>/psych/</strong> — Automatically routed under the custom domain from their existing GitHub Pages repositories.</li>
           <li><strong>transit.vidur.us</strong> — Hardened Flask + Gunicorn container (Cloud Run / Fly.io) reading <span class="mono">TRANSIT_API_KEY</span> from environment variables with 90s caching and configurable SFMTA stop IDs.</li>
         </ul>
