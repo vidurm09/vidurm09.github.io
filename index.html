@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>THE VIDUR.US — Vidur Maheshwari</title>
+  <meta name="description" content="Vidur Maheshwari's personal hub in San Francisco — SF/MTV weather, Pierce St Muni tracker, Morning Wire headlines, web utilities, and hardware build logs." />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="page">
+    <!-- Broadsheet Masthead -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <!-- Left Ear: Live Bay Weather -->
+        <a href="./commute/" class="ear" aria-label="View full San Francisco and Mountain View weather">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row">
+            <span>SF (Pac Hts)</span>
+            <strong id="ear-sf-temp">--°F</strong>
+          </div>
+          <div class="ear-row">
+            <span>Mtn View</span>
+            <strong id="ear-mtv-temp">--°F</strong>
+          </div>
+        </a>
+
+        <!-- Center Title -->
+        <div class="masthead-center">
+          <div class="masthead-kicker">San Francisco · San Jose · Berkeley</div>
+          <div class="masthead-title"><a href="./">THE VIDUR.US</a></div>
+          <div class="masthead-sub">Daily Wire, Transit Telemetry &amp; Hardware Notes</div>
+        </div>
+
+        <!-- Right Ear: Live Pierce St Muni -->
+        <a href="./commute/" class="ear" aria-label="View live Pierce St Muni arrivals">
+          <div class="ear-title red">
+            <span>Pierce St Muni</span>
+            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row">
+            <span>22 / 24</span>
+            <strong id="ear-muni-row1">-- · --</strong>
+          </div>
+          <div class="ear-row">
+            <span>38R / 1</span>
+            <strong id="ear-muni-row2">-- · --</strong>
+          </div>
+        </a>
+      </div>
+
+      <!-- Functional Dateline & Navigation -->
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="./" aria-current="page">Front Page</a>
+          <a href="./commute/">Commute</a>
+          <a href="./notes/">Build Log</a>
+          <a href="./breathe/">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+        <span>SAN FRANCISCO, CA</span>
+      </div>
+    </header>
+
+    <!-- Main Two-Column Front Page -->
+    <main class="front-grid">
+      <!-- Lead Column: Pierce St Box Score at top + Morning Wire below -->
+      <section class="col-lead">
+        <!-- Box Score: 1626 Pierce St Stops (Top for instant glance) -->
+        <div class="box-score">
+          <div class="box-score-head">
+            <span>Box Score: 1626 Pierce St Stops</span>
+            <a href="./commute/" style="color: var(--green);">Full Board &amp; Stop Config →</a>
+          </div>
+          <div id="front-box-score" class="box-score-grid">
+            <a href="./commute/?line=24" class="box-cell">
+              <div class="box-cell-line">24</div>
+              <div class="box-cell-stop">Divisadero</div>
+              <div class="box-cell-times">-- / --</div>
+            </a>
+            <a href="./commute/?line=22" class="box-cell">
+              <div class="box-cell-line">22</div>
+              <div class="box-cell-stop">Fillmore</div>
+              <div class="box-cell-times">-- / --</div>
+            </a>
+            <a href="./commute/?line=38" class="box-cell">
+              <div class="box-cell-line accent">38R</div>
+              <div class="box-cell-stop">Fillmore</div>
+              <div class="box-cell-times">-- / --</div>
+            </a>
+            <a href="./commute/?line=38" class="box-cell">
+              <div class="box-cell-line">38</div>
+              <div class="box-cell-stop">Scott St</div>
+              <div class="box-cell-times">-- / --</div>
+            </a>
+            <a href="./commute/?line=1" class="box-cell">
+              <div class="box-cell-line">1</div>
+              <div class="box-cell-stop">Pierce St</div>
+              <div class="box-cell-times">-- / --</div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Morning Wire (RSS Auto-Updated via GitHub Action -> feeds.json) -->
+        <div class="wire-header">
+          <span class="wire-title">Morning Wire</span>
+          <div class="wire-filters" role="group" aria-label="Filter Morning Wire">
+            <button type="button" class="btn wire-filter" data-wire="ALL" aria-pressed="true">All</button>
+            <button type="button" class="btn wire-filter" data-wire="MUSIC" aria-pressed="false">New Music</button>
+            <button type="button" class="btn wire-filter" data-wire="F1" aria-pressed="false">F1</button>
+            <button type="button" class="btn wire-filter" data-wire="NFL" aria-pressed="false">NFL</button>
+          </div>
+        </div>
+
+        <div id="wire-container">
+          <p class="deck">Loading Morning Wire…</p>
+        </div>
+      </section>
+
+      <!-- Right Column: Directory & Live Apps -->
+      <aside class="col-side">
+        <h2 class="section-rule">
+          <span>Directory &amp; Live Apps</span>
+          <span>vidur.us</span>
+        </h2>
+
+        <ul class="classifieds">
+          <li>
+            <a href="./commute/">
+              <div class="classified-head">
+                <span class="classified-title">SF ↔ MTV Commute Hub</span>
+                <span class="classified-route">/commute/</span>
+              </div>
+              <p class="classified-desc">Live San Francisco &amp; Mountain View forecasts paired with configurable 1626 Pierce St Muni predictions.</p>
+            </a>
+          </li>
+          <li>
+            <a href="https://vidurm09.github.io/sf-mtv-weather/" target="_blank" rel="noreferrer">
+              <div class="classified-head">
+                <span class="classified-title">SF–MTV Weather Dashboard</span>
+                <span class="classified-route">/sf-mtv-weather/ ↗</span>
+              </div>
+              <p class="classified-desc">Fog vs. peninsula sun, side-by-side via Open-Meteo and Chart.js.</p>
+            </a>
+          </li>
+          <li>
+            <a href="https://vidurm09.github.io/psych/" target="_blank" rel="noreferrer">
+              <div class="classified-head">
+                <span class="classified-title">Psych Episode Picker</span>
+                <span class="classified-route">/psych/ ↗</span>
+              </div>
+              <p class="classified-desc">Wait for iiiiiit… instant random episode selector for quick rewatches.</p>
+            </a>
+          </li>
+          <li>
+            <a href="./breathe/">
+              <div class="classified-head">
+                <span class="classified-title">Breathing Guide Simulator</span>
+                <span class="classified-route">/breathe/</span>
+              </div>
+              <p class="classified-desc">Live 12-LED WS2812B v3 Lung Bloom simulator (Cyclic Sigh, Coherent, Box) paired with the ATtiny85 hardware build.</p>
+            </a>
+          </li>
+          <li>
+            <a href="./notes/">
+              <div class="classified-head">
+                <span class="classified-title">Build Log &amp; Field Notes</span>
+                <span class="classified-route">/notes/</span>
+              </div>
+              <p class="classified-desc">ATtiny85 v3 firmware notes, wiring tables, OpenSCAD enclosure, and hybrid hosting architecture.</p>
+            </a>
+          </li>
+        </ul>
+      </aside>
+    </main>
+
+    <!-- Secondary Row: Hardware & Archive -->
+    <section class="secondary-grid">
+      <div>
+        <h2 class="section-rule">
+          <span>Recent Hardware Dispatch</span>
+          <a href="./notes/">Read Log →</a>
+        </h2>
+        <div class="classified-title">ATtiny85 LED-Ring Breathing Guide (v3)</div>
+        <p class="classified-desc" style="margin-top: 6px;">
+          30 FPS non-blocking <span class="mono">tinyNeoPixel_Static</span> firmware (<span class="mono">sigh.ino</span>), circadian-safe <span class="mono">B = 0</span> Night Warm palette, 5-minute auto-standby, parametric white PLA diffuser (<span class="mono">enclosure.scad</span>), and <a href="./breathe/" style="text-decoration: underline;">interactive 12-LED web simulator</a>.
+        </p>
+      </div>
+
+      <div>
+        <h2 class="section-rule">
+          <span>Earlier Builds &amp; Archive</span>
+          <span>2015–2018</span>
+        </h2>
+        <ul class="classifieds">
+          <li style="padding-top: 2px;">
+            <div class="classified-head">
+              <span class="classified-title">Team 254 Scouting &amp; Robot Code</span>
+              <span class="classified-route">2015–2016</span>
+            </div>
+            <p class="classified-desc">Node.js + WebSocket alliance scouting webapp and VEX/FRC robot code.</p>
+          </li>
+          <li>
+            <div class="classified-head">
+              <span class="classified-title">Tapp &amp; Smart911</span>
+              <span class="classified-route">Hackathon Winners</span>
+            </div>
+            <p class="classified-desc">CodeDay SF 2015 Best Project (Pebble) and HS Hacks Best Microsoft Integration.</p>
+          </li>
+          <li>
+            <a href="./philztimer.html">
+              <div class="classified-head">
+                <span class="classified-title">Philz Coffee Line Timer</span>
+                <span class="classified-route">/philztimer.html</span>
+              </div>
+              <p class="classified-desc">Original 2018 stopwatch utility preserved in the archive.</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <footer class="colophon">
+      <span>THE VIDUR.US · HOSTED ON GITHUB PAGES + CLOUD SERVER</span>
+      <span><a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GITHUB.COM/VIDURM09</a> · <a href="./philztimer.html">ARCHIVE</a></span>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+  <script>
+    let wireItems = [];
+    let activeWire = "ALL";
+
+    function formatRelativeTime(iso) {
+      const diffMs = Date.now() - new Date(iso).getTime();
+      const hrs = Math.max(1, Math.round(diffMs / 3600000));
+      if (hrs < 24) return `${hrs}h ago`;
+      return `${Math.round(hrs / 24)}d ago`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderWire() {
+      const container = document.getElementById("wire-container");
+      if (!container) return;
+      const filtered = activeWire === "ALL" ? wireItems : wireItems.filter((i) => i.cat === activeWire);
+      if (!filtered.length) {
+        container.innerHTML = `<p class="deck">No headlines in this category yet.</p>`;
+        return;
+      }
+      const [lead, ...rest] = filtered.slice(0, 5);
+      container.innerHTML = `
+        <article class="wire-lead">
+          <div class="wire-meta">
+            <span class="wire-tag lead">${escapeHtml(lead.tag)}</span>
+            <span class="wire-source">${escapeHtml(lead.source)} · ${formatRelativeTime(lead.publishedAt)}</span>
+          </div>
+          <h1 class="headline"><a href="${escapeHtml(lead.url)}" target="_blank" rel="noreferrer">${escapeHtml(lead.title)}</a></h1>
+          <p class="deck" style="margin-bottom:0;">${escapeHtml(lead.deck)}</p>
+        </article>
+        <ul class="wire-list">
+          ${rest.map((item) => `
+            <li class="wire-item">
+              <div class="wire-meta">
+                <span class="wire-tag">${escapeHtml(item.tag)}</span>
+                <span class="wire-source">${escapeHtml(item.source)} · ${formatRelativeTime(item.publishedAt)}</span>
+              </div>
+              <h2 class="wire-item-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.title)}</a></h2>
+              <p class="wire-item-deck">${escapeHtml(item.deck)}</p>
+            </li>
+          `).join("")}
+        </ul>
+      `;
+    }
+
+    async function loadMorningWire() {
+      try {
+        const res = await fetch("./feeds.json");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        wireItems = Array.isArray(data.items) ? data.items : [];
+      } catch (_) {
+        wireItems = [];
+      }
+      renderWire();
+    }
+
+    function renderFrontBoxScore(result) {
+      const container = document.getElementById("front-box-score");
+      if (!container) return;
+
+      const summaryDefs = [
+        { label: "24", stop: "Divisadero", group: "24", match: (i) => i.line === "24", accent: false },
+        { label: "22", stop: "Fillmore", group: "22", match: (i) => i.line === "22", accent: false },
+        { label: "38R", stop: "Fillmore", group: "38", match: (i) => i.line === "38R", accent: true },
+        { label: "38", stop: "Scott St", group: "38", match: (i) => i.line === "38", accent: false },
+        { label: "1", stop: "Pierce St", group: "1", match: (i) => i.line === "1", accent: false }
+      ];
+
+      container.innerHTML = summaryDefs.map((def) => {
+        const matches = result.items.filter(def.match);
+        const times = matches.map((m) => (m.mins && m.mins.length ? `${m.mins[0]}m` : "--")).slice(0, 2);
+        return `
+          <a href="./commute/?line=${def.group}" class="box-cell">
+            <div class="box-cell-line ${def.accent ? "accent" : ""}">${def.label}</div>
+            <div class="box-cell-stop">${def.stop}</div>
+            <div class="box-cell-times">${times.length ? times.join(" / ") : "--"}</div>
+          </a>
+        `;
+      }).join("");
+    }
+
+    document.querySelectorAll(".wire-filter").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeWire = btn.dataset.wire;
+        document.querySelectorAll(".wire-filter").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderWire();
+      });
+    });
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      hydrateWeatherEar();
+      loadMorningWire();
+      const transit = await fetchTransitArrivals();
+      hydrateMuniEar(transit);
+      renderFrontBoxScore(transit);
+    });
+  </script>
+</body>
+</html>

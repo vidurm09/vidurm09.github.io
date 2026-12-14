@@ -1,0 +1,50 @@
+{
+  "updatedAt": "2026-12-14T03:00:00+00:00",
+  "items": [
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC · PSYCH ROCK",
+      "source": "Bandcamp Daily",
+      "title": "Psychedelic & Krautrock New Releases Rounding Out the Year",
+      "deck": "Fuzz guitar, analog synths, and motorik grooves highlighted in this week's Bandcamp Daily roundup.",
+      "url": "https://daily.bandcamp.com/",
+      "publishedAt": "2026-12-14T02:15:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Formula 1 Paddock Dispatch: Off-Season Aero & Power Unit Notes",
+      "deck": "Latest technical briefings, driver lineups, and pre-season testing prep from the F1 paddock.",
+      "url": "https://www.autosport.com/f1/",
+      "publishedAt": "2026-12-14T01:30:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "NFL Playoff Picture & Late-Season Standings Update",
+      "deck": "Division races, tiebreaker scenarios, and key matchups heading into the final stretch.",
+      "url": "https://www.espn.com/nfl/",
+      "publishedAt": "2026-12-14T00:45:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC · EDM",
+      "source": "EDM.com",
+      "title": "Fresh Electronic & House Releases to Queue Up This Week",
+      "deck": "New club singles, breakbeat edits, and festival-ready EPs from across electronic music.",
+      "url": "https://edm.com/",
+      "publishedAt": "2026-12-13T23:30:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC · RAP",
+      "source": "Pitchfork",
+      "title": "New Hip-Hop & Rap Album Reviews and Friday Drops",
+      "deck": "Notable full-length rap releases, producer collaborations, and standout tracks.",
+      "url": "https://pitchfork.com/reviews/albums/",
+      "publishedAt": "2026-12-13T22:10:00+00:00"
+    }
+  ]
+}

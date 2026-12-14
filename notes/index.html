@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Log &amp; Notes — THE VIDUR.US</title>
+  <meta name="description" content="Hardware build logs and engineering notes from Vidur Maheshwari, including the ATtiny85 LED-ring breathing guide v3 overhaul." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a href="../commute/" class="ear">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
+          <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+        </a>
+
+        <div class="masthead-center">
+          <div class="masthead-kicker">Field Notes &amp; Hardware Logs</div>
+          <div class="masthead-title"><a href="../">THE VIDUR.US</a></div>
+          <div class="masthead-sub">Bench Notes, Schematics &amp; Architecture Write-Ups</div>
+        </div>
+
+        <a href="../commute/" class="ear">
+          <div class="ear-title red">
+            <span>Pierce St Muni</span>
+            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>22 / 24</span><strong id="ear-muni-row1">-- · --</strong></div>
+          <div class="ear-row"><span>38R / 1</span><strong id="ear-muni-row2">-- · --</strong></div>
+        </a>
+      </div>
+
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../">Front Page</a>
+          <a href="../commute/">Commute</a>
+          <a href="./" aria-current="page">Build Log</a>
+          <a href="../breathe/">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+        <span>BENCH DISPATCHES</span>
+      </div>
+    </header>
+
+    <main>
+      <article class="dispatch-article">
+        <div class="dispatch-meta">Updated December 13, 2026 · Hardware &amp; Firmware · github.com/vidurm09/breathing_guide</div>
+        <h1 class="headline">ATtiny85 LED-Ring Breathing Guide (v3 Overhaul)</h1>
+        <p class="deck">
+          Screen-free ambient breathing pacer built around an ATtiny85, a 37 mm 12-LED WS2812B ring, a Taiss WH148 10 kΩ potentiometer, and a support-free 3D-printable white PLA diffuser. <a href="../breathe/" style="text-decoration: underline; color: var(--green);">Try the live v3 simulator →</a>
+        </p>
+
+        <h2 class="section-rule" style="margin-top: 18px;">
+          <span>Log · 12/13/26 — v3 Firmware, Enclosure &amp; Web Simulator</span>
+          <span>sigh.ino · enclosure.scad</span>
+        </h2>
+        <ul>
+          <li><strong>Firmware (<span class="mono">sigh.ino</span>)</strong>: Migrated from <span class="mono">FastLED</span> to <span class="mono">tinyNeoPixel_Static</span> (ATTinyCore, 8 MHz internal clock) for comfortable 8 KB flash headroom; replaced all floating-point math and blocking <span class="mono">delay()</span> calls with a 30 FPS non-blocking integer state machine.</li>
+          <li><strong>Potentiometer &amp; Pacing</strong>: Fixed boot initialization, added EMA smoothing + hysteresis deadband, and upgraded cyclic sigh timing to <span class="mono">2.5–6.0 s</span> total inhale (steady 220 ms pause + capped 550–850 ms top-off) / <span class="mono">5.0–12.0 s</span> exhale contracting to a 6 o'clock ember anchor with strict <span class="mono">B = 0</span> Night Warm palette + gamma ~2.2 LUT.</li>
+          <li><strong>Session Sleep &amp; Optional I/O</strong>: Added graceful 5-minute fade-out (Balban et al. 2023) into watchdog low-power sleep, plus plug-and-play optional <span class="mono">PB1</span> button (Cyclic Sigh / Coherent / Box + Night Warm ↔ Desk Teal) and ISP-safe <span class="mono">PB3</span> haptic coin motor output.</li>
+          <li><strong>3D Enclosure (<span class="mono">enclosure.scad</span> + STLs)</strong>: Parametric white PLA diffuser cap + optional 2-piece drop-in case sized for the 37 mm ring, WH148 pot, 4×6 cm perfboard, and AEDIKO CR2032 switch holder.</li>
+          <li><strong>Web Simulator (<span class="mono">docs/index.html</span>)</strong>: Zero-dependency 12-LED ring simulator comparing Original v1 vs v3 Lung Bloom — now live at <a href="../breathe/" style="text-decoration: underline;">/breathe/</a>.</li>
+        </ul>
+
+        <h2 class="section-rule" style="margin-top: 18px;">
+          <span>Log · 1/7/25 — First ATtiny85 Bring-Up</span>
+          <span>Arduino Uno ISP</span>
+        </h2>
+        <ul>
+          <li>Flashed initial Blink firmware to the ATtiny85 using an Arduino Uno as ISP (<span class="mono">Sketch &gt; Upload Using Programmer</span>) with a 10 µF capacitor on Uno RESET–GND.</li>
+          <li>Verified stable operation at <strong>3.3V</strong> and mapped initial LED ring wiring.</li>
+        </ul>
+
+        <div class="spec-tables">
+          <table class="gazette-table">
+            <caption>ISP Programming Pinout (8 MHz Internal)</caption>
+            <thead>
+              <tr><th>Arduino Uno</th><th>ATtiny85</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5V</td><td>VCC (Pin 8)</td></tr>
+              <tr><td>GND</td><td>GND (Pin 4)</td></tr>
+              <tr><td>Pin 10</td><td>RESET (Pin 1)</td></tr>
+              <tr><td>Pin 11 / 12 / 13</td><td>PB0 / PB1 / PB2</td></tr>
+            </tbody>
+          </table>
+
+          <table class="gazette-table">
+            <caption>Runtime Pinout (sigh.ino v3)</caption>
+            <thead>
+              <tr><th>ATtiny85 Pin</th><th>Function</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>PB0 (Pin 5)</td><td>LED Ring DI (via 330 Ω)</td></tr>
+              <tr><td>PB4 / A2 (Pin 3)</td><td>WH148 Pot Wiper</td></tr>
+              <tr><td>PB1 (Pin 6)</td><td>Optional Mode/Palette Button</td></tr>
+              <tr><td>PB3 (Pin 2)</td><td>Optional Haptic Coin Motor</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="dispatch-article">
+        <div class="dispatch-meta">December 13, 2026 · Infrastructure · vidur.us</div>
+        <h2 class="headline">Hosting vidur.us on a Hybrid Static + Serverless Stack</h2>
+        <p class="deck">
+          Keeping personal projects zero-maintenance by splitting static web apps and API-backed servers across clean routes:
+        </p>
+        <ul>
+          <li><strong>vidur.us</strong> — Hosted directly from <span class="mono">vidurm09.github.io</span> on GitHub Pages with enforced HTTPS and a scheduled RSS Action for Morning Wire.</li>
+          <li><strong>vidur.us/sf-mtv-weather/</strong> &amp; <strong>/psych/</strong> — Automatically routed under the custom domain from their existing GitHub Pages repositories.</li>
+          <li><strong>transit.vidur.us</strong> — Hardened Flask + Gunicorn container (Cloud Run / Fly.io) reading <span class="mono">TRANSIT_API_KEY</span> from environment variables with 90s caching and configurable SFMTA stop IDs.</li>
+        </ul>
+      </article>
+    </main>
+
+    <footer class="colophon">
+      <span>THE VIDUR.US · BUILD LOG</span>
+      <span><a href="../">← BACK TO FRONT PAGE</a></span>
+    </footer>
+  </div>
+
+  <script src="../app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      hydrateWeatherEar();
+      const transit = await fetchTransitArrivals();
+      hydrateMuniEar(transit);
+    });
+  </script>
+</body>
+</html>

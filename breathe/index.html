@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Breathing Guide — THE VIDUR.US</title>
+  <meta name="description" content="Interactive 12-LED WS2812B breathing pacer simulator (v3 Lung Bloom vs Original v1) paired with Vidur's ATtiny85 hardware build." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../styles.css" />
+  <style>
+    .sim-frame-wrap {
+      border: 1.5px solid var(--rule-strong);
+      background: #0d0c0b;
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .sim-frame-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      background: var(--paper-alt);
+      border-bottom: 1px solid var(--rule-strong);
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+    }
+
+    .sim-iframe {
+      display: block;
+      width: 100%;
+      height: 780px;
+      border: 0;
+      background: #0d0c0b;
+    }
+
+    @media (max-width: 640px) {
+      .sim-iframe {
+        height: 920px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a href="../commute/" class="ear">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
+          <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+        </a>
+
+        <div class="masthead-center">
+          <div class="masthead-kicker">v3 Lung Bloom · ATtiny85 + 12-LED Ring</div>
+          <div class="masthead-title"><a href="../">THE VIDUR.US</a></div>
+          <div class="masthead-sub">Interactive 12-LED WS2812B Breathing Pacer Simulator</div>
+        </div>
+
+        <a href="../commute/" class="ear">
+          <div class="ear-title red">
+            <span>Pierce St Muni</span>
+            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>22 / 24</span><strong id="ear-muni-row1">-- · --</strong></div>
+          <div class="ear-row"><span>38R / 1</span><strong id="ear-muni-row2">-- · --</strong></div>
+        </a>
+      </div>
+
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../">Front Page</a>
+          <a href="../commute/">Commute</a>
+          <a href="../notes/">Build Log</a>
+          <a href="./" aria-current="page">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+        <span>BREATHING GUIDE V3</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="sim-frame-wrap">
+        <div class="sim-frame-bar">
+          <span><strong>LIVE SIMULATOR</strong> · CYCLIC SIGH · COHERENT · BOX (V3 VS V1)</span>
+          <div style="display:flex; flex-wrap:wrap; gap:12px;">
+            <a href="./simulator.html" target="_blank" rel="noreferrer" style="color: var(--green); font-weight: 700;">Fullscreen Simulator ↗</a>
+            <a href="https://github.com/vidurm09/breathing_guide" target="_blank" rel="noreferrer">Repo ↗</a>
+          </div>
+        </div>
+        <iframe
+          id="breathe-sim-iframe"
+          class="sim-iframe"
+          src="./simulator.html"
+          title="ATtiny85 12-LED Breathing Guide Simulator"
+          loading="eager"
+        ></iframe>
+      </div>
+
+      <section class="secondary-grid" style="margin-top: 24px; padding-top: 20px;">
+        <div>
+          <h2 class="section-rule">
+            <span>Modes &amp; Circadian Optics</span>
+            <span>Balban et al. 2023</span>
+          </h2>
+          <ul class="classifieds">
+            <li style="padding-top: 2px;">
+              <div class="classified-head">
+                <span class="classified-title">Cyclic Sighing (Default)</span>
+                <span class="classified-route">2.5–6s in / 5–12s out</span>
+              </div>
+              <p class="classified-desc">Double nasal inhale (steady 220 ms pause + capped 550–850 ms top-off) into a long passive-recoil exhale contracting to a 6 o'clock ember anchor.</p>
+            </li>
+            <li>
+              <div class="classified-head">
+                <span class="classified-title">Coherent &amp; Box Breathing</span>
+                <span class="classified-route">Optional PB1 Button</span>
+              </div>
+              <p class="classified-desc">Smooth 4.5–6.5 s resonance breathing (0.1 Hz HRV sync) or equal 3–6 s box breathing with subtle hold shimmer.</p>
+            </li>
+            <li>
+              <div class="classified-head">
+                <span class="classified-title">Night Warm (B = 0) &amp; 5-Min Standby</span>
+                <span class="classified-route">Zero Blue Light</span>
+              </div>
+              <p class="classified-desc">Strict zero-blue circadian palette + gentle 5:00 fade-out into watchdog low-power sleep (wakes on knob turn).</p>
+            </li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="section-rule">
+            <span>Hardware &amp; 3D Enclosure</span>
+            <a href="../notes/">Full Build Log →</a>
+          </h2>
+          <ul class="classifieds">
+            <li style="padding-top: 2px;">
+              <a href="https://github.com/vidurm09/breathing_guide/blob/main/sigh.ino" target="_blank" rel="noreferrer">
+                <div class="classified-head">
+                  <span class="classified-title">ATtiny85 Firmware (sigh.ino)</span>
+                  <span class="classified-route">30 FPS Integer FSM ↗</span>
+                </div>
+                <p class="classified-desc">Uses tinyNeoPixel_Static at 8 MHz with EMA pot smoothing, optional PB1 button, and ISP-safe PB3 haptic motor driver.</p>
+              </a>
+            </li>
+            <li>
+              <a href="https://github.com/vidurm09/breathing_guide/blob/main/enclosure.scad" target="_blank" rel="noreferrer">
+                <div class="classified-head">
+                  <span class="classified-title">White PLA Diffuser &amp; Case</span>
+                  <span class="classified-route">OpenSCAD + STLs ↗</span>
+                </div>
+                <p class="classified-desc">Support-free parametric diffuser cap + 2-piece drop-in case sized for the 37 mm 12-LED ring, WH148 pot, and 4×6 cm perfboard.</p>
+              </a>
+            </li>
+            <li>
+              <a href="https://wokwi.com/projects/new/attiny85" target="_blank" rel="noreferrer">
+                <div class="classified-head">
+                  <span class="classified-title">Wokwi AVR Circuit Sim</span>
+                  <span class="classified-route">diagram.json ↗</span>
+                </div>
+                <p class="classified-desc">Ready-to-run virtual ATtiny85 circuit included in the repository for testing firmware changes in-browser.</p>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <span>SOURCE: GITHUB.COM/VIDURM09/BREATHING_GUIDE (DOCS/INDEX.HTML)</span>
+      <span><a href="../notes/">READ FULL BUILD LOG →</a></span>
+    </footer>
+  </div>
+
+  <script src="../app.js"></script>
+  <script>
+    const simFrame = document.getElementById("breathe-sim-iframe");
+    if (simFrame) {
+      simFrame.addEventListener("load", () => {
+        try {
+          const doc = simFrame.contentDocument;
+          if (doc && doc.documentElement) {
+            const h = Math.max(doc.documentElement.scrollHeight, 720);
+            simFrame.style.height = `${h + 12}px`;
+          }
+        } catch (_) {}
+      });
+    }
+
+    document.addEventListener("DOMContentLoaded", async () => {
+      hydrateWeatherEar();
+      const transit = await fetchTransitArrivals();
+      hydrateMuniEar(transit);
+    });
+  </script>
+</body>
+</html>
