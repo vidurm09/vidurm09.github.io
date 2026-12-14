@@ -138,10 +138,17 @@
   <script src="../app.js"></script>
   <script>
     const STORAGE_KEY = "vidur_pierce_stops_v1";
-    let activeLine = "ALL";
+    const initialLineParam = new URLSearchParams(window.location.search).get("line");
+    let activeLine = ["24", "22", "38", "1"].includes(initialLineParam) ? initialLineParam : "ALL";
     let activeDir = "ALL";
     let latestItems = [];
     let isLive = false;
+
+    if (activeLine !== "ALL") {
+      document.querySelectorAll(".line-filter").forEach((b) => {
+        b.setAttribute("aria-pressed", b.dataset.line === activeLine ? "true" : "false");
+      });
+    }
 
     function loadEnabledStopIds() {
       const urlStops = new URLSearchParams(window.location.search).get("stops");

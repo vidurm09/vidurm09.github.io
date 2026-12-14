@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>THE VIDUR.US — Vidur Maheshwari</title>
-  <meta name="description" content="Vidur Maheshwari's personal hub in San Francisco — SF/MTV weather, Pierce St Muni tracker, web utilities, and hardware build logs." />
+  <meta name="description" content="Vidur Maheshwari's personal hub in San Francisco — SF/MTV weather, Pierce St Muni tracker, Morning Wire headlines, web utilities, and hardware build logs." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
@@ -33,7 +33,7 @@
         <div class="masthead-center">
           <div class="masthead-kicker">San Francisco · San Jose · Berkeley</div>
           <div class="masthead-title"><a href="./">THE VIDUR.US</a></div>
-          <div class="masthead-sub">Personal Dispatch, Transit Telemetry &amp; Hardware Notes</div>
+          <div class="masthead-sub">Daily Wire, Transit Telemetry &amp; Hardware Notes</div>
         </div>
 
         <!-- Right Ear: Live Pierce St Muni -->
@@ -69,53 +69,60 @@
 
     <!-- Main Two-Column Front Page -->
     <main class="front-grid">
-      <!-- Lead Column -->
+      <!-- Lead Column: Pierce St Box Score at top + Morning Wire below -->
       <section class="col-lead">
-        <div class="kicker">Lead Dispatch · San Francisco</div>
-        <h1 class="headline">
-          One Domain for SF Commute Telemetry, Side Projects &amp; Hardware Logs
-        </h1>
-        <p class="deck">
-          Homepage of <strong>Vidur Maheshwari</strong> — software engineer living in San Francisco, originally from San Jose and a UC Berkeley grad. Instead of a static resume, this front page is a daily launchpad for Bay Area utilities, server-backed tools, and weekend hardware notes.
-        </p>
-
-        <!-- Box Score: 1626 Pierce St Stops -->
+        <!-- Box Score: 1626 Pierce St Stops (Top for instant glance) -->
         <div class="box-score">
           <div class="box-score-head">
             <span>Box Score: 1626 Pierce St Stops</span>
             <a href="./commute/" style="color: var(--green);">Full Board &amp; Stop Config →</a>
           </div>
           <div id="front-box-score" class="box-score-grid">
-            <div class="box-cell">
+            <a href="./commute/?line=24" class="box-cell">
               <div class="box-cell-line">24</div>
               <div class="box-cell-stop">Divisadero</div>
               <div class="box-cell-times">-- / --</div>
-            </div>
-            <div class="box-cell">
+            </a>
+            <a href="./commute/?line=22" class="box-cell">
               <div class="box-cell-line">22</div>
               <div class="box-cell-stop">Fillmore</div>
               <div class="box-cell-times">-- / --</div>
-            </div>
-            <div class="box-cell">
+            </a>
+            <a href="./commute/?line=38" class="box-cell">
               <div class="box-cell-line accent">38R</div>
               <div class="box-cell-stop">Fillmore</div>
               <div class="box-cell-times">-- / --</div>
-            </div>
-            <div class="box-cell">
+            </a>
+            <a href="./commute/?line=38" class="box-cell">
               <div class="box-cell-line">38</div>
               <div class="box-cell-stop">Scott St</div>
               <div class="box-cell-times">-- / --</div>
-            </div>
-            <div class="box-cell">
+            </a>
+            <a href="./commute/?line=1" class="box-cell">
               <div class="box-cell-line">1</div>
               <div class="box-cell-stop">Pierce St</div>
               <div class="box-cell-times">-- / --</div>
-            </div>
+            </a>
           </div>
+        </div>
+
+        <!-- Morning Wire (RSS Auto-Updated via GitHub Action -> feeds.json) -->
+        <div class="wire-header">
+          <span class="wire-title">Morning Wire</span>
+          <div class="wire-filters" role="group" aria-label="Filter Morning Wire">
+            <button type="button" class="btn wire-filter" data-wire="ALL" aria-pressed="true">All</button>
+            <button type="button" class="btn wire-filter" data-wire="MUSIC" aria-pressed="false">New Music</button>
+            <button type="button" class="btn wire-filter" data-wire="F1" aria-pressed="false">F1</button>
+            <button type="button" class="btn wire-filter" data-wire="NFL" aria-pressed="false">NFL</button>
+          </div>
+        </div>
+
+        <div id="wire-container">
+          <p class="deck">Loading Morning Wire…</p>
         </div>
       </section>
 
-      <!-- Right Column: Directory & Classifieds -->
+      <!-- Right Column: Directory & Live Apps -->
       <aside class="col-side">
         <h2 class="section-rule">
           <span>Directory &amp; Live Apps</span>
@@ -226,33 +233,105 @@
 
   <script src="./app.js"></script>
   <script>
+    let wireItems = [];
+    let activeWire = "ALL";
+
+    function formatRelativeTime(iso) {
+      const diffMs = Date.now() - new Date(iso).getTime();
+      const hrs = Math.max(1, Math.round(diffMs / 3600000));
+      if (hrs < 24) return `${hrs}h ago`;
+      return `${Math.round(hrs / 24)}d ago`;
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function renderWire() {
+      const container = document.getElementById("wire-container");
+      if (!container) return;
+      const filtered = activeWire === "ALL" ? wireItems : wireItems.filter((i) => i.cat === activeWire);
+      if (!filtered.length) {
+        container.innerHTML = `<p class="deck">No headlines in this category yet.</p>`;
+        return;
+      }
+      const [lead, ...rest] = filtered.slice(0, 5);
+      container.innerHTML = `
+        <article class="wire-lead">
+          <div class="wire-meta">
+            <span class="wire-tag lead">${escapeHtml(lead.tag)}</span>
+            <span class="wire-source">${escapeHtml(lead.source)} · ${formatRelativeTime(lead.publishedAt)}</span>
+          </div>
+          <h1 class="headline"><a href="${escapeHtml(lead.url)}" target="_blank" rel="noreferrer">${escapeHtml(lead.title)}</a></h1>
+          <p class="deck" style="margin-bottom:0;">${escapeHtml(lead.deck)}</p>
+        </article>
+        <ul class="wire-list">
+          ${rest.map((item) => `
+            <li class="wire-item">
+              <div class="wire-meta">
+                <span class="wire-tag">${escapeHtml(item.tag)}</span>
+                <span class="wire-source">${escapeHtml(item.source)} · ${formatRelativeTime(item.publishedAt)}</span>
+              </div>
+              <h2 class="wire-item-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.title)}</a></h2>
+              <p class="wire-item-deck">${escapeHtml(item.deck)}</p>
+            </li>
+          `).join("")}
+        </ul>
+      `;
+    }
+
+    async function loadMorningWire() {
+      try {
+        const res = await fetch("./feeds.json");
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        wireItems = Array.isArray(data.items) ? data.items : [];
+      } catch (_) {
+        wireItems = [];
+      }
+      renderWire();
+    }
+
     function renderFrontBoxScore(result) {
       const container = document.getElementById("front-box-score");
       if (!container) return;
 
       const summaryDefs = [
-        { label: "24", stop: "Divisadero", match: (i) => i.line === "24", accent: false },
-        { label: "22", stop: "Fillmore", match: (i) => i.line === "22", accent: false },
-        { label: "38R", stop: "Fillmore", match: (i) => i.line === "38R", accent: true },
-        { label: "38", stop: "Scott St", match: (i) => i.line === "38", accent: false },
-        { label: "1", stop: "Pierce St", match: (i) => i.line === "1", accent: false }
+        { label: "24", stop: "Divisadero", group: "24", match: (i) => i.line === "24", accent: false },
+        { label: "22", stop: "Fillmore", group: "22", match: (i) => i.line === "22", accent: false },
+        { label: "38R", stop: "Fillmore", group: "38", match: (i) => i.line === "38R", accent: true },
+        { label: "38", stop: "Scott St", group: "38", match: (i) => i.line === "38", accent: false },
+        { label: "1", stop: "Pierce St", group: "1", match: (i) => i.line === "1", accent: false }
       ];
 
       container.innerHTML = summaryDefs.map((def) => {
         const matches = result.items.filter(def.match);
         const times = matches.map((m) => (m.mins && m.mins.length ? `${m.mins[0]}m` : "--")).slice(0, 2);
         return `
-          <div class="box-cell">
+          <a href="./commute/?line=${def.group}" class="box-cell">
             <div class="box-cell-line ${def.accent ? "accent" : ""}">${def.label}</div>
             <div class="box-cell-stop">${def.stop}</div>
             <div class="box-cell-times">${times.length ? times.join(" / ") : "--"}</div>
-          </div>
+          </a>
         `;
       }).join("");
     }
 
+    document.querySelectorAll(".wire-filter").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeWire = btn.dataset.wire;
+        document.querySelectorAll(".wire-filter").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderWire();
+      });
+    });
+
     document.addEventListener("DOMContentLoaded", async () => {
       hydrateWeatherEar();
+      loadMorningWire();
       const transit = await fetchTransitArrivals();
       hydrateMuniEar(transit);
       renderFrontBoxScore(transit);
