@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Commute Edition — THE VIDUR.US</title>
+  <meta name="description" content="Live San Francisco & Mountain View weather alongside configurable SF Muni arrivals for 1626 Pierce St." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <div class="ear">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
+          <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+        </div>
+
+        <div class="masthead-center">
+          <div class="masthead-kicker">Commute Edition · 1626 Pierce St</div>
+          <div class="masthead-title"><a href="../">THE VIDUR.US</a></div>
+          <div class="masthead-sub">SF ↔ Mountain View Weather &amp; Live Muni Box Score</div>
+        </div>
+
+        <div class="ear">
+          <div class="ear-title red">
+            <span>Pierce St Muni</span>
+            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>22 / 24</span><strong id="ear-muni-row1">-- · --</strong></div>
+          <div class="ear-row"><span>38R / 1</span><strong id="ear-muni-row2">-- · --</strong></div>
+        </div>
+      </div>
+
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../">Front Page</a>
+          <a href="./" aria-current="page">Commute</a>
+          <a href="../notes/">Build Log</a>
+          <a href="../breathe/">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+        <span id="feed-mode-label">CHECKING TRANSIT.VIDUR.US</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- Weather Section -->
+      <div class="section-rule">
+        <span>Microclimate Comparison (Open-Meteo Live)</span>
+        <a href="https://vidurm09.github.io/sf-mtv-weather/" target="_blank" rel="noreferrer">Full Chart View ↗</a>
+      </div>
+
+      <div class="weather-cards">
+        <div class="weather-card">
+          <div class="weather-card-top">
+            <div>
+              <div class="kicker green" style="margin-bottom: 4px;">San Francisco · Lower Pac Heights</div>
+              <div id="sf-temp" class="weather-temp">--°F</div>
+            </div>
+            <div id="sf-meta" class="weather-meta">Loading forecast…</div>
+          </div>
+          <div id="sf-spark" class="sparkline-wrap"></div>
+        </div>
+
+        <div class="weather-card">
+          <div class="weather-card-top">
+            <div>
+              <div class="kicker" style="margin-bottom: 4px; color: var(--gold);">Mountain View · Peninsula</div>
+              <div id="mtv-temp" class="weather-temp">--°F</div>
+            </div>
+            <div id="mtv-meta" class="weather-meta">Loading forecast…</div>
+          </div>
+          <div id="mtv-spark" class="sparkline-wrap"></div>
+        </div>
+      </div>
+
+      <!-- Muni Section -->
+      <div class="section-rule">
+        <span>Pierce St Muni Departures (10 Verified Defaults)</span>
+        <span id="refresh-status">Auto-refreshes every 30s</span>
+      </div>
+
+      <div class="controls-bar">
+        <div class="btn-group" role="group" aria-label="Filter by Muni line">
+          <button type="button" class="btn line-filter" data-line="ALL" aria-pressed="true">All</button>
+          <button type="button" class="btn line-filter" data-line="24" aria-pressed="false">24</button>
+          <button type="button" class="btn line-filter" data-line="22" aria-pressed="false">22</button>
+          <button type="button" class="btn line-filter" data-line="38" aria-pressed="false">38 / 38R</button>
+          <button type="button" class="btn line-filter" data-line="1" aria-pressed="false">1</button>
+        </div>
+
+        <div class="btn-group">
+          <select id="dir-filter" class="control-select" aria-label="Direction filter">
+            <option value="ALL">Both Directions</option>
+            <option value="Inbound">Inbound</option>
+            <option value="Outbound">Outbound</option>
+          </select>
+          <button id="toggle-config" type="button" class="btn">Configure Stops</button>
+          <button id="refresh-btn" type="button" class="btn primary">Refresh</button>
+        </div>
+      </div>
+
+      <!-- Configurable Stop Drawer -->
+      <div id="config-drawer" class="config-drawer hidden">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
+          <div>
+            <div class="mono" style="font-size:12px; font-weight:700;">CONFIGURABLE SFMTA STOP IDS (1626 PIERCE ST)</div>
+            <div style="font-size:12.5px; color:var(--ink-soft);">Saved in your URL (<span class="mono">?stops=...</span>) and browser storage.</div>
+          </div>
+          <form id="add-stop-form" style="display:flex; gap:6px;">
+            <input id="new-stop-id" class="control-input" type="text" maxlength="6" placeholder="Add 5-digit ID" />
+            <button type="submit" class="btn primary">Add</button>
+          </form>
+        </div>
+        <div id="stop-checkboxes" class="stop-checkboxes"></div>
+      </div>
+
+      <div id="arrivals-table" class="arrivals-table">
+        <div style="padding:20px; text-align:center; font-family:var(--font-mono); font-size:12px; color:var(--ink-muted);">
+          Loading Pierce St arrivals…
+        </div>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <span>DATA: OPEN-METEO (LIVE) · 511.ORG VIA TRANSIT.VIDUR.US</span>
+      <span><a href="../">← BACK TO FRONT PAGE</a></span>
+    </footer>
+  </div>
+
+  <script src="../app.js"></script>
+  <script>
+    const STORAGE_KEY = "vidur_pierce_stops_v1";
+    let activeLine = "ALL";
+    let activeDir = "ALL";
+    let latestItems = [];
+    let isLive = false;
+
+    function loadEnabledStopIds() {
+      const urlStops = new URLSearchParams(window.location.search).get("stops");
+      if (urlStops) {
+        return urlStops.split(",").map((s) => s.trim()).filter((s) => /^\d{4,6}$/.test(s));
+      }
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null");
+        if (Array.isArray(saved) && saved.length) return saved;
+      } catch (_) {}
+      return VIDUR_CONFIG.defaultStops.map((s) => s.id);
+    }
+
+    let enabledStopIds = loadEnabledStopIds();
+
+    function persistStopIds() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(enabledStopIds));
+      } catch (_) {}
+      const url = new URL(window.location.href);
+      url.searchParams.set("stops", enabledStopIds.join(","));
+      window.history.replaceState({}, "", url);
+    }
+
+    function renderConfigCheckboxes() {
+      const container = document.getElementById("stop-checkboxes");
+      const known = [...VIDUR_CONFIG.defaultStops];
+      enabledStopIds.forEach((id) => {
+        if (!known.some((s) => s.id === id)) {
+          known.push({ id, line: "CUSTOM", intersection: `Custom Stop #${id}`, direction: "Custom" });
+        }
+      });
+
+      container.innerHTML = known.map((s) => `
+        <label class="stop-check">
+          <input type="checkbox" data-id="${s.id}" ${enabledStopIds.includes(s.id) ? "checked" : ""} />
+          <strong>${s.line}</strong>
+          <span>${s.intersection}</span>
+          <span style="margin-left:auto; color:var(--ink-muted);">#${s.id}</span>
+        </label>
+      `).join("");
+
+      container.querySelectorAll("input[type=checkbox]").forEach((cb) => {
+        cb.addEventListener("change", () => {
+          const id = cb.dataset.id;
+          if (cb.checked) {
+            if (!enabledStopIds.includes(id)) enabledStopIds.push(id);
+          } else {
+            enabledStopIds = enabledStopIds.filter((x) => x !== id);
+          }
+          persistStopIds();
+          refreshTransit();
+        });
+      });
+    }
+
+    function renderArrivalsTable() {
+      const container = document.getElementById("arrivals-table");
+      const filtered = latestItems.filter((item) => {
+        if (activeLine !== "ALL" && item.group !== activeLine) return false;
+        if (activeDir !== "ALL" && item.direction !== activeDir) return false;
+        return true;
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div style="padding:20px; text-align:center; font-family:var(--font-mono); font-size:12px; color:var(--ink-muted);">No stops match the current filter.</div>`;
+        return;
+      }
+
+      container.innerHTML = filtered.map((item) => {
+        const nextStr = item.mins.length > 1 ? `Next: ${item.mins[1]} min` : "Single prediction";
+        return `
+          <div class="arrival-row">
+            <div class="arrival-left">
+              <div class="line-badge ${item.line === "38R" ? "rapid" : ""}">${item.line}</div>
+              <div>
+                <div class="arrival-dest">${item.destination}</div>
+                <div class="arrival-sub">${item.intersection} · #${item.id} · ${item.direction}</div>
+              </div>
+            </div>
+            <div class="arrival-right">
+              <div class="arrival-min">${item.mins[0]} min</div>
+              <div class="arrival-next">${nextStr}</div>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function refreshTransit() {
+      const result = await fetchTransitArrivals(enabledStopIds);
+      isLive = result.live;
+      latestItems = result.items;
+      hydrateMuniEar(result);
+      document.getElementById("feed-mode-label").textContent = isLive
+        ? "TRANSIT.VIDUR.US · LIVE"
+        : "PREVIEW MODE (DEPLOY TRANSIT.VIDUR.US FOR LIVE)";
+      renderArrivalsTable();
+    }
+
+    async function hydrateFullWeather() {
+      const liveData = await hydrateWeatherEar();
+      const data = liveData || {
+        sf: { temp: 58, feelsLike: 56, wind: 11, condition: "Offline Preview", high: 61, low: 50, hourlyTemps: [52, 54, 56, 58, 60, 61, 60, 59, 58, 56, 54, 52, 51] },
+        mtv: { temp: 67, feelsLike: 66, wind: 6, condition: "Offline Preview", high: 71, low: 51, hourlyTemps: [54, 58, 62, 66, 69, 71, 70, 68, 66, 63, 59, 56, 54] }
+      };
+      document.getElementById("sf-temp").textContent = `${data.sf.temp}°F`;
+      document.getElementById("sf-meta").innerHTML = `
+        <strong>${data.sf.condition}</strong><br />
+        Feels ${data.sf.feelsLike}° · Wind ${data.sf.wind} mph<br />
+        H ${data.sf.high}° · L ${data.sf.low}°
+      `;
+      document.getElementById("sf-spark").innerHTML = renderSparklineSvg(data.sf.hourlyTemps, "#14452f");
+
+      document.getElementById("mtv-temp").textContent = `${data.mtv.temp}°F`;
+      document.getElementById("mtv-meta").innerHTML = `
+        <strong>${data.mtv.condition}</strong><br />
+        Feels ${data.mtv.feelsLike}° · Wind ${data.mtv.wind} mph<br />
+        H ${data.mtv.high}° · L ${data.mtv.low}°
+      `;
+      document.getElementById("mtv-spark").innerHTML = renderSparklineSvg(data.mtv.hourlyTemps, "#b83227");
+    }
+
+    document.querySelectorAll(".line-filter").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeLine = btn.dataset.line;
+        document.querySelectorAll(".line-filter").forEach((b) => b.setAttribute("aria-pressed", b === btn ? "true" : "false"));
+        renderArrivalsTable();
+      });
+    });
+
+    document.getElementById("dir-filter").addEventListener("change", (e) => {
+      activeDir = e.target.value;
+      renderArrivalsTable();
+    });
+
+    document.getElementById("toggle-config").addEventListener("click", () => {
+      document.getElementById("config-drawer").classList.toggle("hidden");
+    });
+
+    document.getElementById("add-stop-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const input = document.getElementById("new-stop-id");
+      const val = input.value.trim();
+      if (!/^\d{4,6}$/.test(val)) return;
+      if (!enabledStopIds.includes(val)) enabledStopIds.push(val);
+      input.value = "";
+      persistStopIds();
+      renderConfigCheckboxes();
+      refreshTransit();
+    });
+
+    document.getElementById("refresh-btn").addEventListener("click", refreshTransit);
+
+    document.addEventListener("DOMContentLoaded", () => {
+      renderConfigCheckboxes();
+      hydrateFullWeather();
+      refreshTransit();
+      setInterval(refreshTransit, 30000);
+    });
+  </script>
+</body>
+</html>

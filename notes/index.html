@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Build Log &amp; Notes — THE VIDUR.US</title>
+  <meta name="description" content="Hardware build logs and engineering notes from Vidur Maheshwari, including the ATTiny85 LED-ring breathing guide." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a href="../commute/" class="ear">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
+          <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+        </a>
+
+        <div class="masthead-center">
+          <div class="masthead-kicker">Field Notes &amp; Hardware Logs</div>
+          <div class="masthead-title"><a href="../">THE VIDUR.US</a></div>
+          <div class="masthead-sub">Bench Notes, Schematics &amp; Architecture Write-Ups</div>
+        </div>
+
+        <a href="../commute/" class="ear">
+          <div class="ear-title red">
+            <span>Pierce St Muni</span>
+            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>22 / 24</span><strong id="ear-muni-row1">-- · --</strong></div>
+          <div class="ear-row"><span>38R / 1</span><strong id="ear-muni-row2">-- · --</strong></div>
+        </a>
+      </div>
+
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../">Front Page</a>
+          <a href="../commute/">Commute</a>
+          <a href="./" aria-current="page">Build Log</a>
+          <a href="../breathe/">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
+        </nav>
+        <span>BENCH DISPATCHES</span>
+      </div>
+    </header>
+
+    <main>
+      <article class="dispatch-article">
+        <div class="dispatch-meta">January 7, 2025 · Hardware · github.com/vidurm09/breathing_guide</div>
+        <h1 class="headline">Programming an ATTiny85 LED-Ring Breathing Guide</h1>
+        <p class="deck">
+          Bench notes from building a standalone 3.3V physiological-sigh pacer using an ATTiny85 microcontroller, a potentiometer for speed control, and an addressable LED ring (<span class="mono">sigh.ino</span>).
+        </p>
+
+        <ul>
+          <li>Flashed initial Blink firmware to the ATTiny85 using an Arduino Uno as an ISP programmer.</li>
+          <li>Noted the decoupling capacitor recommendation to improve ATTiny85-20PU stability during programming.</li>
+          <li>Use <span class="mono">Sketch &gt; Upload Using Programmer</span> in Arduino IDE to flash cleanly.</li>
+          <li>Verified stable runtime operation at <strong>3.3V</strong>.</li>
+          <li>Next milestone: Smooth LED light-ring pacing curve + browser companion at <a href="../breathe/" style="text-decoration: underline;">/breathe/</a>.</li>
+        </ul>
+
+        <div class="spec-tables">
+          <table class="gazette-table">
+            <caption>ISP Programming Pinout</caption>
+            <thead>
+              <tr><th>Arduino Uno</th><th>ATTiny85</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>5V / 3.3V</td><td>5V</td></tr>
+              <tr><td>GND</td><td>GND</td></tr>
+              <tr><td>Pin 10</td><td>Reset</td></tr>
+              <tr><td>Pin 11 / 12 / 13</td><td>0 / 1 / 2</td></tr>
+            </tbody>
+          </table>
+
+          <table class="gazette-table">
+            <caption>Runtime I/O Pinout</caption>
+            <thead>
+              <tr><th>ATTiny85 Pin</th><th>Connected Component</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>4 / A2</td><td>Potentiometer Signal</td></tr>
+              <tr><td>0</td><td>LED Light Ring DI</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="dispatch-article">
+        <div class="dispatch-meta">December 13, 2026 · Infrastructure · vidur.us</div>
+        <h2 class="headline">Hosting vidur.us on a Hybrid Static + Serverless Stack</h2>
+        <p class="deck">
+          Keeping personal projects zero-maintenance by splitting static web apps and API-backed servers across clean routes:
+        </p>
+        <ul>
+          <li><strong>vidur.us</strong> — Hosted directly from <span class="mono">vidurm09.github.io</span> on GitHub Pages with enforced HTTPS.</li>
+          <li><strong>vidur.us/sf-mtv-weather/</strong> &amp; <strong>/psych/</strong> — Automatically routed under the custom domain from their existing GitHub Pages repositories.</li>
+          <li><strong>transit.vidur.us</strong> — Hardened Flask + Gunicorn container (Cloud Run / Fly.io) reading <span class="mono">TRANSIT_API_KEY</span> from environment variables with 90s caching and configurable SFMTA stop IDs.</li>
+        </ul>
+      </article>
+    </main>
+
+    <footer class="colophon">
+      <span>THE VIDUR.US · BUILD LOG</span>
+      <span><a href="../">← BACK TO FRONT PAGE</a></span>
+    </footer>
+  </div>
+
+  <script src="../app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", async () => {
+      hydrateWeatherEar();
+      const transit = await fetchTransitArrivals();
+      hydrateMuniEar(transit);
+    });
+  </script>
+</body>
+</html>
