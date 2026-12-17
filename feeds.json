@@ -1,50 +1,95 @@
 {
-  "updatedAt": "2026-12-14T03:00:00+00:00",
+  "updatedAt": "2026-12-17T02:29:50.622384+00:00",
   "items": [
     {
       "cat": "MUSIC",
-      "tag": "NEW MUSIC · PSYCH ROCK",
-      "source": "Bandcamp Daily",
-      "title": "Psychedelic & Krautrock New Releases Rounding Out the Year",
-      "deck": "Fuzz guitar, analog synths, and motorik grooves highlighted in this week's Bandcamp Daily roundup.",
-      "url": "https://daily.bandcamp.com/",
-      "publishedAt": "2026-12-14T02:15:00+00:00"
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to 2027 Lineup",
+      "deck": "The festival's Phase 2 lineup adds over 80 acts, including a handful of first-time b2b sets. The post Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to\u2026",
+      "url": "https://edm.com/events/ultra-phase-2-lineup-2027/",
+      "publishedAt": "2026-12-16T19:58:26+00:00"
     },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
-      "title": "Formula 1 Paddock Dispatch: Off-Season Aero & Power Unit Notes",
-      "deck": "Latest technical briefings, driver lineups, and pre-season testing prep from the F1 paddock.",
-      "url": "https://www.autosport.com/f1/",
-      "publishedAt": "2026-12-14T01:30:00+00:00"
+      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
+      "deck": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday.\u2026",
+      "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-16T17:03:19+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "NFL Playoff Picture & Late-Season Standings Update",
-      "deck": "Division races, tiebreaker scenarios, and key matchups heading into the final stretch.",
-      "url": "https://www.espn.com/nfl/",
-      "publishedAt": "2026-12-14T00:45:00+00:00"
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Ferrari reveals name and launch date for 2027 F1 car",
+      "deck": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello.\u2026",
+      "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-16T17:00:02+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+      "deck": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old\u2026",
+      "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-16T16:49:01+00:00"
     },
     {
       "cat": "MUSIC",
-      "tag": "NEW MUSIC · EDM",
-      "source": "EDM.com",
-      "title": "Fresh Electronic & House Releases to Queue Up This Week",
-      "deck": "New club singles, breakbeat edits, and festival-ready EPs from across electronic music.",
-      "url": "https://edm.com/",
-      "publishedAt": "2026-12-13T23:30:00+00:00"
+      "tag": "NEW RELEASE",
+      "source": "Bandcamp Daily",
+      "title": "Underground Medicine #10 \u2013 Best of 2026",
+      "deck": "A supersized stack of 7-inches, 12-inches, cassettes, digital downloads, and CDs\u2014yes, CDs\u2014that made 2026 a banner year for underground music. Read full story on\u2026",
+      "url": "https://daily.bandcamp.com/underground-medicine/underground-medicine-10-best-of-2026",
+      "publishedAt": "2026-12-16T14:55:34+00:00"
     },
     {
       "cat": "MUSIC",
-      "tag": "NEW MUSIC · RAP",
+      "tag": "NEW MUSIC \u00b7 RAP",
+      "source": "Bandcamp Daily",
+      "title": "The Best Hip-Hop of 2026",
+      "deck": "Our guide to the year\u2019s best rap records. Read full story on the Bandcamp Daily .",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-hip-hop-of-2026",
+      "publishedAt": "2026-12-16T14:55:21+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 RAP",
       "source": "Pitchfork",
-      "title": "New Hip-Hop & Rap Album Reviews and Friday Drops",
-      "deck": "Notable full-length rap releases, producer collaborations, and standout tracks.",
-      "url": "https://pitchfork.com/reviews/albums/",
-      "publishedAt": "2026-12-13T22:10:00+00:00"
+      "title": "NITROUS",
+      "deck": "The monocultural rap star knows how to make his albums feel like an event, but the music itself barely leaves an impression.",
+      "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
+      "publishedAt": "2026-12-16T05:02:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Archives",
+      "deck": "With members now split between France and England, the band collaborated virtually for its fifth album, embracing a mode of leisurely tinkering that yields\u2026",
+      "url": "https://pitchfork.com/reviews/albums/vanishing-twin-archives/",
+      "publishedAt": "2026-12-16T05:01:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "Pitchfork",
+      "title": "Greatest swamp hits",
+      "deck": "Working in a lineage of bizarre and enchanted electronic pop, the Norwegian artist\u2019s icy synths and sugary rave-ups feel simultaneously sensuous and mischievous.",
+      "url": "https://pitchfork.com/reviews/albums/lene-3000-greatest-swamp-hits/",
+      "publishedAt": "2026-12-16T05:00:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "JBL\u2019s 3,000-Pair Headphone Giveaway Was One of Miami Art Week\u2019s Biggest Surprises",
+      "deck": "The five-night giveaway at Factory Town\u2019s Factory Basel reached everyone from internationally recognized DJs and VIP guests to emerging local talent taking the\u2026",
+      "url": "https://edm.com/gear-tech/jbl-3000-pair-headphone-giveaway-miami-art-week/",
+      "publishedAt": "2026-12-15T23:08:15+00:00"
     }
   ]
 }
