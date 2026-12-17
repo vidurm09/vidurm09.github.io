@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-17T12:29:57.446909+00:00",
+  "updatedAt": "2026-12-17T21:50:04.668223+00:00",
   "items": [
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "IDMAs Reveal 2027 Categories, Advisory Board and New Nomination Process",
+      "deck": "The road to the 2027 International Dance Music Awards now starts with an online access request and ends with a fan vote that runs through February. The post IDMAs\u2026",
+      "url": "https://edm.com/news/idmas-2027-categories-advisory-board-new-nomination-process/",
+      "publishedAt": "2026-12-17T17:52:17+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
+      "deck": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as \u201cour year\u201d during its title drought in the ground effect era. The Silver Arrows\u2026",
+      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-17T17:00:03+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW RELEASE",
+      "source": "Bandcamp Daily",
+      "title": "The Best Video Game Music of 2026",
+      "deck": "Revisiting the best soundtracks and scores of the past 12 months. Read full story on the Bandcamp Daily .",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026",
+      "publishedAt": "2026-12-17T14:59:12+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW RELEASE",
+      "source": "Bandcamp Daily",
+      "title": "The Best Metal Albums of 2026",
+      "deck": "These are the best heavy records of 2026. Read full story on the Bandcamp Daily .",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026",
+      "publishedAt": "2026-12-17T14:59:05+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -18,15 +54,6 @@
       "deck": "Opened Audi\u2019s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight\u2026",
       "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "publishedAt": "2026-12-17T08:27:32+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
-      "deck": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions;\u2026",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "publishedAt": "2026-12-17T08:23:16+00:00"
     },
     {
       "cat": "MUSIC",
@@ -51,7 +78,7 @@
       "tag": "ALBUM REVIEW",
       "source": "Pitchfork",
       "title": "My Piledriver Heart",
-      "deck": "TK",
+      "deck": "Kali Priya Flanagan\u2019s richly textured songwriting evokes cloud rock and brooding slowcore but speaks a private dream language of its own.",
       "url": "https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart/",
       "publishedAt": "2026-12-17T05:00:00+00:00"
     },
@@ -63,33 +90,6 @@
       "deck": "The festival's Phase 2 lineup adds over 80 acts, including a handful of first-time b2b sets. The post Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to\u2026",
       "url": "https://edm.com/events/ultra-phase-2-lineup-2027/",
       "publishedAt": "2026-12-16T19:58:26+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW RELEASE",
-      "source": "Bandcamp Daily",
-      "title": "Underground Medicine #10 \u2013 Best of 2026",
-      "deck": "A supersized stack of 7-inches, 12-inches, cassettes, digital downloads, and CDs\u2014yes, CDs\u2014that made 2026 a banner year for underground music. Read full story on\u2026",
-      "url": "https://daily.bandcamp.com/underground-medicine/underground-medicine-10-best-of-2026",
-      "publishedAt": "2026-12-16T14:55:34+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 RAP",
-      "source": "Bandcamp Daily",
-      "title": "The Best Hip-Hop of 2026",
-      "deck": "Our guide to the year\u2019s best rap records. Read full story on the Bandcamp Daily .",
-      "url": "https://daily.bandcamp.com/best-of-2026/the-best-hip-hop-of-2026",
-      "publishedAt": "2026-12-16T14:55:21+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "EDM.com",
-      "title": "JBL\u2019s 3,000-Pair Headphone Giveaway Was One of Miami Art Week\u2019s Biggest Surprises",
-      "deck": "The five-night giveaway at Factory Town\u2019s Factory Basel reached everyone from internationally recognized DJs and VIP guests to emerging local talent taking the\u2026",
-      "url": "https://edm.com/gear-tech/jbl-3000-pair-headphone-giveaway-miami-art-week/",
-      "publishedAt": "2026-12-15T23:08:15+00:00"
     }
   ]
 }
