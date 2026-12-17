@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-17T04:51:38.894115+00:00",
+  "updatedAt": "2026-12-17T12:29:57.446909+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
+      "deck": "He\u2019d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand\u2026",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-17T08:30:27+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
+      "deck": "Opened Audi\u2019s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight\u2026",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-17T08:27:32+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
+      "deck": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions;\u2026",
+      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-17T08:23:16+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Boognish Provides",
+      "deck": "Ween continue a year of archival releases with a live compilation from the Chocolate & Cheese tour. This 2xLP selection showcases their striking musicianship and\u2026",
+      "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
+      "publishedAt": "2026-12-17T05:02:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "Pitchfork",
+      "title": "Amid Kinos",
+      "deck": "Fusing jazz, ambient, downtempo, and neo-classical, the Japanese composer\u2019s debut album is like the arthouse films from his father\u2019s independent cinema: richly\u2026",
+      "url": "https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos/",
+      "publishedAt": "2026-12-17T05:01:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "My Piledriver Heart",
+      "deck": "TK",
+      "url": "https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart/",
+      "publishedAt": "2026-12-17T05:00:00+00:00"
+    },
     {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 EDM",
@@ -9,33 +63,6 @@
       "deck": "The festival's Phase 2 lineup adds over 80 acts, including a handful of first-time b2b sets. The post Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to\u2026",
       "url": "https://edm.com/events/ultra-phase-2-lineup-2027/",
       "publishedAt": "2026-12-16T19:58:26+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
-      "deck": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday.\u2026",
-      "url": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "publishedAt": "2026-12-16T17:03:19+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Ferrari reveals name and launch date for 2027 F1 car",
-      "deck": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello.\u2026",
-      "url": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "publishedAt": "2026-12-16T17:00:02+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
-      "deck": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old\u2026",
-      "url": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "publishedAt": "2026-12-16T16:49:01+00:00"
     },
     {
       "cat": "MUSIC",
@@ -54,33 +81,6 @@
       "deck": "Our guide to the year\u2019s best rap records. Read full story on the Bandcamp Daily .",
       "url": "https://daily.bandcamp.com/best-of-2026/the-best-hip-hop-of-2026",
       "publishedAt": "2026-12-16T14:55:21+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 RAP",
-      "source": "Pitchfork",
-      "title": "NITROUS",
-      "deck": "The monocultural rap star knows how to make his albums feel like an event, but the music itself barely leaves an impression.",
-      "url": "https://pitchfork.com/reviews/albums/don-toliver-nitrous/",
-      "publishedAt": "2026-12-16T05:02:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "Archives",
-      "deck": "With members now split between France and England, the band collaborated virtually for its fifth album, embracing a mode of leisurely tinkering that yields\u2026",
-      "url": "https://pitchfork.com/reviews/albums/vanishing-twin-archives/",
-      "publishedAt": "2026-12-16T05:01:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "Pitchfork",
-      "title": "Greatest swamp hits",
-      "deck": "Working in a lineage of bizarre and enchanted electronic pop, the Norwegian artist\u2019s icy synths and sugary rave-ups feel simultaneously sensuous and mischievous.",
-      "url": "https://pitchfork.com/reviews/albums/lene-3000-greatest-swamp-hits/",
-      "publishedAt": "2026-12-16T05:00:00+00:00"
     },
     {
       "cat": "MUSIC",
