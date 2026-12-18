@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-18T04:11:05.024078+00:00",
+  "updatedAt": "2026-12-18T12:04:56.732043+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "deck": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team\u2026",
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-18T09:20:57+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Heavy Metal Redux",
+      "deck": "Mysteriously furnished with the stems to Winter\u2019s 2024 album, the Darkside guitarist channeled a stretch of late-night mischief-making into this semi-authorized\u2026",
+      "url": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/",
+      "publishedAt": "2026-12-18T05:02:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "nowhere else to be",
+      "deck": "The enigmatic Canadian duo makes a splash on its ambitious and meticulously crafted debut, calling back to two decades of indie rock classics.",
+      "url": "https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be/",
+      "publishedAt": "2026-12-18T05:01:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "MACHIKO",
+      "deck": "The California singer\u2019s second album communicates the newfound luxury of self-understanding with plush R&B productions that feel modern yet classically\u2026",
+      "url": "https://pitchfork.com/reviews/albums/joyce-wrice-machiko/",
+      "publishedAt": "2026-12-18T05:00:00+00:00"
+    },
     {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 EDM",
@@ -20,24 +56,6 @@
       "publishedAt": "2026-12-17T17:00:03+00:00"
     },
     {
-      "cat": "MUSIC",
-      "tag": "NEW RELEASE",
-      "source": "Bandcamp Daily",
-      "title": "The Best Video Game Music of 2026",
-      "deck": "Revisiting the best soundtracks and scores of the past 12 months. Read full story on the Bandcamp Daily .",
-      "url": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026",
-      "publishedAt": "2026-12-17T14:59:12+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW RELEASE",
-      "source": "Bandcamp Daily",
-      "title": "The Best Metal Albums of 2026",
-      "deck": "These are the best heavy records of 2026. Read full story on the Bandcamp Daily .",
-      "url": "https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026",
-      "publishedAt": "2026-12-17T14:59:05+00:00"
-    },
-    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
@@ -45,42 +63,6 @@
       "deck": "He\u2019d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand\u2026",
       "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "publishedAt": "2026-12-17T08:30:27+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
-      "deck": "Opened Audi\u2019s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight\u2026",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "publishedAt": "2026-12-17T08:27:32+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "Boognish Provides",
-      "deck": "Ween continue a year of archival releases with a live compilation from the Chocolate & Cheese tour. This 2xLP selection showcases their striking musicianship and\u2026",
-      "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
-      "publishedAt": "2026-12-17T05:02:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "Pitchfork",
-      "title": "Amid Kinos",
-      "deck": "Fusing jazz, ambient, downtempo, and neo-classical, the Japanese composer\u2019s debut album is like the arthouse films from his father\u2019s independent cinema: richly\u2026",
-      "url": "https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos/",
-      "publishedAt": "2026-12-17T05:01:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "My Piledriver Heart",
-      "deck": "Kali Priya Flanagan\u2019s richly textured songwriting evokes cloud rock and brooding slowcore but speaks a private dream language of its own.",
-      "url": "https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart/",
-      "publishedAt": "2026-12-17T05:00:00+00:00"
     },
     {
       "cat": "MUSIC",
