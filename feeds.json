@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-18T12:04:56.732043+00:00",
+  "updatedAt": "2026-12-18T21:38:57.079290+00:00",
   "items": [
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "TRUTH on Building Deep, Dark & Dangerous and the Journey Behind \u2018Timelines\u2019",
+      "deck": "We caught up with the label bosses for a sweeping interview after the release of their 20-track album. The post TRUTH on Building Deep, Dark & Dangerous and the\u2026",
+      "url": "https://edm.com/features/truth-interview-building-deep-dark-dangerous-timelines-album/",
+      "publishedAt": "2026-12-18T18:53:02+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "EDM.com On-Deck Circle: ILLENIUM, The Chainsmokers x Crankdat, Miss Monique & More",
+      "deck": "Dropping weekly on Fridays, \u2018On-Deck Circle\u2019 is EDM.com\u2019s weekly roundup of 9 brand-new tracks from the scene\u2019s biggest DJs and producers. The post EDM.com On-Deck\u2026",
+      "url": "https://edm.com/music-releases/on-deck-circle-illenium-the-chainsmokers-x-crankdat-miss-monique-more/",
+      "publishedAt": "2026-12-18T18:46:34+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW RELEASE",
+      "source": "Bandcamp Daily",
+      "title": "The Best Latin Music of 2026",
+      "deck": "These are the best latin music records of the year. Read full story on the Bandcamp Daily .",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-latin-music-of-2026",
+      "publishedAt": "2026-12-18T14:29:20+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW RELEASE",
+      "source": "Bandcamp Daily",
+      "title": "Prog Is a State of Mind #5",
+      "deck": "Looking back at the year in prog, whatever it may be. Read full story on the Bandcamp Daily .",
+      "url": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5",
+      "publishedAt": "2026-12-18T14:28:20+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -38,15 +74,6 @@
       "publishedAt": "2026-12-18T05:00:00+00:00"
     },
     {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "EDM.com",
-      "title": "IDMAs Reveal 2027 Categories, Advisory Board and New Nomination Process",
-      "deck": "The road to the 2027 International Dance Music Awards now starts with an online access request and ends with a fan vote that runs through February. The post IDMAs\u2026",
-      "url": "https://edm.com/news/idmas-2027-categories-advisory-board-new-nomination-process/",
-      "publishedAt": "2026-12-17T17:52:17+00:00"
-    },
-    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
@@ -63,15 +90,6 @@
       "deck": "He\u2019d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand\u2026",
       "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "publishedAt": "2026-12-17T08:30:27+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "EDM.com",
-      "title": "Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to 2027 Lineup",
-      "deck": "The festival's Phase 2 lineup adds over 80 acts, including a handful of first-time b2b sets. The post Ultra Miami Adds Pretty Lights, Romy, Kaskade and More to\u2026",
-      "url": "https://edm.com/events/ultra-phase-2-lineup-2027/",
-      "publishedAt": "2026-12-16T19:58:26+00:00"
     }
   ]
 }
