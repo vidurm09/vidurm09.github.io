@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-19T16:36:42.326673+00:00",
+  "updatedAt": "2026-12-19T20:55:46.069495+00:00",
   "items": [
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Dolphins activate QB Willis from IR ahead of matchup vs. Packers, his ex-team",
+      "deck": "Dolphins quarterback Malik Willis has been activated from injured reserve in time to face his former team, the Packers.",
+      "url": "https://www.espn.com/nfl/story/_/id/50829137/dolphins-activate-qb-malik-willis-injured-reserve",
+      "publishedAt": "2026-12-19T20:23:05+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Our NFL Week 15 crystal ball: Five analysts make predictions, from upsets to TD scorers",
+      "deck": "A touchdown for Matthew Golden? Fantasy potential for Cade Otton? And the Commanders taking control of the NFC East? Let's predict 15 things for Week 15.",
+      "url": "https://www.espn.com/nfl/story/_/id/50809979/week-15-predictions-upsets-fantasy-sleepers-stats-2026",
+      "publishedAt": "2026-12-19T13:09:58+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Previewing every game in Week 15, from storylines to playoff picture spin",
+      "deck": "Get ready for Lions-Vikings, Browns-Giants, Bears-Bills, Cowboys-Rams and more.",
+      "url": "https://www.espn.com/nfl/story/_/id/50803269/week-15-picks-predictions-schedule-fantasy-odds-2026",
+      "publishedAt": "2026-12-19T13:09:58+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -81,15 +108,6 @@
       "deck": "The enigmatic Canadian duo makes a splash on its ambitious and meticulously crafted debut, calling back to two decades of indie rock classics.",
       "url": "https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be/",
       "publishedAt": "2026-12-18T05:01:00+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "deck": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as \u201cour year\u201d during its title drought in the ground effect era. The Silver Arrows\u2026",
-      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "publishedAt": "2026-12-17T17:00:03+00:00"
     }
   ]
 }
