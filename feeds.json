@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-19T04:04:57.480645+00:00",
+  "updatedAt": "2026-12-19T11:34:28.725461+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Cadillac opens factory for F1 2030 V8 engines",
+      "deck": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will\u2026",
+      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "publishedAt": "2026-12-19T08:18:07+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Wildflower",
+      "deck": "On a new vinyl reissue of a 2016 album, the British singer-songwriter and Dean Blunt associate plumbs the murkier depths of her mysterious style.",
+      "url": "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/",
+      "publishedAt": "2026-12-19T05:00:00+00:00"
+    },
     {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 EDM",
@@ -65,15 +83,6 @@
       "publishedAt": "2026-12-18T05:01:00+00:00"
     },
     {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "MACHIKO",
-      "deck": "The California singer\u2019s second album communicates the newfound luxury of self-understanding with plush R&B productions that feel modern yet classically\u2026",
-      "url": "https://pitchfork.com/reviews/albums/joyce-wrice-machiko/",
-      "publishedAt": "2026-12-18T05:00:00+00:00"
-    },
-    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
@@ -81,15 +90,6 @@
       "deck": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as \u201cour year\u201d during its title drought in the ground effect era. The Silver Arrows\u2026",
       "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "publishedAt": "2026-12-17T17:00:03+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
-      "deck": "He\u2019d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand\u2026",
-      "url": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "publishedAt": "2026-12-17T08:30:27+00:00"
     }
   ]
 }
