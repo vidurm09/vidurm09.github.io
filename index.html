@@ -36,19 +36,19 @@
           <div class="masthead-sub">Daily Wire, Transit Telemetry &amp; Hardware Notes</div>
         </div>
 
-        <!-- Right Ear: Live Pierce St Muni (Top 2 Priority Lines with IB / OB) -->
-        <a href="./commute/" class="ear" aria-label="View live Pierce St Muni arrivals">
+        <!-- Right Ear: Live SF Outlook (Rain chance/intensity, UV, Sunset) -->
+        <a href="./commute/" class="ear" aria-label="View San Francisco rain, UV, and sunset outlook">
           <div class="ear-title red">
-            <span>Pierce St Muni</span>
-            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+            <span>SF Outlook</span>
+            <span id="ear-outlook-status" class="ear-badge">LOADING</span>
           </div>
           <div class="ear-row">
-            <span>38R</span>
-            <strong id="ear-muni-row1">IB -- · OB --</strong>
+            <span>Rain</span>
+            <strong id="ear-outlook-rain">--% · --</strong>
           </div>
           <div class="ear-row">
-            <span>38</span>
-            <strong id="ear-muni-row2">IB -- · OB --</strong>
+            <span>UV · Set</span>
+            <strong id="ear-outlook-uvsun">UV -- · --</strong>
           </div>
         </a>
       </div>
@@ -71,51 +71,51 @@
     <main class="front-grid">
       <!-- Lead Column: Pierce St Departures at top + Morning Wire below -->
       <section class="col-lead">
-        <!-- 1626 Pierce St Departures (Priority: 38R -> 38 -> 22 -> 24 -> 1, split IB / OB) -->
+        <!-- 1626 Pierce St Departures (Priority: 38R -> 38 -> 22 -> 24 -> 1, compass + arrow) -->
         <div class="box-score">
           <div class="box-score-head">
             <span>1626 Pierce St · Departures</span>
-            <a href="./commute/" style="color: var(--green);">Full Board &amp; Stop Config →</a>
+            <a href="./commute/" style="color: var(--green);">All Stops →</a>
           </div>
           <div id="front-box-score" class="box-score-grid">
             <a href="./commute/?line=38" class="box-cell">
               <div class="box-cell-line accent">38R</div>
               <div class="box-cell-stop">Fillmore</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">IB</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">OB</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val">--</span></div>
               </div>
             </a>
             <a href="./commute/?line=38" class="box-cell">
               <div class="box-cell-line">38</div>
               <div class="box-cell-stop">Scott St</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">IB</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">OB</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val">--</span></div>
               </div>
             </a>
             <a href="./commute/?line=22" class="box-cell">
               <div class="box-cell-line">22</div>
               <div class="box-cell-stop">Fillmore</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">IB</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">OB</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↑ N</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↓ S</span><span class="box-cell-dir-val">--</span></div>
               </div>
             </a>
             <a href="./commute/?line=24" class="box-cell">
               <div class="box-cell-line">24</div>
               <div class="box-cell-stop">Divisadero</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">IB</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">OB</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↑ N</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↓ S</span><span class="box-cell-dir-val">--</span></div>
               </div>
             </a>
             <a href="./commute/?line=1" class="box-cell">
               <div class="box-cell-line">1</div>
               <div class="box-cell-stop">Pierce St</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">IB</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">OB</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val">--</span></div>
               </div>
             </a>
           </div>
@@ -316,23 +316,23 @@
       if (!container) return;
 
       const summaryDefs = [
-        { label: "38R", stop: "Fillmore", group: "38", ibStop: "17954", obStop: "14295", accent: true },
-        { label: "38", stop: "Scott St", group: "38", ibStop: "14761", obStop: "14760", accent: false },
-        { label: "22", stop: "Fillmore", group: "22", ibStop: "14640", obStop: "14641", accent: false },
-        { label: "24", stop: "Divisadero", group: "24", ibStop: "14434", obStop: "14435", accent: false },
-        { label: "1", stop: "Pierce St", group: "1", ibStop: "13885", obStop: "13884", accent: false }
+        { label: "38R", stop: "Fillmore", group: "38", ibStop: "17954", obStop: "14295", dirA: "→ E", dirB: "← W", accent: true },
+        { label: "38", stop: "Scott St", group: "38", ibStop: "14761", obStop: "14760", dirA: "→ E", dirB: "← W", accent: false },
+        { label: "22", stop: "Fillmore", group: "22", ibStop: "14640", obStop: "14641", dirA: "↑ N", dirB: "↓ S", accent: false },
+        { label: "24", stop: "Divisadero", group: "24", ibStop: "14434", obStop: "14435", dirA: "↑ N", dirB: "↓ S", accent: false },
+        { label: "1", stop: "Pierce St", group: "1", ibStop: "13885", obStop: "13884", dirA: "→ E", dirB: "← W", accent: false }
       ];
 
       container.innerHTML = summaryDefs.map((def) => {
-        const ib = findNextArrivalForStop(result.items, def.ibStop, def.label);
-        const ob = findNextArrivalForStop(result.items, def.obStop, def.label);
+        const valA = findNextArrivalForStop(result.items, def.ibStop, def.label);
+        const valB = findNextArrivalForStop(result.items, def.obStop, def.label);
         return `
           <a href="./commute/?line=${def.group}" class="box-cell">
             <div class="box-cell-line ${def.accent ? "accent" : ""}">${def.label}</div>
             <div class="box-cell-stop">${def.stop}</div>
             <div class="box-cell-dirs">
-              <div class="box-cell-dir"><span class="box-cell-dir-label">IB</span><span class="box-cell-dir-val">${ib}</span></div>
-              <div class="box-cell-dir"><span class="box-cell-dir-label">OB</span><span class="box-cell-dir-val">${ob}</span></div>
+              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirA}</span><span class="box-cell-dir-val">${valA}</span></div>
+              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirB}</span><span class="box-cell-dir-val">${valB}</span></div>
             </div>
           </a>
         `;

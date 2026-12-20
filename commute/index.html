@@ -29,11 +29,11 @@
 
         <div class="ear">
           <div class="ear-title red">
-            <span>Pierce St Muni</span>
-            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+            <span>SF Outlook</span>
+            <span id="ear-outlook-status" class="ear-badge">LOADING</span>
           </div>
-          <div class="ear-row"><span>38R</span><strong id="ear-muni-row1">IB -- · OB --</strong></div>
-          <div class="ear-row"><span>38</span><strong id="ear-muni-row2">IB -- · OB --</strong></div>
+          <div class="ear-row"><span>Rain</span><strong id="ear-outlook-rain">--% · --</strong></div>
+          <div class="ear-row"><span>UV · Set</span><strong id="ear-outlook-uvsun">UV -- · --</strong></div>
         </div>
       </div>
 
@@ -98,20 +98,22 @@
 
         <div class="btn-group">
           <select id="dir-filter" class="control-select" aria-label="Direction filter">
-            <option value="ALL">Both Directions</option>
-            <option value="Inbound">Inbound</option>
-            <option value="Outbound">Outbound</option>
+            <option value="ALL">All Directions</option>
+            <option value="East">→ East (Downtown)</option>
+            <option value="West">← West (Ocean)</option>
+            <option value="North">↑ North (Marina / Pac Hts)</option>
+            <option value="South">↓ South (Mission / Castro)</option>
           </select>
-          <button id="toggle-config" type="button" class="btn">Configure Stops</button>
+          <button id="toggle-config" type="button" class="btn">Edit Stops</button>
           <button id="refresh-btn" type="button" class="btn primary">Refresh</button>
         </div>
       </div>
 
-      <!-- Configurable Stop Drawer -->
+      <!-- Editable Stops Drawer -->
       <div id="config-drawer" class="config-drawer hidden">
         <div style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:10px;">
           <div>
-            <div class="mono" style="font-size:12px; font-weight:700;">CONFIGURABLE SFMTA STOP IDS (1626 PIERCE ST)</div>
+            <div class="mono" style="font-size:12px; font-weight:700;">YOUR STOPS (1626 PIERCE ST)</div>
             <div style="font-size:12.5px; color:var(--ink-soft);">Saved in your URL (<span class="mono">?stops=...</span>) and browser storage.</div>
           </div>
           <form id="add-stop-form" style="display:flex; gap:6px;">
@@ -178,7 +180,7 @@
       const known = [...VIDUR_CONFIG.defaultStops];
       enabledStopIds.forEach((id) => {
         if (!known.some((s) => s.id === id)) {
-          known.push({ id, line: "CUSTOM", intersection: `Custom Stop #${id}`, direction: "Custom" });
+          known.push({ id, line: "CUSTOM", shortDir: "Live", intersection: `Custom Stop #${id}` });
         }
       });
 
@@ -186,7 +188,7 @@
         <label class="stop-check">
           <input type="checkbox" data-id="${s.id}" ${enabledStopIds.includes(s.id) ? "checked" : ""} />
           <strong>${s.line}</strong>
-          <span>${s.intersection}</span>
+          <span>${s.intersection} <span style="color:var(--green); font-weight:700;">(${s.shortDir})</span></span>
           <span style="margin-left:auto; color:var(--ink-muted);">#${s.id}</span>
         </label>
       `).join("");
@@ -209,7 +211,7 @@
       const container = document.getElementById("arrivals-table");
       const filtered = latestItems.filter((item) => {
         if (activeLine !== "ALL" && item.group !== activeLine) return false;
-        if (activeDir !== "ALL" && item.direction !== activeDir) return false;
+        if (activeDir !== "ALL" && item.cardinal !== activeDir) return false;
         return true;
       });
 
@@ -220,13 +222,14 @@
 
       container.innerHTML = filtered.map((item) => {
         const nextStr = item.mins.length > 1 ? `Next: ${item.mins[1]} min` : "Single prediction";
+        const dirLabel = item.shortDir && item.cardinal ? `${item.shortDir} ${item.cardinal}` : item.direction;
         return `
           <div class="arrival-row">
             <div class="arrival-left">
               <div class="line-badge ${item.line === "38R" ? "rapid" : ""}">${item.line}</div>
               <div>
                 <div class="arrival-dest">${item.destination}</div>
-                <div class="arrival-sub">${item.intersection} · #${item.id} · ${item.direction}</div>
+                <div class="arrival-sub">${item.intersection} · #${item.id} · <strong>${dirLabel}</strong></div>
               </div>
             </div>
             <div class="arrival-right">
@@ -242,32 +245,31 @@
       const result = await fetchTransitArrivals(enabledStopIds);
       isLive = result.live;
       latestItems = result.items;
-      hydrateMuniEar(result);
       document.getElementById("feed-mode-label").textContent = isLive
         ? "TRANSIT.VIDUR.US · LIVE"
-        : "PREVIEW MODE (DEPLOY TRANSIT.VIDUR.US FOR LIVE)";
+        : "PREVIEW MODE (TRANSIT.VIDUR.US)";
       renderArrivalsTable();
     }
 
     async function hydrateFullWeather() {
       const liveData = await hydrateWeatherEar();
       const data = liveData || {
-        sf: { temp: 58, feelsLike: 56, wind: 11, condition: "Offline Preview", high: 61, low: 50, hourlyTemps: [52, 54, 56, 58, 60, 61, 60, 59, 58, 56, 54, 52, 51] },
-        mtv: { temp: 67, feelsLike: 66, wind: 6, condition: "Offline Preview", high: 71, low: 51, hourlyTemps: [54, 58, 62, 66, 69, 71, 70, 68, 66, 63, 59, 56, 54] }
+        sf: { temp: 58, feelsLike: 56, wind: 11, condition: "Offline Preview", high: 61, low: 50, precipProb: 10, precipIntensity: "Dry", uvNow: 3, sunset: "4:53p", hourlyTemps: [52, 54, 56, 58, 60, 61, 60, 59, 58, 56, 54, 52, 51] },
+        mtv: { temp: 67, feelsLike: 66, wind: 6, condition: "Offline Preview", high: 71, low: 51, precipProb: 5, precipIntensity: "Dry", uvNow: 4, sunset: "4:53p", hourlyTemps: [54, 58, 62, 66, 69, 71, 70, 68, 66, 63, 59, 56, 54] }
       };
       document.getElementById("sf-temp").textContent = `${data.sf.temp}°F`;
       document.getElementById("sf-meta").innerHTML = `
-        <strong>${data.sf.condition}</strong><br />
-        Feels ${data.sf.feelsLike}° · Wind ${data.sf.wind} mph<br />
-        H ${data.sf.high}° · L ${data.sf.low}°
+        <strong>${data.sf.condition}</strong> · Rain ${data.sf.precipProb}% (${data.sf.precipIntensity})<br />
+        Feels ${data.sf.feelsLike}° · Wind ${data.sf.wind} mph · UV ${data.sf.uvNow}<br />
+        H ${data.sf.high}° · L ${data.sf.low}° · Sunset ${data.sf.sunset}
       `;
       document.getElementById("sf-spark").innerHTML = renderSparklineSvg(data.sf.hourlyTemps, "#14452f");
 
       document.getElementById("mtv-temp").textContent = `${data.mtv.temp}°F`;
       document.getElementById("mtv-meta").innerHTML = `
-        <strong>${data.mtv.condition}</strong><br />
-        Feels ${data.mtv.feelsLike}° · Wind ${data.mtv.wind} mph<br />
-        H ${data.mtv.high}° · L ${data.mtv.low}°
+        <strong>${data.mtv.condition}</strong> · Rain ${data.mtv.precipProb}% (${data.mtv.precipIntensity})<br />
+        Feels ${data.mtv.feelsLike}° · Wind ${data.mtv.wind} mph · UV ${data.mtv.uvNow}<br />
+        H ${data.mtv.high}° · L ${data.mtv.low}° · Sunset ${data.mtv.sunset}
       `;
       document.getElementById("mtv-spark").innerHTML = renderSparklineSvg(data.mtv.hourlyTemps, "#b83227");
     }
