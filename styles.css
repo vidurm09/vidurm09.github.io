@@ -337,15 +337,38 @@ h2.headline {
 }
 
 .box-cell-stop {
-  font-size: 10.5px;
+  font-size: 10px;
   color: var(--ink-muted);
-  margin: 2px 0 4px;
+  margin: 1px 0 6px;
 }
 
-.box-cell-times {
-  font-size: 12px;
-  font-weight: 600;
+.box-cell-dirs {
+  border-top: 1px solid var(--rule);
+  padding-top: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11px;
   font-variant-numeric: tabular-nums;
+}
+
+.box-cell-dir {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.box-cell-dir-label {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: var(--ink-muted);
+  letter-spacing: 0.04em;
+}
+
+.box-cell-dir-val {
+  font-weight: 700;
+  color: var(--ink);
 }
 
 /* ---------- Morning Wire (Front-Page Headlines) ---------- */

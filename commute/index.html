@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Commute Edition — THE VIDUR.US</title>
+  <title>Commute — VIDUR.US</title>
   <meta name="description" content="Live San Francisco & Mountain View weather alongside configurable SF Muni arrivals for 1626 Pierce St." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="stylesheet" href="../styles.css" />
@@ -22,9 +22,9 @@
         </div>
 
         <div class="masthead-center">
-          <div class="masthead-kicker">Commute Edition · 1626 Pierce St</div>
-          <div class="masthead-title"><a href="../">THE VIDUR.US</a></div>
-          <div class="masthead-sub">SF ↔ Mountain View Weather &amp; Live Muni Box Score</div>
+          <div class="masthead-kicker">Commute · 1626 Pierce St</div>
+          <div class="masthead-title"><a href="../">VIDUR.US</a></div>
+          <div class="masthead-sub">SF ↔ Mountain View Weather &amp; Live Muni Departures</div>
         </div>
 
         <div class="ear">
@@ -32,8 +32,8 @@
             <span>Pierce St Muni</span>
             <span id="ear-muni-status" class="ear-badge">LOADING</span>
           </div>
-          <div class="ear-row"><span>22 / 24</span><strong id="ear-muni-row1">-- · --</strong></div>
-          <div class="ear-row"><span>38R / 1</span><strong id="ear-muni-row2">-- · --</strong></div>
+          <div class="ear-row"><span>38R</span><strong id="ear-muni-row1">IB -- · OB --</strong></div>
+          <div class="ear-row"><span>38</span><strong id="ear-muni-row2">IB -- · OB --</strong></div>
         </div>
       </div>
 
@@ -83,16 +83,16 @@
 
       <!-- Muni Section -->
       <div class="section-rule">
-        <span>Pierce St Muni Departures (10 Verified Defaults)</span>
+        <span>1626 Pierce St · Live Departures (10 Defaults)</span>
         <span id="refresh-status">Auto-refreshes every 30s</span>
       </div>
 
       <div class="controls-bar">
         <div class="btn-group" role="group" aria-label="Filter by Muni line">
           <button type="button" class="btn line-filter" data-line="ALL" aria-pressed="true">All</button>
-          <button type="button" class="btn line-filter" data-line="24" aria-pressed="false">24</button>
-          <button type="button" class="btn line-filter" data-line="22" aria-pressed="false">22</button>
           <button type="button" class="btn line-filter" data-line="38" aria-pressed="false">38 / 38R</button>
+          <button type="button" class="btn line-filter" data-line="22" aria-pressed="false">22</button>
+          <button type="button" class="btn line-filter" data-line="24" aria-pressed="false">24</button>
           <button type="button" class="btn line-filter" data-line="1" aria-pressed="false">1</button>
         </div>
 

@@ -6,20 +6,22 @@ const VIDUR_CONFIG = {
     sf: { name: "San Francisco (Pac Heights)", lat: 37.7852, lon: -122.4357 },
     mtv: { name: "Mountain View", lat: 37.3861, lon: -122.0839 }
   },
-  // Verified SFMTA stop IDs near 1626 Pierce St, San Francisco
+  // Verified SFMTA stop IDs near 1626 Pierce St, San Francisco (priority: 38R -> 38 -> 22 -> 24 -> 1)
   defaultStops: [
-    { id: "14434", line: "24", group: "24", direction: "Inbound", intersection: "Divisadero St & Sutter St", destination: "Jackson & Fillmore", sampleMins: [3, 14] },
-    { id: "14435", line: "24", group: "24", direction: "Outbound", intersection: "Divisadero St & Sutter St", destination: "Bayview / 3rd & Palou", sampleMins: [6, 18] },
-    { id: "14640", line: "22", group: "22", direction: "Inbound", intersection: "Fillmore St & Sutter St", destination: "Marina / Fillmore", sampleMins: [2, 11] },
-    { id: "14641", line: "22", group: "22", direction: "Outbound", intersection: "Fillmore St & Sutter St", destination: "Mission Bay / 3rd & 20th", sampleMins: [5, 13] },
     { id: "17954", line: "38R", group: "38", direction: "Inbound", intersection: "Geary Blvd & Fillmore St", destination: "Salesforce Transit Center", sampleMins: [4, 10] },
     { id: "14295", line: "38R", group: "38", direction: "Outbound", intersection: "Geary Blvd & Fillmore St", destination: "Lands End / 48th Ave", sampleMins: [7, 15] },
     { id: "14761", line: "38", group: "38", direction: "Inbound", intersection: "Geary Blvd & Scott St", destination: "Salesforce Transit Center", sampleMins: [8, 19] },
     { id: "14760", line: "38", group: "38", direction: "Outbound", intersection: "Geary Blvd & Scott St", destination: "Fort Miley / 48th Ave", sampleMins: [5, 16] },
+    { id: "14640", line: "22", group: "22", direction: "Inbound", intersection: "Fillmore St & Sutter St", destination: "Marina / Fillmore", sampleMins: [2, 11] },
+    { id: "14641", line: "22", group: "22", direction: "Outbound", intersection: "Fillmore St & Sutter St", destination: "Mission Bay / 3rd & 20th", sampleMins: [5, 13] },
+    { id: "14434", line: "24", group: "24", direction: "Inbound", intersection: "Divisadero St & Sutter St", destination: "Jackson & Fillmore", sampleMins: [3, 14] },
+    { id: "14435", line: "24", group: "24", direction: "Outbound", intersection: "Divisadero St & Sutter St", destination: "Bayview / 3rd & Palou", sampleMins: [6, 18] },
     { id: "13885", line: "1", group: "1", direction: "Inbound", intersection: "California St & Pierce St", destination: "Drumm & Clay (Downtown)", sampleMins: [4, 12] },
     { id: "13884", line: "1", group: "1", direction: "Outbound", intersection: "California St & Pierce St", destination: "Geary & 33rd Ave", sampleMins: [9, 17] }
   ]
 };
+
+const LINE_PRIORITY = { "38R": 0, "38": 1, "22": 2, "24": 3, "1": 4 };
 
 function weatherCodeLabel(code) {
   if (code === 0) return "Clear";
@@ -94,10 +96,27 @@ async function hydrateWeatherEar() {
   }
 }
 
+function sortTransitItems(items) {
+  return [...items].sort((a, b) => {
+    const pa = Object.prototype.hasOwnProperty.call(LINE_PRIORITY, a.line) ? LINE_PRIORITY[a.line] : 99;
+    const pb = Object.prototype.hasOwnProperty.call(LINE_PRIORITY, b.line) ? LINE_PRIORITY[b.line] : 99;
+    if (pa !== pb) return pa - pb;
+    if (a.direction !== b.direction) return a.direction === "Inbound" ? -1 : 1;
+    return String(a.id).localeCompare(String(b.id));
+  });
+}
+
+function findNextArrivalForLineDir(items, line, direction, preferredStopId) {
+  const candidates = items.filter((i) => i.line === line && i.direction === direction);
+  if (!candidates.length) return "--";
+  const match = (preferredStopId && candidates.find((c) => c.id === preferredStopId)) || candidates[0];
+  return match && match.mins && match.mins.length ? `${match.mins[0]}m` : "--";
+}
+
 async function fetchTransitArrivals(stopIds) {
   const query = stopIds && stopIds.length ? `?stops=${encodeURIComponent(stopIds.join(","))}` : "";
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 3500);
+  const timer = setTimeout(() => controller.abort(), 12000);
 
   try {
     const res = await fetch(`${VIDUR_CONFIG.transitApiBase}/updateData${query}`, {
@@ -122,7 +141,7 @@ async function fetchTransitArrivals(stopIds) {
         mins: mins.length ? mins : [0]
       };
     });
-    return { live: true, items: normalized };
+    return { live: true, items: sortTransitItems(normalized) };
   } catch (err) {
     clearTimeout(timer);
     const activeSet = new Set((stopIds || VIDUR_CONFIG.defaultStops.map((s) => s.id)).map(String));
@@ -137,7 +156,7 @@ async function fetchTransitArrivals(stopIds) {
         destination: s.destination,
         mins: s.sampleMins
       }));
-    return { live: false, items: fallback };
+    return { live: false, items: sortTransitItems(fallback) };
   }
 }
 
@@ -147,14 +166,15 @@ function hydrateMuniEar(result) {
   const row2 = document.getElementById("ear-muni-row2");
   if (!row1 || !row2) return;
 
-  const findFirst = (line) => {
-    const found = result.items.find((i) => i.line === line);
-    return found && found.mins.length ? `${found.mins[0]}m` : "--";
-  };
-
   if (statusEl) statusEl.textContent = result.live ? "LIVE" : "PREVIEW";
-  row1.textContent = `${findFirst("22")} · ${findFirst("24")}`;
-  row2.textContent = `${findFirst("38R")} · ${findFirst("1")}`;
+
+  const ib38R = findNextArrivalForLineDir(result.items, "38R", "Inbound", "17954");
+  const ob38R = findNextArrivalForLineDir(result.items, "38R", "Outbound", "14295");
+  const ib38 = findNextArrivalForLineDir(result.items, "38", "Inbound", "14761");
+  const ob38 = findNextArrivalForLineDir(result.items, "38", "Outbound", "14760");
+
+  row1.textContent = `IB ${ib38R} · OB ${ob38R}`;
+  row2.textContent = `IB ${ib38} · OB ${ob38}`;
 }
 
 function renderSparklineSvg(temps, strokeColor) {
