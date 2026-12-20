@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Breathing Guide — THE VIDUR.US</title>
+  <title>Breathing Guide — VIDUR.US</title>
   <meta name="description" content="Interactive 12-LED WS2812B breathing pacer simulator (v3 Lung Bloom vs Original v1) paired with Vidur's ATtiny85 hardware build." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
   <link rel="stylesheet" href="../styles.css" />
   <style>
     .sim-frame-wrap {
       border: 1.5px solid var(--rule-strong);
-      background: #0d0c0b;
+      background: #141210;
       overflow: hidden;
       margin-bottom: 24px;
     }
@@ -23,7 +23,7 @@
       gap: 8px;
       padding: 8px 12px;
       background: var(--paper-alt);
-      border-bottom: 1px solid var(--rule-strong);
+      border-bottom: 1.5px solid var(--rule-strong);
       font-family: var(--font-mono);
       font-size: 11.5px;
     }
@@ -31,14 +31,14 @@
     .sim-iframe {
       display: block;
       width: 100%;
-      height: 780px;
+      height: 490px;
       border: 0;
-      background: #0d0c0b;
+      background: #141210;
     }
 
     @media (max-width: 640px) {
       .sim-iframe {
-        height: 920px;
+        height: 740px;
       }
     }
   </style>
@@ -54,21 +54,23 @@
           </div>
           <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
           <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+          <div class="ear-row"><span>SF Hi / Lo</span><strong id="ear-sf-hilo">-- / --</strong></div>
         </a>
 
         <div class="masthead-center">
           <div class="masthead-kicker">v3 Lung Bloom · ATtiny85 + 12-LED Ring</div>
-          <div class="masthead-title"><a href="../">THE VIDUR.US</a></div>
+          <h1 class="masthead-title"><a href="../">VIDUR.US</a></h1>
           <div class="masthead-sub">Interactive 12-LED WS2812B Breathing Pacer Simulator</div>
         </div>
 
         <a href="../commute/" class="ear">
           <div class="ear-title red">
-            <span>Pierce St Muni</span>
-            <span id="ear-muni-status" class="ear-badge">LOADING</span>
+            <span>SF Outlook</span>
+            <span id="ear-outlook-status" class="ear-badge">LOADING</span>
           </div>
-          <div class="ear-row"><span>22 / 24</span><strong id="ear-muni-row1">-- · --</strong></div>
-          <div class="ear-row"><span>38R / 1</span><strong id="ear-muni-row2">-- · --</strong></div>
+          <div class="ear-row"><span>Rain</span><strong id="ear-outlook-rain">--% --</strong></div>
+          <div class="ear-row"><span>UV</span><strong id="ear-outlook-uv">--</strong></div>
+          <div class="ear-row"><span>Sunset</span><strong id="ear-outlook-sunset">--</strong></div>
         </a>
       </div>
 
@@ -79,16 +81,16 @@
           <a href="../commute/">Commute</a>
           <a href="../notes/">Build Log</a>
           <a href="./" aria-current="page">Breathe</a>
-          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
         </nav>
-        <span>BREATHING GUIDE V3</span>
+        <span class="dateline-location dateline-right">BREATHING GUIDE V3</span>
       </div>
     </header>
 
     <main>
       <div class="sim-frame-wrap">
         <div class="sim-frame-bar">
-          <span><strong>LIVE SIMULATOR</strong> · CYCLIC SIGH · COHERENT · BOX (V3 VS V1)</span>
+          <span><strong>LIVE SIMULATOR</strong> · CYCLIC SIGH · COHERENT · BOX (SPACE TO PAUSE)</span>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
             <a href="./simulator.html" target="_blank" rel="noreferrer" style="color: var(--green); font-weight: 700;">Fullscreen Simulator ↗</a>
             <a href="https://github.com/vidurm09/breathing_guide" target="_blank" rel="noreferrer">Repo ↗</a>
@@ -159,12 +161,12 @@
               </a>
             </li>
             <li>
-              <a href="https://wokwi.com/projects/new/attiny85" target="_blank" rel="noreferrer">
+              <a href="https://github.com/vidurm09/breathing_guide/blob/main/diagram.json" target="_blank" rel="noreferrer">
                 <div class="classified-head">
                   <span class="classified-title">Wokwi AVR Circuit Sim</span>
                   <span class="classified-route">diagram.json ↗</span>
                 </div>
-                <p class="classified-desc">Ready-to-run virtual ATtiny85 circuit included in the repository for testing firmware changes in-browser.</p>
+                <p class="classified-desc">Ready-to-run virtual ATtiny85 circuit included in the repository for testing firmware changes in Wokwi.</p>
               </a>
             </li>
           </ul>
@@ -173,7 +175,7 @@
     </main>
 
     <footer class="colophon">
-      <span>SOURCE: GITHUB.COM/VIDURM09/BREATHING_GUIDE (DOCS/INDEX.HTML)</span>
+      <span>SOURCE: GITHUB.COM/VIDURM09/BREATHING_GUIDE (BREATHE/SIMULATOR.HTML)</span>
       <span><a href="../notes/">READ FULL BUILD LOG →</a></span>
     </footer>
   </div>
@@ -182,21 +184,33 @@
   <script>
     const simFrame = document.getElementById("breathe-sim-iframe");
     if (simFrame) {
-      simFrame.addEventListener("load", () => {
+      function syncSimHeight() {
         try {
           const doc = simFrame.contentDocument;
-          if (doc && doc.documentElement) {
-            const h = Math.max(doc.documentElement.scrollHeight, 720);
-            simFrame.style.height = `${h + 12}px`;
+          const appEl = doc && doc.querySelector(".app");
+          if (appEl) {
+            const h = Math.ceil(appEl.getBoundingClientRect().height + 36);
+            if (h > 200) simFrame.style.height = `${h}px`;
           }
         } catch (_) {}
-      });
+      }
+      function bindSimResize() {
+        syncSimHeight();
+        try {
+          const doc = simFrame.contentDocument;
+          if (doc && doc.body && typeof ResizeObserver !== "undefined") {
+            new ResizeObserver(syncSimHeight).observe(doc.body);
+          }
+        } catch (_) {}
+      }
+      simFrame.addEventListener("load", bindSimResize);
+      if (simFrame.contentDocument && simFrame.contentDocument.readyState === "complete") {
+        bindSimResize();
+      }
     }
 
-    document.addEventListener("DOMContentLoaded", async () => {
+    document.addEventListener("DOMContentLoaded", () => {
       hydrateWeatherEar();
-      const transit = await fetchTransitArrivals();
-      hydrateMuniEar(transit);
     });
   </script>
 </body>

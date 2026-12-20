@@ -22,12 +22,26 @@ FEEDS = [
 
 TAG_RE = re.compile(r"<[^>]+>")
 WS_RE = re.compile(r"\s+")
+BOILERPLATE_RE = re.compile(
+    r"(\s*The post\s+.*$|\s*Read full story on the Bandcamp Daily\s*\.?$)",
+    re.IGNORECASE,
+)
+
+
+def clean_url(raw: str) -> str:
+    url = raw.strip()
+    if "?" not in url:
+        return url
+    base, query = url.split("?", 1)
+    kept = [p for p in query.split("&") if p and not p.lower().startswith("utm_")]
+    return f"{base}?{'&'.join(kept)}" if kept else base
 
 
 def clean_text(raw: str | None, max_len: int = 165) -> str:
     if not raw:
         return ""
     text = WS_RE.sub(" ", html.unescape(TAG_RE.sub(" ", raw))).strip()
+    text = BOILERPLATE_RE.sub("", text).strip()
     if len(text) > max_len:
         text = text[: max_len - 1].rsplit(" ", 1)[0] + "…"
     return text
@@ -94,7 +108,7 @@ def fetch_feed(cfg: dict) -> list[dict]:
             "source": cfg["source"],
             "title": title,
             "deck": desc,
-            "url": link.strip(),
+            "url": clean_url(link),
             "publishedAt": pub,
         })
     return items
