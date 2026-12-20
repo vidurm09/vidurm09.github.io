@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20T11:42:46.609917+00:00",
+  "updatedAt": "2026-12-20T16:54:30.868584+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "F1 2027 pre-season testing: All dates, details and key information",
+      "deck": "It is the traditional curtain-raiser to motorsport\u2019s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for\u2026",
+      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/",
+      "publishedAt": "2026-12-20T13:00:03+00:00"
+    },
     {
       "cat": "MUSIC",
       "tag": "ALBUM REVIEW",
@@ -81,15 +90,6 @@
       "deck": "Mysteriously furnished with the stems to Winter\u2019s 2024 album, the Darkside guitarist channeled a stretch of late-night mischief-making into this semi-authorized\u2026",
       "url": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/",
       "publishedAt": "2026-12-18T05:02:00+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "deck": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as \u201cour year\u201d during its title drought in the ground effect era. The Silver Arrows\u2026",
-      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/",
-      "publishedAt": "2026-12-17T17:00:03+00:00"
     }
   ]
 }
