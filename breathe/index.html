@@ -31,14 +31,14 @@
     .sim-iframe {
       display: block;
       width: 100%;
-      height: 760px;
+      height: 490px;
       border: 0;
       background: #141210;
     }
 
     @media (max-width: 640px) {
       .sim-iframe {
-        height: 980px;
+        height: 740px;
       }
     }
   </style>
@@ -54,6 +54,7 @@
           </div>
           <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
           <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+          <div class="ear-row"><span>SF Hi / Lo</span><strong id="ear-sf-hilo">-- / --</strong></div>
         </a>
 
         <div class="masthead-center">
@@ -68,7 +69,8 @@
             <span id="ear-outlook-status" class="ear-badge">LOADING</span>
           </div>
           <div class="ear-row"><span>Rain</span><strong id="ear-outlook-rain">--% --</strong></div>
-          <div class="ear-row"><span>UV · Set</span><strong id="ear-outlook-uvsun">-- · --</strong></div>
+          <div class="ear-row"><span>UV</span><strong id="ear-outlook-uv">--</strong></div>
+          <div class="ear-row"><span>Sunset</span><strong id="ear-outlook-sunset">--</strong></div>
         </a>
       </div>
 
@@ -182,15 +184,29 @@
   <script>
     const simFrame = document.getElementById("breathe-sim-iframe");
     if (simFrame) {
-      simFrame.addEventListener("load", () => {
+      function syncSimHeight() {
         try {
           const doc = simFrame.contentDocument;
-          if (doc && doc.documentElement) {
-            const h = Math.max(doc.documentElement.scrollHeight, 640);
-            simFrame.style.height = `${h + 4}px`;
+          const appEl = doc && doc.querySelector(".app");
+          if (appEl) {
+            const h = Math.ceil(appEl.getBoundingClientRect().height + 36);
+            if (h > 200) simFrame.style.height = `${h}px`;
           }
         } catch (_) {}
-      });
+      }
+      function bindSimResize() {
+        syncSimHeight();
+        try {
+          const doc = simFrame.contentDocument;
+          if (doc && doc.body && typeof ResizeObserver !== "undefined") {
+            new ResizeObserver(syncSimHeight).observe(doc.body);
+          }
+        } catch (_) {}
+      }
+      simFrame.addEventListener("load", bindSimResize);
+      if (simFrame.contentDocument && simFrame.contentDocument.readyState === "complete") {
+        bindSimResize();
+      }
     }
 
     document.addEventListener("DOMContentLoaded", () => {

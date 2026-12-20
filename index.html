@@ -27,6 +27,10 @@
             <span>Mtn View</span>
             <strong id="ear-mtv-temp">--°F</strong>
           </div>
+          <div class="ear-row">
+            <span>SF Hi / Lo</span>
+            <strong id="ear-sf-hilo">-- / --</strong>
+          </div>
         </a>
 
         <!-- Center Title -->
@@ -36,7 +40,7 @@
           <div class="masthead-sub">Daily Wire, Transit Telemetry &amp; Hardware Notes</div>
         </div>
 
-        <!-- Right Ear: Live SF Outlook (Rain chance/intensity, UV, Sunset) -->
+        <!-- Right Ear: Live SF Outlook (Rain, UV, Sunset) -->
         <a href="./commute/" class="ear" aria-label="View San Francisco rain, UV, and sunset outlook">
           <div class="ear-title red">
             <span>SF Outlook</span>
@@ -47,8 +51,12 @@
             <strong id="ear-outlook-rain">--% --</strong>
           </div>
           <div class="ear-row">
-            <span>UV · Set</span>
-            <strong id="ear-outlook-uvsun">-- · --</strong>
+            <span>UV</span>
+            <strong id="ear-outlook-uv">--</strong>
+          </div>
+          <div class="ear-row">
+            <span>Sunset</span>
+            <strong id="ear-outlook-sunset">--</strong>
           </div>
         </a>
       </div>
@@ -359,13 +367,15 @@
         if (a.next) tipParts.push(`${def.dirA} next: ${a.next}`);
         if (b.next) tipParts.push(`${def.dirB} next: ${b.next}`);
         const titleAttr = tipParts.length ? ` title="${escapeHtml(tipParts.join(" · "))}"` : "";
+        const nextA = a.next ? `<span class="box-cell-next">${a.next}</span>` : "";
+        const nextB = b.next ? `<span class="box-cell-next">${b.next}</span>` : "";
         return `
           <a href="./commute/?line=${def.group}" class="box-cell"${titleAttr}>
             <div class="box-cell-line ${def.accent ? "accent" : ""}">${def.label}</div>
             <div class="box-cell-stop">${def.stop}</div>
             <div class="box-cell-dirs">
-              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirA}</span><span class="box-cell-dir-val${a.empty ? " is-empty" : ""}">${a.first}</span></div>
-              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirB}</span><span class="box-cell-dir-val${b.empty ? " is-empty" : ""}">${b.first}</span></div>
+              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirA}</span><span class="box-cell-dir-val${a.empty ? " is-empty" : ""}">${a.first}${nextA}</span></div>
+              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirB}</span><span class="box-cell-dir-val${b.empty ? " is-empty" : ""}">${b.first}${nextB}</span></div>
             </div>
           </a>
         `;

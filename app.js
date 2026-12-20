@@ -126,17 +126,20 @@ async function fetchCityWeather(loc) {
 function hydrateOutlookEar(sf, isLive) {
   const statusEl = document.getElementById("ear-outlook-status");
   const rainEl = document.getElementById("ear-outlook-rain");
-  const uvSunEl = document.getElementById("ear-outlook-uvsun");
-  if (!rainEl && !uvSunEl) return;
+  const uvEl = document.getElementById("ear-outlook-uv");
+  const sunsetEl = document.getElementById("ear-outlook-sunset");
+  if (!rainEl && !uvEl && !sunsetEl) return;
 
   if (statusEl) statusEl.textContent = isLive ? "LIVE" : "OFFLINE";
   if (rainEl) rainEl.textContent = `${sf.precipProb}% ${sf.precipIntensity}`;
-  if (uvSunEl) uvSunEl.textContent = `${sf.uvNow} · ${sf.sunset}`;
+  if (uvEl) uvEl.textContent = `${sf.uvNow} (max ${sf.uvMax})`;
+  if (sunsetEl) sunsetEl.textContent = sf.sunset;
 }
 
 async function hydrateWeatherEar() {
   const sfEl = document.getElementById("ear-sf-temp");
   const mtvEl = document.getElementById("ear-mtv-temp");
+  const hiloEl = document.getElementById("ear-sf-hilo");
   const statusEl = document.getElementById("ear-weather-status");
   if (!sfEl && !mtvEl && !document.getElementById("ear-outlook-rain")) return null;
 
@@ -147,6 +150,7 @@ async function hydrateWeatherEar() {
     ]);
     if (sfEl) sfEl.textContent = `${sf.temp}°F`;
     if (mtvEl) mtvEl.textContent = `${mtv.temp}°F`;
+    if (hiloEl) hiloEl.textContent = `${sf.high}° / ${sf.low}°`;
     if (statusEl) statusEl.textContent = "LIVE";
     hydrateOutlookEar(sf, true);
     return { sf, mtv };
@@ -159,6 +163,7 @@ async function hydrateWeatherEar() {
     };
     if (sfEl && sfEl.textContent === "--°F") sfEl.textContent = `${fallbackSf.temp}°F`;
     if (mtvEl && mtvEl.textContent === "--°F") mtvEl.textContent = "67°F";
+    if (hiloEl && hiloEl.textContent === "-- / --") hiloEl.textContent = `${fallbackSf.high}° / ${fallbackSf.low}°`;
     if (statusEl) statusEl.textContent = "OFFLINE";
     hydrateOutlookEar(fallbackSf, false);
     return null;
@@ -268,6 +273,8 @@ function renderSparklineSvg(temps, strokeColor, sharedRange) {
   const end = coords[coords.length - 1];
   const peak = coords.reduce((best, cur) => (cur.t > best.t ? cur : best), coords[0]);
 
+  const showPeakLabel = peak !== start && peak !== end;
+
   return `
     <svg viewBox="0 0 ${w} 68" width="100%" height="68" role="img" aria-label="Hourly temperature trend from ${start.t} to ${end.t} degrees">
       <line x1="8" y1="${bottomY}" x2="${w - 8}" y2="${bottomY}" stroke="#e2dccd" stroke-width="1" />
@@ -275,7 +282,7 @@ function renderSparklineSvg(temps, strokeColor, sharedRange) {
       <circle cx="${peak.x}" cy="${peak.y}" r="2.5" fill="${strokeColor}" />
       <g font-family="monospace" font-size="10.5" fill="#171717" font-weight="700">
         <text x="${start.x}" y="${Math.max(11, start.y - 5)}" text-anchor="start">${start.t}°</text>
-        <text x="${peak.x}" y="${Math.max(11, peak.y - 5)}" text-anchor="middle">${peak.t}°</text>
+        ${showPeakLabel ? `<text x="${peak.x}" y="${Math.max(11, peak.y - 5)}" text-anchor="middle">${peak.t}°</text>` : ""}
         <text x="${end.x}" y="${Math.max(11, end.y - 5)}" text-anchor="end">${end.t}°</text>
       </g>
       <g font-family="monospace" font-size="10.5" fill="#5c574e">
