@@ -324,8 +324,8 @@
       ];
 
       container.innerHTML = summaryDefs.map((def) => {
-        const ib = findNextArrivalForLineDir(result.items, def.label, "Inbound", def.ibStop);
-        const ob = findNextArrivalForLineDir(result.items, def.label, "Outbound", def.obStop);
+        const ib = findNextArrivalForStop(result.items, def.ibStop, def.label);
+        const ob = findNextArrivalForStop(result.items, def.obStop, def.label);
         return `
           <a href="./commute/?line=${def.group}" class="box-cell">
             <div class="box-cell-line ${def.accent ? "accent" : ""}">${def.label}</div>

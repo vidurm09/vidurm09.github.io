@@ -106,10 +106,10 @@ function sortTransitItems(items) {
   });
 }
 
-function findNextArrivalForLineDir(items, line, direction, preferredStopId) {
-  const candidates = items.filter((i) => i.line === line && i.direction === direction);
-  if (!candidates.length) return "--";
-  const match = (preferredStopId && candidates.find((c) => c.id === preferredStopId)) || candidates[0];
+function findNextArrivalForStop(items, stopId, preferredLine) {
+  const atStop = items.filter((i) => String(i.id) === String(stopId));
+  if (!atStop.length) return "--";
+  const match = (preferredLine && atStop.find((i) => i.line === preferredLine)) || atStop[0];
   return match && match.mins && match.mins.length ? `${match.mins[0]}m` : "--";
 }
 
@@ -168,13 +168,15 @@ function hydrateMuniEar(result) {
 
   if (statusEl) statusEl.textContent = result.live ? "LIVE" : "PREVIEW";
 
-  const ib38R = findNextArrivalForLineDir(result.items, "38R", "Inbound", "17954");
-  const ob38R = findNextArrivalForLineDir(result.items, "38R", "Outbound", "14295");
-  const ib38 = findNextArrivalForLineDir(result.items, "38", "Inbound", "14761");
-  const ob38 = findNextArrivalForLineDir(result.items, "38", "Outbound", "14760");
+  // Geary & Fillmore (prefers 38R, falls back to 38 late at night when 38R stops running)
+  const ibFillmore = findNextArrivalForStop(result.items, "17954", "38R");
+  const obFillmore = findNextArrivalForStop(result.items, "14295", "38R");
+  // Geary & Scott (38 local)
+  const ibScott = findNextArrivalForStop(result.items, "14761", "38");
+  const obScott = findNextArrivalForStop(result.items, "14760", "38");
 
-  row1.textContent = `IB ${ib38R} · OB ${ob38R}`;
-  row2.textContent = `IB ${ib38} · OB ${ob38}`;
+  row1.textContent = `IB ${ibFillmore} · OB ${obFillmore}`;
+  row2.textContent = `IB ${ibScott} · OB ${obScott}`;
 }
 
 function renderSparklineSvg(temps, strokeColor) {
