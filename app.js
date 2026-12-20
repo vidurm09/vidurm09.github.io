@@ -8,20 +8,29 @@ const VIDUR_CONFIG = {
   },
   // Verified SFMTA stop IDs near 1626 Pierce St, San Francisco (priority: 38R -> 38 -> 22 -> 24 -> 1)
   defaultStops: [
-    { id: "17954", line: "38R", group: "38", direction: "Inbound", cardinal: "East", shortDir: "→ E", intersection: "Geary Blvd & Fillmore St", destination: "Salesforce Transit Center", sampleMins: [4, 10] },
-    { id: "14295", line: "38R", group: "38", direction: "Outbound", cardinal: "West", shortDir: "← W", intersection: "Geary Blvd & Fillmore St", destination: "Lands End / 48th Ave", sampleMins: [7, 15] },
-    { id: "14761", line: "38", group: "38", direction: "Inbound", cardinal: "East", shortDir: "→ E", intersection: "Geary Blvd & Scott St", destination: "Salesforce Transit Center", sampleMins: [8, 19] },
-    { id: "14760", line: "38", group: "38", direction: "Outbound", cardinal: "West", shortDir: "← W", intersection: "Geary Blvd & Scott St", destination: "Fort Miley / 48th Ave", sampleMins: [5, 16] },
-    { id: "14640", line: "22", group: "22", direction: "Inbound", cardinal: "North", shortDir: "↑ N", intersection: "Fillmore St & Sutter St", destination: "Marina / Fillmore", sampleMins: [2, 11] },
-    { id: "14641", line: "22", group: "22", direction: "Outbound", cardinal: "South", shortDir: "↓ S", intersection: "Fillmore St & Sutter St", destination: "Mission Bay / 3rd & 20th", sampleMins: [5, 13] },
-    { id: "14434", line: "24", group: "24", direction: "Inbound", cardinal: "North", shortDir: "↑ N", intersection: "Divisadero St & Sutter St", destination: "Jackson & Fillmore", sampleMins: [3, 14] },
-    { id: "14435", line: "24", group: "24", direction: "Outbound", cardinal: "South", shortDir: "↓ S", intersection: "Divisadero St & Sutter St", destination: "Bayview / 3rd & Palou", sampleMins: [6, 18] },
-    { id: "13885", line: "1", group: "1", direction: "Inbound", cardinal: "East", shortDir: "→ E", intersection: "California St & Pierce St", destination: "Drumm & Clay (Downtown)", sampleMins: [4, 12] },
-    { id: "13884", line: "1", group: "1", direction: "Outbound", cardinal: "West", shortDir: "← W", intersection: "California St & Pierce St", destination: "Geary & 33rd Ave", sampleMins: [9, 17] }
+    { id: "17954", line: "38R", group: "38", direction: "Inbound", cardinal: "East", arrow: "→", shortDir: "→ E", intersection: "Geary & Fillmore", destination: "Salesforce Transit Center", sampleMins: [4, 10] },
+    { id: "14295", line: "38R", group: "38", direction: "Outbound", cardinal: "West", arrow: "←", shortDir: "← W", intersection: "Geary & Fillmore", destination: "Lands End / 48th Ave", sampleMins: [7, 15] },
+    { id: "14761", line: "38", group: "38", direction: "Inbound", cardinal: "East", arrow: "→", shortDir: "→ E", intersection: "Geary & Scott", destination: "Salesforce Transit Center", sampleMins: [8, 19] },
+    { id: "14760", line: "38", group: "38", direction: "Outbound", cardinal: "West", arrow: "←", shortDir: "← W", intersection: "Geary & Scott", destination: "Fort Miley / 48th Ave", sampleMins: [5, 16] },
+    { id: "14640", line: "22", group: "22", direction: "Inbound", cardinal: "North", arrow: "↑", shortDir: "↑ N", intersection: "Fillmore & Sutter", destination: "Marina / Fillmore", sampleMins: [2, 11] },
+    { id: "14641", line: "22", group: "22", direction: "Outbound", cardinal: "South", arrow: "↓", shortDir: "↓ S", intersection: "Fillmore & Sutter", destination: "Mission Bay / 3rd & 20th", sampleMins: [5, 13] },
+    { id: "14434", line: "24", group: "24", direction: "Inbound", cardinal: "North", arrow: "↑", shortDir: "↑ N", intersection: "Divisadero & Sutter", destination: "Jackson & Fillmore", sampleMins: [3, 14] },
+    { id: "14435", line: "24", group: "24", direction: "Outbound", cardinal: "South", arrow: "↓", shortDir: "↓ S", intersection: "Divisadero & Sutter", destination: "Bayview / 3rd & Palou", sampleMins: [6, 18] },
+    { id: "13885", line: "1", group: "1", direction: "Inbound", cardinal: "East", arrow: "→", shortDir: "→ E", intersection: "California & Pierce", destination: "Drumm & Clay (Downtown)", sampleMins: [4, 12] },
+    { id: "13884", line: "1", group: "1", direction: "Outbound", cardinal: "West", arrow: "←", shortDir: "← W", intersection: "California & Pierce", destination: "Geary & 33rd Ave", sampleMins: [9, 17] }
   ]
 };
 
 const LINE_PRIORITY = { "38R": 0, "38": 1, "22": 2, "24": 3, "1": 4 };
+
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
 
 function weatherCodeLabel(code) {
   if (code === 0) return "Clear";
@@ -43,7 +52,6 @@ function precipIntensityLabel(mmPerHr, probPct) {
 
 function formatSunsetShort(isoLocal) {
   if (!isoLocal) return "--";
-  // Open-Meteo returns local wall-clock ISO like "2026-12-19T16:53"
   const match = String(isoLocal).match(/T(\d{2}):(\d{2})/);
   if (!match) return "--";
   const h24 = parseInt(match[1], 10);
@@ -53,17 +61,23 @@ function formatSunsetShort(isoLocal) {
   return `${h12}:${mins}${suffix}`;
 }
 
+function formatClockShort(date) {
+  return date.toLocaleTimeString("en-US", {
+    timeZone: "America/Los_Angeles",
+    hour: "numeric",
+    minute: "2-digit"
+  }).replace(" AM", "a").replace(" PM", "p");
+}
+
 function setGazetteDateline() {
   const el = document.getElementById("gazette-date");
   if (!el) return;
   const now = new Date();
-  const formatted = now.toLocaleDateString("en-US", {
-    timeZone: "America/Los_Angeles",
-    weekday: "long",
-    month: "long",
-    day: "numeric",
-    year: "numeric"
-  });
+  const compact = typeof window !== "undefined" && window.innerWidth < 640;
+  const formatted = now.toLocaleDateString("en-US", compact
+    ? { timeZone: "America/Los_Angeles", weekday: "short", month: "short", day: "numeric" }
+    : { timeZone: "America/Los_Angeles", weekday: "long", month: "long", day: "numeric", year: "numeric" }
+  );
   el.textContent = formatted.toUpperCase();
 }
 
@@ -116,8 +130,8 @@ function hydrateOutlookEar(sf, isLive) {
   if (!rainEl && !uvSunEl) return;
 
   if (statusEl) statusEl.textContent = isLive ? "LIVE" : "OFFLINE";
-  if (rainEl) rainEl.textContent = `${sf.precipProb}% · ${sf.precipIntensity}`;
-  if (uvSunEl) uvSunEl.textContent = `UV ${sf.uvNow} · ${sf.sunset}`;
+  if (rainEl) rainEl.textContent = `${sf.precipProb}% ${sf.precipIntensity}`;
+  if (uvSunEl) uvSunEl.textContent = `${sf.uvNow} · ${sf.sunset}`;
 }
 
 async function hydrateWeatherEar() {
@@ -161,14 +175,26 @@ function sortTransitItems(items) {
   });
 }
 
-function findNextArrivalForStop(items, stopId, preferredLine) {
+function findArrivalForStop(items, stopId, preferredLine) {
   const atStop = items.filter((i) => String(i.id) === String(stopId));
-  if (!atStop.length) return "--";
+  if (!atStop.length) return { first: "—", next: null, empty: true };
   const match = (preferredLine && atStop.find((i) => i.line === preferredLine)) || atStop[0];
-  return match && match.mins && match.mins.length ? `${match.mins[0]}m` : "--";
+  if (!match || !match.mins || !match.mins.length) return { first: "—", next: null, empty: true };
+  return {
+    first: `${match.mins[0]}m`,
+    next: match.mins.length > 1 ? `${match.mins[1]}m` : null,
+    empty: false
+  };
+}
+
+function findNextArrivalForStop(items, stopId, preferredLine) {
+  return findArrivalForStop(items, stopId, preferredLine).first;
 }
 
 async function fetchTransitArrivals(stopIds) {
+  if (Array.isArray(stopIds) && stopIds.length === 0) {
+    return { live: true, items: [] };
+  }
   const query = stopIds && stopIds.length ? `?stops=${encodeURIComponent(stopIds.join(","))}` : "";
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 12000);
@@ -192,8 +218,9 @@ async function fetchTransitArrivals(stopIds) {
         group: meta ? meta.group : String(item.busLine || "").replace(/\D/g, ""),
         direction: meta ? meta.direction : "Live",
         cardinal: meta ? meta.cardinal : "Live",
+        arrow: meta ? meta.arrow : "•",
         shortDir: meta ? meta.shortDir : "Live",
-        intersection: item.stopPointName || (meta ? meta.intersection : `Stop #${item.stopId}`),
+        intersection: meta ? meta.intersection : (item.stopPointName || `Stop #${item.stopId}`),
         destination: item.destinationName || (meta ? meta.destination : "SF Muni"),
         mins: mins.length ? mins : [0]
       };
@@ -210,6 +237,7 @@ async function fetchTransitArrivals(stopIds) {
         group: s.group,
         direction: s.direction,
         cardinal: s.cardinal,
+        arrow: s.arrow,
         shortDir: s.shortDir,
         intersection: s.intersection,
         destination: s.destination,
@@ -219,48 +247,42 @@ async function fetchTransitArrivals(stopIds) {
   }
 }
 
-function hydrateMuniEar(result) {
-  const statusEl = document.getElementById("ear-muni-status");
-  const row1 = document.getElementById("ear-muni-row1");
-  const row2 = document.getElementById("ear-muni-row2");
-  if (!row1 || !row2) return;
-
-  if (statusEl) statusEl.textContent = result.live ? "LIVE" : "PREVIEW";
-
-  // Geary & Fillmore (prefers 38R, falls back to 38 late at night)
-  const eFillmore = findNextArrivalForStop(result.items, "17954", "38R");
-  const wFillmore = findNextArrivalForStop(result.items, "14295", "38R");
-  // Geary & Scott (38 local)
-  const eScott = findNextArrivalForStop(result.items, "14761", "38");
-  const wScott = findNextArrivalForStop(result.items, "14760", "38");
-
-  row1.textContent = `→E ${eFillmore} · ←W ${wFillmore}`;
-  row2.textContent = `→E ${eScott} · ←W ${wScott}`;
-}
-
-function renderSparklineSvg(temps, strokeColor) {
+function renderSparklineSvg(temps, strokeColor, sharedRange) {
   if (!temps || temps.length < 2) return "";
-  const min = Math.min(...temps) - 2;
-  const max = Math.max(...temps) + 2;
+  const min = sharedRange ? sharedRange.min : Math.min(...temps) - 2;
+  const max = sharedRange ? sharedRange.max : Math.max(...temps) + 2;
   const span = Math.max(1, max - min);
   const w = 280;
-  const h = 42;
-  const points = temps
-    .map((t, i) => {
-      const x = Math.round((i / (temps.length - 1)) * (w - 12) + 6);
-      const y = Math.round(h - 6 - ((t - min) / span) * (h - 14));
-      return `${x},${y}`;
-    })
-    .join(" ");
+  const topPad = 16;
+  const bottomY = 50;
+  const plotH = bottomY - topPad;
+
+  const coords = temps.map((t, i) => ({
+    t,
+    x: Math.round((i / (temps.length - 1)) * (w - 16) + 8),
+    y: Math.round(bottomY - ((t - min) / span) * plotH)
+  }));
+
+  const points = coords.map((c) => `${c.x},${c.y}`).join(" ");
+  const start = coords[0];
+  const end = coords[coords.length - 1];
+  const peak = coords.reduce((best, cur) => (cur.t > best.t ? cur : best), coords[0]);
 
   return `
-    <svg viewBox="0 0 ${w} 56" width="100%" height="56" role="img" aria-label="Hourly temperature trend">
+    <svg viewBox="0 0 ${w} 68" width="100%" height="68" role="img" aria-label="Hourly temperature trend from ${start.t} to ${end.t} degrees">
+      <line x1="8" y1="${bottomY}" x2="${w - 8}" y2="${bottomY}" stroke="#e2dccd" stroke-width="1" />
       <polyline fill="none" stroke="${strokeColor}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${points}" />
-      <g font-family="monospace" font-size="11" fill="#656056">
-        <text x="4" y="54">8a</text>
-        <text x="90" y="54">12p</text>
-        <text x="178" y="54">4p</text>
-        <text x="252" y="54">8p</text>
+      <circle cx="${peak.x}" cy="${peak.y}" r="2.5" fill="${strokeColor}" />
+      <g font-family="monospace" font-size="10.5" fill="#171717" font-weight="700">
+        <text x="${start.x}" y="${Math.max(11, start.y - 5)}" text-anchor="start">${start.t}°</text>
+        <text x="${peak.x}" y="${Math.max(11, peak.y - 5)}" text-anchor="middle">${peak.t}°</text>
+        <text x="${end.x}" y="${Math.max(11, end.y - 5)}" text-anchor="end">${end.t}°</text>
+      </g>
+      <g font-family="monospace" font-size="10.5" fill="#5c574e">
+        <text x="8" y="64" text-anchor="start">8a</text>
+        <text x="96" y="64" text-anchor="middle">12p</text>
+        <text x="184" y="64" text-anchor="middle">4p</text>
+        <text x="272" y="64" text-anchor="end">8p</text>
       </g>
     </svg>
   `;

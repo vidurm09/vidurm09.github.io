@@ -32,7 +32,7 @@
         <!-- Center Title -->
         <div class="masthead-center">
           <div class="masthead-kicker">San Francisco · San Jose · Berkeley</div>
-          <div class="masthead-title"><a href="./">VIDUR.US</a></div>
+          <h1 class="masthead-title"><a href="./">VIDUR.US</a></h1>
           <div class="masthead-sub">Daily Wire, Transit Telemetry &amp; Hardware Notes</div>
         </div>
 
@@ -44,11 +44,11 @@
           </div>
           <div class="ear-row">
             <span>Rain</span>
-            <strong id="ear-outlook-rain">--% · --</strong>
+            <strong id="ear-outlook-rain">--% --</strong>
           </div>
           <div class="ear-row">
             <span>UV · Set</span>
-            <strong id="ear-outlook-uvsun">UV -- · --</strong>
+            <strong id="ear-outlook-uvsun">-- · --</strong>
           </div>
         </a>
       </div>
@@ -61,9 +61,9 @@
           <a href="./commute/">Commute</a>
           <a href="./notes/">Build Log</a>
           <a href="./breathe/">Breathe</a>
-          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
         </nav>
-        <span>SAN FRANCISCO, CA</span>
+        <span class="dateline-location dateline-right">SAN FRANCISCO, CA</span>
       </div>
     </header>
 
@@ -72,9 +72,12 @@
       <!-- Lead Column: Pierce St Departures at top + Morning Wire below -->
       <section class="col-lead">
         <!-- 1626 Pierce St Departures (Priority: 38R -> 38 -> 22 -> 24 -> 1, compass + arrow) -->
-        <div class="box-score">
+        <div id="departures-box" class="box-score">
           <div class="box-score-head">
-            <span>1626 Pierce St · Departures</span>
+            <span class="box-score-title-wrap">
+              <span>1626 Pierce St · Departures</span>
+              <span id="front-muni-status" class="status-pill">LOADING</span>
+            </span>
             <a href="./commute/" style="color: var(--green);">All Stops →</a>
           </div>
           <div id="front-box-score" class="box-score-grid">
@@ -82,40 +85,40 @@
               <div class="box-cell-line accent">38R</div>
               <div class="box-cell-stop">Fillmore</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val is-empty">—</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val is-empty">—</span></div>
               </div>
             </a>
             <a href="./commute/?line=38" class="box-cell">
               <div class="box-cell-line">38</div>
               <div class="box-cell-stop">Scott St</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val is-empty">—</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val is-empty">—</span></div>
               </div>
             </a>
             <a href="./commute/?line=22" class="box-cell">
               <div class="box-cell-line">22</div>
               <div class="box-cell-stop">Fillmore</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">↑ N</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">↓ S</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↑ N</span><span class="box-cell-dir-val is-empty">—</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↓ S</span><span class="box-cell-dir-val is-empty">—</span></div>
               </div>
             </a>
             <a href="./commute/?line=24" class="box-cell">
               <div class="box-cell-line">24</div>
               <div class="box-cell-stop">Divisadero</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">↑ N</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">↓ S</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↑ N</span><span class="box-cell-dir-val is-empty">—</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">↓ S</span><span class="box-cell-dir-val is-empty">—</span></div>
               </div>
             </a>
             <a href="./commute/?line=1" class="box-cell">
               <div class="box-cell-line">1</div>
               <div class="box-cell-stop">Pierce St</div>
               <div class="box-cell-dirs">
-                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val">--</span></div>
-                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val">--</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">→ E</span><span class="box-cell-dir-val is-empty">—</span></div>
+                <div class="box-cell-dir"><span class="box-cell-dir-label">← W</span><span class="box-cell-dir-val is-empty">—</span></div>
               </div>
             </a>
           </div>
@@ -137,7 +140,7 @@
         </div>
       </section>
 
-      <!-- Right Column: Directory & Live Apps -->
+      <!-- Right Column: Directory & Hardware Dispatch (balanced column height) -->
       <aside class="col-side">
         <h2 class="section-rule">
           <span>Directory &amp; Live Apps</span>
@@ -155,7 +158,7 @@
             </a>
           </li>
           <li>
-            <a href="https://vidurm09.github.io/sf-mtv-weather/" target="_blank" rel="noreferrer">
+            <a href="https://vidur.us/sf-mtv-weather/" target="_blank" rel="noreferrer">
               <div class="classified-head">
                 <span class="classified-title">SF–MTV Weather Dashboard</span>
                 <span class="classified-route">/sf-mtv-weather/ ↗</span>
@@ -164,7 +167,7 @@
             </a>
           </li>
           <li>
-            <a href="https://vidurm09.github.io/psych/" target="_blank" rel="noreferrer">
+            <a href="https://vidur.us/psych/" target="_blank" rel="noreferrer">
               <div class="classified-head">
                 <span class="classified-title">Psych Episode Picker</span>
                 <span class="classified-route">/psych/ ↗</span>
@@ -191,31 +194,32 @@
             </a>
           </li>
         </ul>
+
+        <!-- Recent Hardware Dispatch tucked into right rail to balance broadsheet columns -->
+        <div class="side-hardware">
+          <h2 class="section-rule">
+            <span>Recent Hardware Dispatch</span>
+            <a href="./notes/">Read Log →</a>
+          </h2>
+          <div class="classified-title">ATtiny85 LED-Ring Breathing Guide (v3)</div>
+          <p class="classified-desc" style="margin-top: 6px;">
+            30 FPS non-blocking <span class="mono">tinyNeoPixel_Static</span> firmware (<span class="mono">sigh.ino</span>), circadian-safe <span class="mono">B = 0</span> Night Warm palette, 5-minute auto-standby, parametric white PLA diffuser (<span class="mono">enclosure.scad</span>), and <a href="./breathe/" style="text-decoration: underline;">interactive 12-LED web simulator</a>.
+          </p>
+        </div>
       </aside>
     </main>
 
-    <!-- Secondary Row: Hardware & Archive -->
-    <section class="secondary-grid">
-      <div>
-        <h2 class="section-rule">
-          <span>Recent Hardware Dispatch</span>
-          <a href="./notes/">Read Log →</a>
-        </h2>
-        <div class="classified-title">ATtiny85 LED-Ring Breathing Guide (v3)</div>
-        <p class="classified-desc" style="margin-top: 6px;">
-          30 FPS non-blocking <span class="mono">tinyNeoPixel_Static</span> firmware (<span class="mono">sigh.ino</span>), circadian-safe <span class="mono">B = 0</span> Night Warm palette, 5-minute auto-standby, parametric white PLA diffuser (<span class="mono">enclosure.scad</span>), and <a href="./breathe/" style="text-decoration: underline;">interactive 12-LED web simulator</a>.
-        </p>
-      </div>
-
+    <!-- Earlier Builds & Archive -->
+    <section class="secondary-grid" style="grid-template-columns: 1fr;">
       <div>
         <h2 class="section-rule">
           <span>Earlier Builds &amp; Archive</span>
           <span>2015–2018</span>
         </h2>
-        <ul class="classifieds">
-          <li style="padding-top: 2px;">
+        <ul class="archive-grid">
+          <li>
             <div class="classified-head">
-              <span class="classified-title">Team 254 Scouting &amp; Robot Code</span>
+              <span class="classified-title">Team 254 Robotics</span>
               <span class="classified-route">2015–2016</span>
             </div>
             <p class="classified-desc">Node.js + WebSocket alliance scouting webapp and VEX/FRC robot code.</p>
@@ -223,14 +227,14 @@
           <li>
             <div class="classified-head">
               <span class="classified-title">Tapp &amp; Smart911</span>
-              <span class="classified-route">Hackathon Winners</span>
+              <span class="classified-route">Hackathon Wins</span>
             </div>
             <p class="classified-desc">CodeDay SF 2015 Best Project (Pebble) and HS Hacks Best Microsoft Integration.</p>
           </li>
           <li>
             <a href="./philztimer.html">
               <div class="classified-head">
-                <span class="classified-title">Philz Coffee Line Timer</span>
+                <span class="classified-title">Philz Line Timer</span>
                 <span class="classified-route">/philztimer.html</span>
               </div>
               <p class="classified-desc">Original 2018 stopwatch utility preserved in the archive.</p>
@@ -241,7 +245,7 @@
     </section>
 
     <footer class="colophon">
-      <span>VIDUR.US · HOSTED ON GITHUB PAGES + CLOUD SERVER</span>
+      <span>VIDUR.US · HOSTED ON GITHUB PAGES + CLOUD RUN</span>
       <span><a href="https://github.com/vidurm09" target="_blank" rel="noreferrer">GITHUB.COM/VIDURM09</a> · <a href="./philztimer.html">ARCHIVE</a></span>
     </footer>
   </div>
@@ -252,24 +256,41 @@
     let activeWire = "ALL";
 
     function formatRelativeTime(iso) {
-      const diffMs = Date.now() - new Date(iso).getTime();
-      const hrs = Math.max(1, Math.round(diffMs / 3600000));
+      const diffMins = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
+      if (diffMins < 5) return "Just now";
+      if (diffMins < 60) return `${diffMins}m ago`;
+      const hrs = Math.round(diffMins / 60);
       if (hrs < 24) return `${hrs}h ago`;
       return `${Math.round(hrs / 24)}d ago`;
     }
 
-    function escapeHtml(str) {
-      return String(str || "")
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+    function interleaveWireItems(items) {
+      const buckets = { NFL: [], F1: [], MUSIC: [], OTHER: [] };
+      items.forEach((item) => {
+        if (buckets[item.cat]) buckets[item.cat].push(item);
+        else buckets.OTHER.push(item);
+      });
+      const order = ["F1", "NFL", "MUSIC", "OTHER"];
+      const mixed = [];
+      let added = true;
+      while (added) {
+        added = false;
+        order.forEach((cat) => {
+          if (buckets[cat].length) {
+            mixed.push(buckets[cat].shift());
+            added = true;
+          }
+        });
+      }
+      return mixed;
     }
 
     function renderWire() {
       const container = document.getElementById("wire-container");
       if (!container) return;
-      const filtered = activeWire === "ALL" ? wireItems : wireItems.filter((i) => i.cat === activeWire);
+      const filtered = activeWire === "ALL"
+        ? interleaveWireItems(wireItems)
+        : wireItems.filter((i) => i.cat === activeWire);
       if (!filtered.length) {
         container.innerHTML = `<p class="deck">No headlines in this category yet.</p>`;
         return;
@@ -281,7 +302,7 @@
             <span class="wire-tag lead">${escapeHtml(lead.tag)}</span>
             <span class="wire-source">${escapeHtml(lead.source)} · ${formatRelativeTime(lead.publishedAt)}</span>
           </div>
-          <h1 class="headline"><a href="${escapeHtml(lead.url)}" target="_blank" rel="noreferrer">${escapeHtml(lead.title)}</a></h1>
+          <h2 class="headline"><a href="${escapeHtml(lead.url)}" target="_blank" rel="noreferrer">${escapeHtml(lead.title)}</a></h2>
           <p class="deck" style="margin-bottom:0;">${escapeHtml(lead.deck)}</p>
         </article>
         <ul class="wire-list">
@@ -291,7 +312,7 @@
                 <span class="wire-tag">${escapeHtml(item.tag)}</span>
                 <span class="wire-source">${escapeHtml(item.source)} · ${formatRelativeTime(item.publishedAt)}</span>
               </div>
-              <h2 class="wire-item-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.title)}</a></h2>
+              <h3 class="wire-item-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.title)}</a></h3>
               <p class="wire-item-deck">${escapeHtml(item.deck)}</p>
             </li>
           `).join("")}
@@ -312,8 +333,16 @@
     }
 
     function renderFrontDepartures(result) {
+      const box = document.getElementById("departures-box");
+      const statusEl = document.getElementById("front-muni-status");
       const container = document.getElementById("front-box-score");
       if (!container) return;
+
+      if (box) box.classList.toggle("is-preview", !result.live);
+      if (statusEl) {
+        statusEl.textContent = result.live ? "LIVE" : "PREVIEW";
+        statusEl.classList.toggle("live", !!result.live);
+      }
 
       const summaryDefs = [
         { label: "38R", stop: "Fillmore", group: "38", ibStop: "17954", obStop: "14295", dirA: "→ E", dirB: "← W", accent: true },
@@ -324,15 +353,19 @@
       ];
 
       container.innerHTML = summaryDefs.map((def) => {
-        const valA = findNextArrivalForStop(result.items, def.ibStop, def.label);
-        const valB = findNextArrivalForStop(result.items, def.obStop, def.label);
+        const a = findArrivalForStop(result.items, def.ibStop, def.label);
+        const b = findArrivalForStop(result.items, def.obStop, def.label);
+        const tipParts = [];
+        if (a.next) tipParts.push(`${def.dirA} next: ${a.next}`);
+        if (b.next) tipParts.push(`${def.dirB} next: ${b.next}`);
+        const titleAttr = tipParts.length ? ` title="${escapeHtml(tipParts.join(" · "))}"` : "";
         return `
-          <a href="./commute/?line=${def.group}" class="box-cell">
+          <a href="./commute/?line=${def.group}" class="box-cell"${titleAttr}>
             <div class="box-cell-line ${def.accent ? "accent" : ""}">${def.label}</div>
             <div class="box-cell-stop">${def.stop}</div>
             <div class="box-cell-dirs">
-              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirA}</span><span class="box-cell-dir-val">${valA}</span></div>
-              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirB}</span><span class="box-cell-dir-val">${valB}</span></div>
+              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirA}</span><span class="box-cell-dir-val${a.empty ? " is-empty" : ""}">${a.first}</span></div>
+              <div class="box-cell-dir"><span class="box-cell-dir-label">${def.dirB}</span><span class="box-cell-dir-val${b.empty ? " is-empty" : ""}">${b.first}</span></div>
             </div>
           </a>
         `;
@@ -351,7 +384,6 @@
       hydrateWeatherEar();
       loadMorningWire();
       const transit = await fetchTransitArrivals();
-      hydrateMuniEar(transit);
       renderFrontDepartures(transit);
     });
   </script>
