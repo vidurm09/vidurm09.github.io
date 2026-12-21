@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-21T04:15:49.984853+00:00",
+  "updatedAt": "2026-12-21T14:25:18.109535+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+      "deck": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell\u2026",
+      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/",
+      "publishedAt": "2026-12-21T13:38:29+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "deck": "Red Bull\u2019s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors\u2019 championship was\u2026",
+      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/",
+      "publishedAt": "2026-12-21T09:24:17+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 RAP",
+      "source": "Pitchfork",
+      "title": "Mo Control aka Moken Trol EP",
+      "deck": "On a brief EP following his major label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.",
+      "url": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/",
+      "publishedAt": "2026-12-21T05:00:00+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -18,15 +45,6 @@
       "deck": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical\u2026",
       "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/",
       "publishedAt": "2026-12-20T05:00:00+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Cadillac opens factory for F1 2030 V8 engines",
-      "deck": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will\u2026",
-      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/",
-      "publishedAt": "2026-12-19T08:18:07+00:00"
     },
     {
       "cat": "MUSIC",
@@ -72,24 +90,6 @@
       "deck": "Looking back at the year in prog, whatever it may be.",
       "url": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5",
       "publishedAt": "2026-12-18T14:28:20+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
-      "deck": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team\u2026",
-      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/",
-      "publishedAt": "2026-12-18T09:20:57+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "Heavy Metal Redux",
-      "deck": "Mysteriously furnished with the stems to Winter\u2019s 2024 album, the Darkside guitarist channeled a stretch of late-night mischief-making into this semi-authorized\u2026",
-      "url": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/",
-      "publishedAt": "2026-12-18T05:02:00+00:00"
     }
   ]
 }
