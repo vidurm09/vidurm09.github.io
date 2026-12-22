@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-12-22T00:07:02.684308+00:00",
+  "updatedAt": "2026-12-22T13:35:08.490808+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
+      "deck": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta,\u2026",
+      "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/",
+      "publishedAt": "2026-12-22T11:48:45+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+      "deck": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with\u2026",
+      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/",
+      "publishedAt": "2026-12-22T09:25:53+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "RRRomeo",
+      "deck": "The Mexican singer\u2019s latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
+      "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+      "publishedAt": "2026-12-22T05:00:00+00:00"
+    },
     {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 EDM",
@@ -29,15 +56,6 @@
       "publishedAt": "2026-12-21T13:38:29+00:00"
     },
     {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
-      "deck": "Red Bull\u2019s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors\u2019 championship was\u2026",
-      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/",
-      "publishedAt": "2026-12-21T09:24:17+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 RAP",
       "source": "Pitchfork",
@@ -47,15 +65,6 @@
       "publishedAt": "2026-12-21T05:00:00+00:00"
     },
     {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "F1 2027 pre-season testing: All dates, details and key information",
-      "deck": "It is the traditional curtain-raiser to motorsport\u2019s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for\u2026",
-      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/",
-      "publishedAt": "2026-12-20T13:00:03+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "ALBUM REVIEW",
       "source": "Pitchfork",
@@ -63,15 +72,6 @@
       "deck": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical\u2026",
       "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/",
       "publishedAt": "2026-12-20T05:00:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "Wildflower",
-      "deck": "On a new vinyl reissue of a 2016 album, the British singer-songwriter and Dean Blunt associate plumbs the murkier depths of her mysterious style.",
-      "url": "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/",
-      "publishedAt": "2026-12-19T05:00:00+00:00"
     },
     {
       "cat": "MUSIC",
