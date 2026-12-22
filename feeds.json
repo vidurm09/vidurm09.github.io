@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-21T14:25:18.109535+00:00",
+  "updatedAt": "2026-12-22T00:07:02.684308+00:00",
   "items": [
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "Watch a DJ BASE Jump Into His Set In the Moab Desert",
+      "deck": "Nick Reeves claims his set is \"the world's first DJ BASE jump.\"",
+      "url": "https://edm.com/lifestyle/watch-dj-base-jump-into-set-moab-desert/",
+      "publishedAt": "2026-12-21T22:32:40+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "The Chainsmokers and Crankdat Turn Decade-Long Friendship Into \u2018The Middle\u2019: Listen",
+      "deck": "Ten years after the duo played his debut single at Ultra, Crankdat joins them for a hybrid that melds their two sounds.",
+      "url": "https://edm.com/music-releases/the-chainsmokers-crankdat-the-middle/",
+      "publishedAt": "2026-12-21T15:30:53+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -24,7 +42,7 @@
       "tag": "NEW MUSIC \u00b7 RAP",
       "source": "Pitchfork",
       "title": "Mo Control aka Moken Trol EP",
-      "deck": "On a brief EP following his major label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.",
+      "deck": "On a brief EP following his major-label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.",
       "url": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/",
       "publishedAt": "2026-12-21T05:00:00+00:00"
     },
@@ -54,24 +72,6 @@
       "deck": "On a new vinyl reissue of a 2016 album, the British singer-songwriter and Dean Blunt associate plumbs the murkier depths of her mysterious style.",
       "url": "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/",
       "publishedAt": "2026-12-19T05:00:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "EDM.com",
-      "title": "TRUTH on Building Deep, Dark & Dangerous and the Journey Behind \u2018Timelines\u2019",
-      "deck": "We caught up with the label bosses for a sweeping interview after the release of their 20-track album.",
-      "url": "https://edm.com/features/truth-interview-building-deep-dark-dangerous-timelines-album/",
-      "publishedAt": "2026-12-18T18:53:02+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "EDM.com",
-      "title": "EDM.com On-Deck Circle: ILLENIUM, The Chainsmokers x Crankdat, Miss Monique & More",
-      "deck": "Dropping weekly on Fridays, \u2018On-Deck Circle\u2019 is EDM.com\u2019s weekly roundup of 9 brand-new tracks from the scene\u2019s biggest DJs and producers.",
-      "url": "https://edm.com/music-releases/on-deck-circle-illenium-the-chainsmokers-x-crankdat-miss-monique-more/",
-      "publishedAt": "2026-12-18T18:46:34+00:00"
     },
     {
       "cat": "MUSIC",
