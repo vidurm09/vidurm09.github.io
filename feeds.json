@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-23T13:12:22.787640+00:00",
+  "updatedAt": "2026-12-23T22:38:01.136905+00:00",
   "items": [
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "Adam Beyer Is Bringing Drumcode Radio to a Close After 16 Years on the Air",
+      "deck": "Beyer is closing the book on Drumcode Radio, reflecting on the program's international impact while promising new ways to connect with listeners in 2027.",
+      "url": "https://edm.com/news/adam-beyer-ends-drumcode-radio-after-16-years/",
+      "publishedAt": "2026-12-23T17:41:29+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "Purple Disco Machine Plans to \u201cSlow Down\u201d After Challenging Year With Tinnitus",
+      "deck": "The German DJ said he intends to approach touring more carefully in 2027, favoring sunset performances for the sake of his hearing health.",
+      "url": "https://edm.com/news/purple-disco-machine-tour-2027-tinnitus/",
+      "publishedAt": "2026-12-23T17:18:22+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -45,24 +63,6 @@
       "deck": "The Mexican singer\u2019s latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
       "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
       "publishedAt": "2026-12-22T05:00:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "EDM.com",
-      "title": "Watch a DJ BASE Jump Into His Set In the Moab Desert",
-      "deck": "Nick Reeves claims his set is \"the world's first DJ BASE jump.\"",
-      "url": "https://edm.com/lifestyle/watch-dj-base-jump-into-set-moab-desert/",
-      "publishedAt": "2026-12-21T22:32:40+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 EDM",
-      "source": "EDM.com",
-      "title": "The Chainsmokers and Crankdat Turn Decade-Long Friendship Into \u2018The Middle\u2019: Listen",
-      "deck": "Ten years after the duo played his debut single at Ultra, Crankdat joins them for a hybrid that melds their two sounds.",
-      "url": "https://edm.com/music-releases/the-chainsmokers-crankdat-the-middle/",
-      "publishedAt": "2026-12-21T15:30:53+00:00"
     },
     {
       "cat": "MUSIC",
