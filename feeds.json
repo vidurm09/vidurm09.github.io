@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-23T04:58:16.054796+00:00",
+  "updatedAt": "2026-12-23T13:12:22.787640+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+      "deck": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against\u2026",
+      "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/",
+      "publishedAt": "2026-12-23T09:26:38+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Shelf Life",
+      "deck": "The Swedish multidisciplinary artist\u2019s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by\u2026",
+      "url": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/",
+      "publishedAt": "2026-12-23T05:00:00+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -18,15 +36,6 @@
       "deck": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta,\u2026",
       "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/",
       "publishedAt": "2026-12-22T11:48:45+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
-      "deck": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with\u2026",
-      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/",
-      "publishedAt": "2026-12-22T09:25:53+00:00"
     },
     {
       "cat": "MUSIC",
@@ -63,15 +72,6 @@
       "deck": "On a brief EP following his major-label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.",
       "url": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/",
       "publishedAt": "2026-12-21T05:00:00+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "Veedon Fleece",
-      "deck": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical\u2026",
-      "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/",
-      "publishedAt": "2026-12-20T05:00:00+00:00"
     },
     {
       "cat": "MUSIC",
