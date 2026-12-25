@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-25T13:09:30.558214+00:00",
+  "updatedAt": "2026-12-25T22:31:34.688594+00:00",
   "items": [
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "deck": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as\u2026",
+      "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/",
+      "publishedAt": "2026-12-25T15:30:05+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
@@ -45,15 +54,6 @@
       "deck": "The Swedish multidisciplinary artist\u2019s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by\u2026",
       "url": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/",
       "publishedAt": "2026-12-23T05:00:00+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
-      "deck": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title\u2026",
-      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/",
-      "publishedAt": "2026-12-22T15:18:48+00:00"
     },
     {
       "cat": "MUSIC",
