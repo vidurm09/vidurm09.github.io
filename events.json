@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T02:51:46.262749+00:00",
+  "updatedAt": "2026-12-26T03:31:49.243120+00:00",
   "items": [
     {
       "id": "19hz-e6c63c7109",
@@ -63,10 +63,10 @@
       "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
-        "*Top Pick*",
-        "- Select One -",
+        "Top Pick",
         "Community",
-        "In Person"
+        "In Person",
+        "Lectures & Workshops"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
@@ -74,19 +74,18 @@
       "summary": "Christmas Day, held gently. Join us for guided meditation interspersed with silence and live harp music with Kyoko Kimura, certified healing harpist, followed by spiritual sharing.\u2026"
     },
     {
-      "id": "funcheap-f5d2390d38",
-      "title": "San Francisco Christmas Day Premier Dinner Cruise - $196.01",
+      "id": "funcheap-e8b1d5243e",
+      "title": "San Francisco Christmas Day Premier Dinner Cruise",
       "url": "https://sf.funcheap.com/san-francisco-christmas-day-premier-dinner-cruise/",
       "date": "2026-12-25",
       "time": "",
       "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
-        "- Select One -",
         "Christmas",
         "In Person"
       ],
-      "price": "$196",
+      "price": "$196.01",
       "source": "SF Funcheap",
       "cat": "SF",
       "summary": "Celebrate the season\u2019s magic with one of the most unique ways to spend a day on a San Francisco Christmas Day Premier Dinner Cruise. You and your guests will enjoy a holiday dinner\u2026"
@@ -601,10 +600,10 @@
       "venue": "Mid-Market",
       "city": "San Francisco",
       "tags": [
-        "*Top Pick*",
-        "- Select One -",
+        "Top Pick",
         "Christmas",
-        "Community"
+        "Community",
+        "Downtown San Francisco"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
@@ -620,7 +619,6 @@
       "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
-        "- Select One -",
         "In Person",
         "Theater & Performance"
       ],
@@ -2164,7 +2162,7 @@
       "venue": "The Function",
       "city": "San Francisco",
       "tags": [
-        "*Top Pick*",
+        "Top Pick",
         "Comedy",
         "Discount Tix / Promo Codes",
         "Downtown San Francisco"
@@ -2183,7 +2181,7 @@
       "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
-        "*Top Pick*",
+        "Top Pick",
         "Club / DJ",
         "Discount Tix / Promo Codes",
         "Downtown San Francisco"
