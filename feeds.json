@@ -1,23 +1,734 @@
 {
-  "updatedAt": "2026-12-25T22:31:34.688594+00:00",
+  "updatedAt": "2026-12-26T01:40:08.671702+00:00",
   "items": [
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Rams take advantage of Seahawks penalties, score for early 7-0 lead",
+      "deck": "For the first time in 19 games, the Rams have scored a touchdown on their opening possession.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-take-advantage-of-seahawks-penalties-score-for-early-7-0-lead",
+      "publishedAt": "2026-12-26T01:32:13+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Bills come through late, beat Broncos 24-20",
+      "deck": "The Broncos' run of success in one-score games came to an end on Christmas.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-come-through-late-beat-broncos-24-20",
+      "publishedAt": "2026-12-26T00:54:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "deck": "The Bills' last-minute win over the Broncos put Buffalo in a commanding position to earn the No. 1 seed in the AFC.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "publishedAt": "2026-12-26T00:50:00+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Dolphin Progress Release 2612",
+      "deck": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 6 # Comments: 1",
+      "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+      "publishedAt": "2026-12-26T00:37:41+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Bash is the only tool a coding agent needs",
+      "deck": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 26 # Comments: 20",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "publishedAt": "2026-12-26T00:25:10+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Hardening Neural Networks for Space",
+      "deck": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 6 # Comments: 0",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "publishedAt": "2026-12-26T00:19:57+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Broncos take 17-10 lead on Pat Bryant touchdown catch",
+      "deck": "A questionable pass interference call set up the first Denver TD of the day.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-take-17-10-lead-on-pat-bryant-touchdown-catch",
+      "publishedAt": "2026-12-26T00:07:41+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "ESP8266 DNS Blocker Makes a Hash of Ads",
+      "deck": "There\u2019s a certain sense that everything we used to do on the original Rasbperry Pi can now be accomplished on modern microcontrollers. That apparently holds true for the\u2026",
+      "url": "https://hackaday.com/2026/12/25/esp8266-dns-blocker-makes-a-hash-of-ads/",
+      "publishedAt": "2026-12-26T00:00:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Myles Garrett is active for Rams-Seahawks on Christmas",
+      "deck": "Rams edge rusher Myles Garrett is officially active for the final Christmas Day matchup between Los Angeles and Seattle.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/myles-garrett-is-active-for-rams-seahawks-on-christmas",
+      "publishedAt": "2026-12-25T23:57:24+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Broncos close within 10-9 after DJ Moore fumble",
+      "deck": "Moore was hurt on the play, but able to return.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/broncos-close-within-10-9-after-dj-moore-fumble",
+      "publishedAt": "2026-12-25T23:45:37+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Report: Bears concerned about possible MCL, meniscus injuries for Kyle Monangai",
+      "deck": "The Bears saw running back Kyle Monangai leave Friday's win over the Packers on a cart after having his left leg twisted by Packers linebacker Zaire Franklin after a catch\u2026",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-bears-concerned-about-possible-mcl-meniscus-injuries-for-kyle-monangai",
+      "publishedAt": "2026-12-25T23:18:53+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Evil Attractor States in LLMs",
+      "deck": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 36 #\u2026",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "publishedAt": "2026-12-25T23:17:07+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Bills lead Broncos 10-6 at halftime",
+      "deck": "Bills TE Dalton Kincaid had the only touchdown of the first half.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-lead-broncos-10-6-at-halftime",
+      "publishedAt": "2026-12-25T23:11:43+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Josh Allen hits Dalton Kincaid to give Bills 10-3 lead",
+      "deck": "Neither the Bills nor the Broncos found the end zone in the first quarter and it looked like the entire first half might pass before anyone scored a touchdown, but the Bills\u2026",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/josh-allen-hits-dalton-kincaid-to-give-bills-10-3-lead",
+      "publishedAt": "2026-12-25T22:47:54+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "150 Years of the Telephone",
+      "deck": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 46 # Comments: 11",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "publishedAt": "2026-12-25T22:34:07+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Steelers list Chris Boswell, Pat Freiermuth as questionable",
+      "deck": "Steelers kicker Chris Boswell did not play in Week 15 and his status for Sunday's game against the Panthers remains uncertain.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-list-chris-boswell-pat-freiermuth-as-questionable",
+      "publishedAt": "2026-12-25T22:18:37+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "The Python on Microcontrollers Newsletter: subscribe for free",
+      "deck": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi).\u2026",
+      "url": "https://blog.adafruit.com/2026/12/25/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-25/",
+      "publishedAt": "2026-12-25T22:15:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable",
+      "deck": "Patriots quarterback Tommy DeVito will carry a questionable designation into Sunday's game against the Jets.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable",
+      "publishedAt": "2026-12-25T21:42:59+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Lions clinch playoff berth due to Packers loss",
+      "deck": "The Lions will take the field on Monday night knowing that they will be in the postseason.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-clinch-playoff-berth-due-to-packers-loss",
+      "publishedAt": "2026-12-25T21:33:26+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Mike Evans, Deebo Samuel ruled out for Sunday",
+      "deck": "The 49ers will be without both wideouts against the Chiefs",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-ruled-out-for-sunday",
+      "publishedAt": "2026-12-25T21:16:27+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "Build Some Circuit Playground Christmas Trees",
+      "deck": "In this project we\u2019ll use a Circuit Playground Express to light up a 3D print Christmas tree. The 10x on-board NeoPixels are perfect for lighting up all sorts of decorations\u2026",
+      "url": "https://blog.adafruit.com/2026/12/25/build-some-circuit-playground-christmas-trees/",
+      "publishedAt": "2026-12-25T21:00:44+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "It\u2019s a Christmas E-ink Bauble Miracle!",
+      "deck": "[Carl Bugeja] was on the quest to make a Christmas bauble for his wife, an avid bauble collector. What unfolded next on the journey was nothing short of a series \u2026read more",
+      "url": "https://hackaday.com/2026/12/25/its-a-christmas-e-ink-bauble-miracle/",
+      "publishedAt": "2026-12-25T21:00:07+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Kyle Monangai injured when Zaire Franklin twists his leg after the play was over",
+      "deck": "The Bears were furious at the Packers' linebacker after the play.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over",
+      "publishedAt": "2026-12-25T20:59:59+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Recreation of the EIM-1 wedding alignment incident",
+      "deck": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 42 # Comments: 36",
+      "url": "https://heartofthelake.art/",
+      "publishedAt": "2026-12-25T20:44:57+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "deck": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 113 # Comments: 52",
+      "url": "https://github.com/daedlock/hyperbox",
+      "publishedAt": "2026-12-25T20:26:59+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "I Built a Ruby Compiler",
+      "deck": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 94 # Comments: 54",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "publishedAt": "2026-12-25T20:05:39+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Tenderloin Buzz: looking forward to 2027",
+      "deck": "Here are the stats for all 2026 Live on Larkin events and what to expect in 2027. Tenderloin Buzz: looking forward to 2027",
+      "url": "https://missionlocal.org/2026/12/tenderloin-buzz-looking-to-2027/",
+      "publishedAt": "2026-12-25T20:00:00+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "deck": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 199 # Comments: 119",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "publishedAt": "2026-12-25T19:58:31+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "deck": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics,\u2026",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "publishedAt": "2026-12-25T19:53:20+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Hy4.1 Flash",
+      "deck": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 107 # Comments: 15",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "publishedAt": "2026-12-25T19:50:33+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Jane Remover \u2013 \u201cPush\u201d",
+      "deck": "",
+      "url": "https://stereogum.com/2644808/jane-remover-push/music/",
+      "publishedAt": "2026-12-25T19:08:47+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "deck": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 120 # Comments: 5",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "publishedAt": "2026-12-25T18:32:19+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Challenging projects every programmer should try (2019)",
+      "deck": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 127 # Comments: 61",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "publishedAt": "2026-12-25T18:26:27+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Freenet 1.0",
+      "deck": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 718 # Comments: 239",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "publishedAt": "2026-12-25T18:01:56+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "The Curiosity Rover Becomes Longest Operating Mars Surface Mission",
+      "deck": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the\u2026",
+      "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
+      "publishedAt": "2026-12-25T18:00:25+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "What makes a quantum programming language?",
+      "deck": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 45 # Comments: 10",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "publishedAt": "2026-12-25T17:59:16+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Califone Surprise-Release Deceleration Three 23 Years After Previous Installment",
+      "deck": "",
+      "url": "https://stereogum.com/2644799/califone-surprise-release-deceleration-three-23-years-after-previous-installment/music/",
+      "publishedAt": "2026-12-25T16:47:56+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Martin Brundle: Lewis Hamilton has been \u201ca one-man show in Team Lewis\u201d at Ferrari",
+      "deck": "Former Formula 1 driver and Sky Sports pundit Martin Brundle believes Lewis Hamilton\u2019s problem at Ferrari is that he arrived without a team of his own. The Briton compared\u2026",
+      "url": "https://www.motorsport.com/f1/news/martin-brundle-lewis-hamilton-has-been-a-one-man-show-in-team-lewis-at-ferrari/10884780/",
+      "publishedAt": "2026-12-25T16:00:03+00:00"
+    },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
       "title": "Oscar Piastri: First time in my career I had to adapt so much",
-      "deck": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as\u2026",
+      "deck": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in\u2026",
       "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/",
       "publishedAt": "2026-12-25T15:30:05+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Egg Boy Color Was Designed to Crack a Smile No Matter the Size",
+      "deck": "A hand holding a tiny custom Game Boy game system comparing the size of the original model. \" data-image-caption=\"\"\u2026",
+      "url": "https://hackaday.com/2026/12/25/egg-boy-color-was-designed-to-crack-a-smile-no-matter-the-size/",
+      "publishedAt": "2026-12-25T15:00:49+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Cloud Nothings\u2019 Dylan Baldi Shares Demos Comp What Can I Even Do With These",
+      "deck": "",
+      "url": "https://stereogum.com/2644701/cloud-nothings-dylan-baldi-shares-demos-comp-what-can-i-even-do-with-these/music/",
+      "publishedAt": "2026-12-25T14:13:10+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Lana Del Rey Previews New Ballad, Promises More On New Year\u2019s Eve",
+      "deck": "",
+      "url": "https://stereogum.com/2644697/lana-del-rey-previews-new-ballad-promises-more-on-new-years-eve/news/",
+      "publishedAt": "2026-12-25T14:01:45+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "F1 2026 recap: Aston Martin\u2019s nightmare start to its Honda partnership",
+      "deck": "When Adrian Newey faced the media at the 2026 Formula 1 opener to admit Aston Martin was in for a tough year, probably few believed it would be as painful as it ended up. A\u2026",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-aston-martins-nightmare-start-to-its-honda-partnership/10884267/",
+      "publishedAt": "2026-12-25T14:00:04+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "MASS-ively Skeumorphic Interface Makes Digital Music Fun Again",
+      "deck": "There\u2019s been an uptick in nostalgia for physical media lately, but what do you do if you already digitized and dumped all your old CDs years ago? If you miss \u2026read more",
+      "url": "https://hackaday.com/2026/12/25/mass-ively-skeumorphic-interface-makes-digital-music-fun-again/",
+      "publishedAt": "2026-12-25T12:00:48+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Guenther Steiner explains why Red Bull's F1 leadership overhaul could pay off in 2027",
+      "deck": "Call it \"Max-Bull\" if you want - Guenther Steiner is already putting his chips on Milton Keynes for 2027. Asked during The Red Flags Podcast\u2019s year-end wrap which squad\u2026",
+      "url": "https://www.motorsport.com/f1/news/guenther-steiner-puts-his-money-on-max-bull-over-mercedes-for-2027-after-red-bulls-post-horner-reset/10884295/",
+      "publishedAt": "2026-12-25T12:00:04+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Merry Christmas from Richmond District seniors to you",
+      "deck": "Dozens of senior citizens wearing red Santa hats sat around a live band and sang Frosty the Snowman, Silent Night and other holiday classics in Cantonese. They danced,\u2026",
+      "url": "https://missionlocal.org/2026/12/merry-christmas-from-richmond-district-seniors-to-you/",
+      "publishedAt": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Wrapped garage",
+      "deck": "On Hayes Street. Photo by Joe Eskenazi. Wrapped garage",
+      "url": "https://missionlocal.org/2026/12/wrapped-garage/",
+      "publishedAt": "2026-12-25T12:00:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Gianpiero Lambiase recalls first impression of Max Verstappen: \"I could be this kid's dad\"",
+      "deck": "Before 75 grand prix victories and four consecutive world championships turned them into Formula 1\u2019s modern benchmark, Gianpiero Lambiase took one look at his new teenager\u2026",
+      "url": "https://www.motorsport.com/f1/news/lambiase-on-verstappens-first-win-i-could-be-this-kids-dad/10883613/",
+      "publishedAt": "2026-12-25T10:05:01+00:00"
     },
     {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
       "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
-      "deck": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At\u2026",
+      "deck": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At the start\u2026",
       "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/",
       "publishedAt": "2026-12-25T09:00:02+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "FIA reflects on F1 2026 rules: \"Far more complex than we would like it to be\"",
+      "deck": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At the start\u2026",
+      "url": "https://www.motorsport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884868/",
+      "publishedAt": "2026-12-25T09:00:02+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Experimental Demonstration of Electron\u2013Photon Entanglement",
+      "deck": "In the world of transmission electron microscopy (TEM) beams of electrons are used to image an ultra-thin sample, which allows said sample\u2019s structures to be captured in\u2026",
+      "url": "https://hackaday.com/2026/12/25/experimental-demonstration-of-electron-photon-entanglement/",
+      "publishedAt": "2026-12-25T09:00:01+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Our verdict on the best moment of F1 2026",
+      "deck": "We asked our team for their best moment of F1 2026. Here's what they said",
+      "url": "https://www.the-race.com/formula-1/our-verdict-f1-2026-best-moment/",
+      "publishedAt": "2026-12-25T07:59:26+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Clamshell iBook G3 Gets Display Upgrade",
+      "deck": "Believe it or not, there was a time when consumer electronics from different brands were distinct in design and capability. Unlike the \u201cblack rectangle\u201d era we\u2019re currently\u2026",
+      "url": "https://hackaday.com/2026/12/24/clamshell-ibook-g3-gets-display-upgrade/",
+      "publishedAt": "2026-12-25T06:00:03+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Symphony lover and 49ers fan: Man struck by Muni train was Sergei Bodel, 81",
+      "deck": "An Inner Sunset resident, Sergei Bodel had encyclopedic knowledge of old movies and classical music composers. Symphony lover and 49ers fan: Man struck by Muni train was\u2026",
+      "url": "https://missionlocal.org/2026/12/sf-muni-victim-sergei-bodel/",
+      "publishedAt": "2026-12-24T20:16:32+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "At least 1 million packages stranded, including at Bay Area warehouse",
+      "deck": "UniUni suspended all new and previous U.S. shipments.",
+      "url": "https://www.sfgate.com/bayarea/article/packages-stranded-warehouse-22596600.php",
+      "publishedAt": "2026-12-24T19:20:37+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Rash of earthquakes rattles San Ramon with dozens of temblors",
+      "deck": "The city has dealt with multiple earthquake swarms since 1970.",
+      "url": "https://www.sfgate.com/bayarea/article/san-ramon-earthquakes-22596734.php",
+      "publishedAt": "2026-12-24T18:18:48+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Lewis Hamilton gives cheeky response when Las Vegas fans held out cash",
+      "deck": "Seven-time Formula 1 champion Lewis Hamilton was asked to sign something a little different in Las Vegas last month, as fans held out US dollar bills for his autograph.\u2026",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-gives-cheeky-response-when-las-vegas-fans-held-out-cash-/10884758/",
+      "publishedAt": "2026-12-24T18:00:03+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Red Bull rivals \u201cdid well politically\u201d to get F1 engine upgrades, says Bernie Collins",
+      "deck": "Some of Red Bull\u2019s rivals \u201cdid well politically\u201d to secure extra engine upgrades in 2026, according to Sky Sports analyst and former Aston Martin Formula 1 strategist Bernie\u2026",
+      "url": "https://www.motorsport.com/f1/news/red-bull-rivals-did-well-politically-to-get-f1-engine-upgrades-says-bernie-collins/10884769/",
+      "publishedAt": "2026-12-24T17:30:03+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "NORAD Santa Tracker",
+      "deck": "The bags are packed, the list has been thoroughly reviewed (twice!) and Santa is on his way. The North American Aerospace Defense Command is back with their live Santa\u2026",
+      "url": "https://blog.adafruit.com/2026/12/24/norad-santa-tracker/",
+      "publishedAt": "2026-12-24T17:15:17+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "F1 2026 Recap - Debutant Cadillac stalls after respectable debut",
+      "deck": "Over the festive period Motorsport.com is issuing a team-by-team review of the 2026 F1 season. First up is last-placed Cadillac, which moved mountains to reach F1 only to\u2026",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-debutant-cadillac-stalls-after-respectable-debut/10884851/",
+      "publishedAt": "2026-12-24T17:11:07+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "The Top 40 Pop Songs Of 2026",
+      "deck": "",
+      "url": "https://stereogum.com/2640975/the-top-40-pop-songs-of-2026/lists/year-in-review/2026-in-review/",
+      "publishedAt": "2026-12-24T16:29:31+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Karun Chandhok explains why he changed his 2026 F1 driver rankings to put Max Verstappen first",
+      "deck": "It took Karun Chandhok just three days to tear up his own 2026 driver rankings. Opening Sky Sports F1\u2019s Season Review Podcast, the former F1 racer revealed he had flipped\u2026",
+      "url": "https://www.motorsport.com/f1/news/karun-chandhok-changes-his-mind-and-names-max-verstappen-f1s-best-driver-of-2026/10884586/",
+      "publishedAt": "2026-12-24T16:00:02+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "DJ Sabrina The Teenage DJ Releases New Album Mystic",
+      "deck": "",
+      "url": "https://stereogum.com/2641804/dj-sabrina-the-teenage-dj-releases-new-album-mystic/music/",
+      "publishedAt": "2026-12-24T15:40:09+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Dijon Shares Comp Of Unfinished Songs Featuring Mk.gee, Andrew Sarlo, & More",
+      "deck": "",
+      "url": "https://stereogum.com/2641793/dijon-shares-comp-of-unfinished-songs-featuring-mk-gee-andrew-sarlo-more/music/",
+      "publishedAt": "2026-12-24T14:29:19+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Christian Horner relaxes ownership demand as Ferrari considers Fred Vasseur replacement",
+      "deck": "Former Red Bull Racing CEO and team principal Christian Horner has recently said he would be willing to drop his demand for an ownership stake to become Ferrari\u2019s new team\u2026",
+      "url": "https://www.motorsport.com/f1/news/christian-horner-relaxes-ownership-demand-as-ferrari-considers-fred-vasseur-replacement/10884737/",
+      "publishedAt": "2026-12-24T14:00:02+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Frosty",
+      "deck": "On 16th Avenue. Photo by Mike Santiago. Frosty",
+      "url": "https://missionlocal.org/2026/12/frosty/",
+      "publishedAt": "2026-12-24T14:00:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Sky Ferreira Shares Old Justin Raisen Emails In Ongoing Dispute With Charli XCX",
+      "deck": "",
+      "url": "https://stereogum.com/2641614/sky-ferreira-shares-old-justin-raisen-emails-in-ongoing-dispute-with-charli-xcx/news/",
+      "publishedAt": "2026-12-24T13:49:35+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Karun Chandhok praises Isack Hadjar\u2019s qualifying pace but questions his Sunday form",
+      "deck": "Isack Hadjar was \u201coutstanding\u201d in qualifying alongside four-time Formula 1 champion Max Verstappen in 2026, according to former driver and Sky Sports F1 pundit Karun\u2026",
+      "url": "https://www.motorsport.com/f1/news/karun-chandhok-praises-isack-hadjars-qualifying-pace-but-questions-his-sunday-form/10884764/",
+      "publishedAt": "2026-12-24T13:30:02+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Why Haas's seventh place tells only half the story of its 2026 season",
+      "deck": "The best way to understand Haas\u2019 2026 Formula 1 season may be to start at the very end. Oliver Bearman\u2019s 10th-place finish in Abu Dhabi secured seventh in the constructors\u2019\u2026",
+      "url": "https://www.motorsport.com/f1/news/why-haass-seventh-place-tells-only-half-the-story-of-its-2026-season/10884756/",
+      "publishedAt": "2026-12-24T13:00:03+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Lucid dreams are a Silicon Valley fixation. Experts have qualms.",
+      "deck": "The Bay Area's sleep has been a strange, winding business. But for Silicon Valley, lucid dreams are an untapped frontier. Lucid dreams are a Silicon Valley fixation. Experts\u2026",
+      "url": "https://missionlocal.org/2026/12/lucid-dreams-silicon-valley-san-francisco-carl-jung/",
+      "publishedAt": "2026-12-24T12:40:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Friends, family remember Olivia Kim Quinn beyond dashcam video",
+      "deck": "Olivia Kim Quinn, a Lowell High educator and Sunset native shot by an off-duty CBP officer, is remembered as funny and caring Friends, family remember Olivia Kim Quinn\u2026",
+      "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-obituary/",
+      "publishedAt": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "DoorDash, Uber, Amazon: ICE\u2019s latest targets are Bay Area delivery drivers",
+      "deck": "One driver was loading pizzas into his trunk. Attorneys say ICE's license plate scans are putting people who drive for a living at greater risk. DoorDash, Uber, Amazon:\u2026",
+      "url": "https://missionlocal.org/2026/12/ice-license-plate-readers-delivery-drivers-bay-area/",
+      "publishedAt": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "As California braces for a wet Christmas, a powerful force is at work in the sky",
+      "deck": "\"This is kind of an exceptional point.\"",
+      "url": "https://www.sfgate.com/bayarea/article/california-wet-christmas-supermoon-22593768.php",
+      "publishedAt": "2026-12-24T12:00:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "What finally ended second Red Bull team's historic underachievement",
+      "deck": "No team has finished lower than it should've done than Red Bull's junior squad since it joined F1. One figure was key to preventing that from happening in 2026",
+      "url": "https://www.the-race.com/formula-1/what-finally-ended-second-red-bull-teams-historic-underachievement/",
+      "publishedAt": "2026-12-24T11:03:13+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Charles Leclerc\u2019s Maranello move gets a reality check from Guenther Steiner",
+      "deck": "Setting up camp beside Maranello\u2019s factory gates will not automatically close Ferrari\u2019s gap to the front, according to former Haas Formula 1 team principal Guenther Steiner.\u2026",
+      "url": "https://www.motorsport.com/f1/news/charles-leclercs-maranello-move-gets-a-reality-check-from-steiner-max-doesnt-live-in-bloody-milton-/10884288/",
+      "publishedAt": "2026-12-24T11:00:02+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Every GP2/F2 champion ranked from worst to best",
+      "deck": "F2 has its latest champion in Alex Dunne but where does he rank among the 22 in GP2/F2's 22-year history?",
+      "url": "https://www.the-race.com/formula-1/every-gp2-f2-champion-ranked/",
+      "publishedAt": "2026-12-24T10:17:00+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "From the mail bag\u2026",
+      "deck": "From the mail bag! \u2026Thanks for making great products, and fantastic libraries, programming it was wonderful! Also fell in love with your RP2040 SCORPIO board \u2026the built in\u2026",
+      "url": "https://blog.adafruit.com/2026/12/24/from-the-mail-bag-819/",
+      "publishedAt": "2026-12-24T06:30:24+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Richmond Buzz: Geary improvements have started, and a Georgian restaurant will open soon.",
+      "deck": "Also, a Georgian restaurant is getting ready to open next month, and the city approved a formula retail business in the Central Richmond. Richmond Buzz: Geary improvements\u2026",
+      "url": "https://missionlocal.org/2026/12/richmond-buzz-geary-improvements-have-started-and-a-georgian-restaurant-will-open-soon/",
+      "publishedAt": "2026-12-23T22:27:46+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "\u201cAs Time Goes By,\u201d \u201cMinnie The Moocher,\u201d & More Famous Songs Enter The Public Domain In 2027",
+      "deck": "",
+      "url": "https://stereogum.com/2640288/as-time-goes-by-minnie-the-moocher-more-famous-songs-enter-the-public-domain-in-2027/news/",
+      "publishedAt": "2026-12-23T22:08:13+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Mission Buzz: An artful end to the year",
+      "deck": "Memories, movies and meals Mission Buzz: An artful end to the year",
+      "url": "https://missionlocal.org/2026/12/mission-buzz-an-artful-end-to-the-year/",
+      "publishedAt": "2026-12-23T20:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Olivia Quinn's husband says family has been doxed since wife's death",
+      "deck": "Fred Quinn spoke about what has happened in the weeks since his wife was killed.",
+      "url": "https://www.sfgate.com/bayarea/article/olivia-quinn-husband-22595237.php",
+      "publishedAt": "2026-12-23T19:09:12+00:00"
     },
     {
       "cat": "MUSIC",
@@ -30,6 +741,15 @@
     },
     {
       "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Sondre Lerche \u2013 \u201cdrop dead\u201d (Olivia Rodrigo Cover)",
+      "deck": "",
+      "url": "https://stereogum.com/2639964/sondre-lerche-drop-dead-olivia-rodrigo-cover/music/",
+      "publishedAt": "2026-12-23T17:27:29+00:00"
+    },
+    {
+      "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 EDM",
       "source": "EDM.com",
       "title": "Purple Disco Machine Plans to \u201cSlow Down\u201d After Challenging Year With Tinnitus",
@@ -38,11 +758,137 @@
       "publishedAt": "2026-12-23T17:18:22+00:00"
     },
     {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "The Big Question: How do you like to celebrate your birthday?",
+      "deck": "Happy Birthday to me The Big Question: How do you like to celebrate your birthday?",
+      "url": "https://missionlocal.org/2026/12/the-big-question-how-do-you-like-to-celebrate-your-birthday/",
+      "publishedAt": "2026-12-23T17:00:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "Queensbridge Rapper Tragedy Khadafi Dead At 55",
+      "deck": "",
+      "url": "https://stereogum.com/2639784/queensbridge-rapper-tragedy-khadafi-dead-at-55/news/",
+      "publishedAt": "2026-12-23T16:32:07+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Moto2 champion secures long-awaited MotoGP move",
+      "deck": "Manu Gonzalez will make a long-awaited graduation to MotoGP after all, taking over the vacated Trackhouse Aprilia ride for 2027",
+      "url": "https://www.the-race.com/motogp/moto2-champion-secures-long-awaited-motogp-move/",
+      "publishedAt": "2026-12-23T15:25:06+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "How to Make Your Christmas Stockings Glow",
+      "deck": "Got the itch for an easy, high impact last minute project? SAME! If you\u2019ve got any EL wire or nOOds hanging around you can add a little extra personality to your Christmas\u2026",
+      "url": "https://blog.adafruit.com/2026/12/23/how-to-make-your-christmas-stockings-glow/",
+      "publishedAt": "2026-12-23T15:00:24+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "Stereogum",
+      "title": "The Blue Nile Co-Founder Robert Bell Dead At 74",
+      "deck": "",
+      "url": "https://stereogum.com/2639768/the-blue-nile-co-founder-robert-bell-dead-at-74/news/",
+      "publishedAt": "2026-12-23T14:52:49+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "The least-understood motorsport? Maths in MotoGP",
+      "deck": "Don't overlook the importance of maths in MotoGP...",
+      "url": "https://www.the-race.com/motogp/the-least-understood-motorsport-maths-in-motogp/",
+      "publishedAt": "2026-12-23T13:54:56+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "NEW Product \u2013 w.FL to w.FL RF Jumper Cable \u2013 3 cm Long \u2013 wFL / MHF3 / IPEX3",
+      "deck": "NEW Product \u2013 w.FL to w.FL RF Jumper Cable \u2013 3 cm Long \u2013 wFL / MHF3 / IPEX3\u2026",
+      "url": "https://blog.adafruit.com/2026/12/23/new-product-w-fl-to-w-fl-rf-jumper-cable-3-cm-long-wfl-mhf3-ipex3/",
+      "publishedAt": "2026-12-23T13:15:35+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "NEW PRODUCTS \u2013 Various USB Plugs to 4-pin XH 2.5mm Cables",
+      "deck": "NEW PRODUCTS \u2013 USB C Plug to 4-pin XH 2.5mm Cable __________________________________________________________________________________________________ For some semi-permanent\u2026",
+      "url": "https://blog.adafruit.com/2026/12/23/new-products-various-usb-plugs-to-4-pin-xh-2-5mm-cables/",
+      "publishedAt": "2026-12-23T13:00:18+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Yelp CEO gives Mayor Lurie a C: \u2018It\u2019s been a long string of insults.\u2019",
+      "deck": "San Francisco's tech executives seldom criticize the mayor. But Yelp CEO Jeremy Stoppelman is growing more outspoken. Yelp CEO gives Mayor Lurie a C: \u2018It\u2019s been a long\u2026",
+      "url": "https://missionlocal.org/2026/12/yelp-ceo-jeremy-stoppelman-daniel-lurie/",
+      "publishedAt": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Lurie\u2019s RESET expansion reignites fears of \u2018containment zone\u2019 in SoMa",
+      "deck": "West SoMa residents were objecting to the expansion even as the mayor announced it on social media Lurie\u2019s RESET expansion reignites fears of \u2018containment zone\u2019 in SoMa",
+      "url": "https://missionlocal.org/2026/12/luries-reset-expansion-reignites-fears-of-containment-zone-in-soma/",
+      "publishedAt": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Out in the cold",
+      "deck": "At Irving Street and 8th Avenue. Photo by Junyao Yang. Out in the cold",
+      "url": "https://missionlocal.org/2026/12/out-in-the-cold/",
+      "publishedAt": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Lawyers for mom of slain California girl argue she may be mentally incompetent",
+      "deck": "Nine-year-old Melodee Buzzard was reported missing by school officials.",
+      "url": "https://www.sfgate.com/bayarea/article/melodee-buzzard-murder-trial-22592386.php",
+      "publishedAt": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Historic Calif. roadhouse Newcomb's Ranch reopens with new owner",
+      "deck": "The place has long been at the heart of local car culture.",
+      "url": "https://www.sfgate.com/la/article/mountain-roadhouse-reopens-22591874.php",
+      "publishedAt": "2026-12-23T12:00:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "What went wrong for Oscar Piastri - and what he's doing about it",
+      "deck": "Why did Oscar Piastri go from title challenger in 2025 to well behind his team-mate in 2026?",
+      "url": "https://www.the-race.com/formula-1/what-went-wrong-oscar-piastri-what-he-is-doing-about-it/",
+      "publishedAt": "2026-12-23T09:52:00+00:00"
+    },
+    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
       "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
-      "deck": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against\u2026",
+      "deck": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from\u2026",
       "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/",
       "publishedAt": "2026-12-23T09:26:38+00:00"
     },
@@ -51,9 +897,153 @@
       "tag": "ALBUM REVIEW",
       "source": "Pitchfork",
       "title": "Shelf Life",
-      "deck": "The Swedish multidisciplinary artist\u2019s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by\u2026",
+      "deck": "The Swedish multidisciplinary artist\u2019s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by compulsive\u2026",
       "url": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/",
       "publishedAt": "2026-12-23T05:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Man who fired shots at SJSU library admits to separate triple-murder",
+      "deck": "Before the murders last year, the 28-year-old shot at SJSU's library in 2019.",
+      "url": "https://www.sfgate.com/bayarea/article/san-jose-triple-murder-22594350.php",
+      "publishedAt": "2026-12-23T01:48:16+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Why the UC bought a Piedmont mansion and Half Moon Bay Ritz-Calton",
+      "deck": "The UC owns several California properties, such as the Ritz-Carlton in Half Moon Bay.",
+      "url": "https://www.sfgate.com/bayarea/article/uc-mansion-piedmont-ritz-hmb-22594195.php",
+      "publishedAt": "2026-12-22T23:44:12+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "San Ramon jolted by magnitude 3.8 earthquake hours after earlier quake",
+      "deck": "The earthquake struck at approximately 3:23 p.m. on Tuesday, according to the USGS.",
+      "url": "https://www.sfgate.com/bayarea/article/earthquake-san-ramon-22594265.php",
+      "publishedAt": "2026-12-22T23:43:47+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "Speeding up I/O-bound Python: from sequential loops to production-ready asyncio",
+      "deck": "Iv\u00e1n Palomares Carrascosa has written a guide for KDnuggets that builds the same batch URL checker in Python four ways and times them The task is I/O-bound, and the program\u2026",
+      "url": "https://blog.adafruit.com/2026/12/22/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio/",
+      "publishedAt": "2026-12-22T21:59:08+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "Farey fractions create beautiful fractal images",
+      "deck": "Manon Bischoff writes at Scientific American about Farey sequences and the fractals that come out of them. A Farey sequence lists the reduced fractions from 0 to 1 in order,\u2026",
+      "url": "https://blog.adafruit.com/2026/12/22/farey-fractions-create-beautiful-fractal-images/",
+      "publishedAt": "2026-12-22T21:51:31+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "Open City: a 2.5D open-city game on the ESP32-S3",
+      "deck": "David has written Open City, an open-city action game for a Seeed Studio XIAO ESP32-S3 handheld, posted on Hackster. The player walks through the city and climbs into parked\u2026",
+      "url": "https://blog.adafruit.com/2026/12/22/open-city-a-2-5d-open-city-game-on-the-esp32-s3/",
+      "publishedAt": "2026-12-22T21:44:34+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "YouTuber leaves a Macintosh Classic on his roof for two years, and it still turns on",
+      "deck": "Rob Thubron at TechSpot writes about John of the YouTube channel CelGenStudios, who strapped a Macintosh Classic to his chimney and left it there for two years. Before it\u2026",
+      "url": "https://blog.adafruit.com/2026/12/22/youtuber-leaves-a-macintosh-classic-on-his-roof-for-two-years-and-it-still-turns-on/",
+      "publishedAt": "2026-12-22T21:28:58+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "3D printing the FDM version of wax audio cylinders",
+      "deck": "Maya Posch writes at Hackaday about Unnecessary Automation\u2019s 3D printed version of the phonograph cylinder. Thomas Edison invented the format in the late 19th century. The\u2026",
+      "url": "https://blog.adafruit.com/2026/12/22/3d-printing-the-fdm-version-of-wax-audio-cylinders/",
+      "publishedAt": "2026-12-22T21:18:53+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "King tides close access to Fort Point, Hitchcock's iconic SF vista",
+      "deck": "The spot is a popular location for tourists visiting during the holidays.",
+      "url": "https://www.sfgate.com/bayarea/article/sf-fort-point-tides-22593559.php",
+      "publishedAt": "2026-12-22T20:03:22+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "20-year-old dies on 'extremely hazardous' SoCal winter peak",
+      "deck": "California's winter storms create dangerous conditions on familiar hiking trails.",
+      "url": "https://www.sfgate.com/bayarea/article/hiker-death-mountain-22593548.php",
+      "publishedAt": "2026-12-22T18:20:18+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+      "deck": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor.\u2026",
+      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/",
+      "publishedAt": "2026-12-22T15:18:48+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Martin Brundle wants to find out which F1 team is fastest on two legs",
+      "deck": "Martin Brundle is bringing all 11 F1 teams together for the 2027 London Marathon, with a little friendly rivalry and two important charities at the heart of the challenge",
+      "url": "https://www.the-race.com/extra/martin-brundle-wants-to-find-out-which-f1-team-is-fastest-on-two-legs/",
+      "publishedAt": "2026-12-22T14:06:42+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "New California laws for 2027 include booster seats for some teens",
+      "deck": "One new law targets the use of AI to monitor workers' emotions.",
+      "url": "https://www.sfgate.com/politics/article/new-california-laws-2027-booster-seats-22586636.php",
+      "publishedAt": "2026-12-22T12:00:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
+      "deck": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of\u2026",
+      "url": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/",
+      "publishedAt": "2026-12-22T11:48:45+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+      "deck": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the\u2026",
+      "url": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/",
+      "publishedAt": "2026-12-22T09:25:53+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Gary Anderson's team-by-team F1 2026 review",
+      "deck": "Gary Anderson runs the numbers to see whether F1 teams' end results matched their pure performance potential - and gives his verdict on what he's seen in 2026",
+      "url": "https://www.the-race.com/formula-1/gary-andersons-team-by-team-f1-2026-review/",
+      "publishedAt": "2026-12-22T08:24:00+00:00"
     },
     {
       "cat": "MUSIC",
@@ -65,13 +1055,202 @@
       "publishedAt": "2026-12-22T05:00:00+00:00"
     },
     {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Interstate 580 shut down in Pleasanton after reports of shots fired, CHP says",
+      "deck": "The freeway is closed on the eastbound side at Hopyard Road, CHP said on Monday.",
+      "url": "https://www.sfgate.com/bayarea/article/interstate-580-closed-pleasanton-22592525.php",
+      "publishedAt": "2026-12-22T00:27:45+00:00"
+    },
+    {
       "cat": "MUSIC",
-      "tag": "NEW MUSIC \u00b7 RAP",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "Watch a DJ BASE Jump Into His Set In the Moab Desert",
+      "deck": "Nick Reeves claims his set is \"the world's first DJ BASE jump.\"",
+      "url": "https://edm.com/lifestyle/watch-dj-base-jump-into-set-moab-desert/",
+      "publishedAt": "2026-12-21T22:32:40+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Napa man vanishes after casino visit, body found in rural hills",
+      "deck": "Three people were arrested in connection with the suspected killing of Jason Salinas.",
+      "url": "https://www.sfgate.com/bayarea/article/missing-napa-man-arrests-22592002.php",
+      "publishedAt": "2026-12-21T21:47:10+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "MUSIC",
+      "source": "BrooklynVegan",
+      "title": "25 Indie Rock Tours We\u2019re Excited For in 2027",
+      "deck": "From Clap Your Hands Say Year to Big Thief to Chapterhouse to DIIV & Phoebe Bridgers and many more",
+      "url": "https://www.brooklynvegan.com/25-indie-rock-tours-were-excited-for-in-2027/",
+      "publishedAt": "2026-12-21T20:51:16+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "The Chainsmokers and Crankdat Turn Decade-Long Friendship Into \u2018The Middle\u2019: Listen",
+      "deck": "Ten years after the duo played his debut single at Ultra, Crankdat joins them for a hybrid that melds their two sounds.",
+      "url": "https://edm.com/music-releases/the-chainsmokers-crankdat-the-middle/",
+      "publishedAt": "2026-12-21T15:30:53+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "F1 releases final 2026 audience figures - What you need to know",
+      "deck": "F1\u2019s end-of-season report claimed fans appeared to enjoy the 2026 season more than 2025, \u201cevery race\u201d sold out and there was an overall record attendance for races",
+      "url": "https://www.the-race.com/business/f1-releases-final-2026-audience-figures-what-you-need-to-know/",
+      "publishedAt": "2026-12-21T15:23:19+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+      "deck": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the\u2026",
+      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/",
+      "publishedAt": "2026-12-21T13:38:29+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Another Aston Martin reshuffle as ex-CEO/team boss leaves",
+      "deck": "A further step in Aston Martin\u2019s F1 reshuffle has been announced with chief strategy officer Andy Cowell departing",
+      "url": "https://www.the-race.com/formula-1/another-aston-martin-f1-reshuffle-ex-ceo-andy-cowell-leaves/",
+      "publishedAt": "2026-12-21T13:26:04+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Our verdict on the biggest surprise of F1 2026",
+      "deck": "F1 2026 was full of surprises. Here's our team's view on the biggest ones",
+      "url": "https://www.the-race.com/formula-1/our-verdict-biggest-surprise-of-f1-2026/",
+      "publishedAt": "2026-12-21T09:28:20+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "deck": "Red Bull\u2019s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors\u2019 championship was down to\u2026",
+      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/",
+      "publishedAt": "2026-12-21T09:24:17+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
       "source": "Pitchfork",
       "title": "Mo Control aka Moken Trol EP",
       "deck": "On a brief EP following his major-label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.",
       "url": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/",
       "publishedAt": "2026-12-21T05:00:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "F1 2027 pre-season testing: All dates, details and key information",
+      "deck": "It is the traditional curtain-raiser to motorsport\u2019s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first\u2026",
+      "url": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/",
+      "publishedAt": "2026-12-20T13:00:03+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Why Colton Herta failed to crack F1",
+      "deck": "Colton Herta has been through a lot in his failed pursuit of F1, but could never make it stick",
+      "url": "https://www.the-race.com/formula-1/why-colton-herta-failed-to-crack-f1/",
+      "publishedAt": "2026-12-20T09:33:50+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Veedon Fleece",
+      "deck": "Each Sunday, Pitchfork takes an in-depth look at a significant album from the past, and any record not in our archives is eligible. Today, we revisit a mystical and\u2026",
+      "url": "https://pitchfork.com/reviews/albums/van-morrison-veedon-fleece/",
+      "publishedAt": "2026-12-20T05:00:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Every 2026 MotoGP rider ranked from worst to best",
+      "deck": "Twenty two riders were supposed to contest the 2026 MotoGP season. In the end, 33 ended up racing at least once. Here's our definitive ranking of them all",
+      "url": "https://www.the-race.com/motogp/every-2026-motogp-rider-ranked-from-worst-to-best/",
+      "publishedAt": "2026-12-19T11:32:33+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Has Norris's team entered F2 at the perfect time?",
+      "deck": "There's something personal in Lando Norris's F2 return with his own team. But it might also mark the start of a gold rush, as junior racing bosses tell The Race",
+      "url": "https://www.the-race.com/business/has-lando-norris-team-entered-f2-at-perfect-time/",
+      "publishedAt": "2026-12-19T09:59:19+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Cadillac opens factory for F1 2030 V8 engines",
+      "deck": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its\u2026",
+      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/",
+      "publishedAt": "2026-12-19T08:18:07+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Wildflower",
+      "deck": "On a new vinyl reissue of a 2016 album, the British singer-songwriter and Dean Blunt associate plumbs the murkier depths of her mysterious style.",
+      "url": "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/",
+      "publishedAt": "2026-12-19T05:00:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "TRUTH on Building Deep, Dark & Dangerous and the Journey Behind \u2018Timelines\u2019",
+      "deck": "We caught up with the label bosses for a sweeping interview after the release of their 20-track album.",
+      "url": "https://edm.com/features/truth-interview-building-deep-dark-dangerous-timelines-album/",
+      "publishedAt": "2026-12-18T18:53:02+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "EDM.com On-Deck Circle: ILLENIUM, The Chainsmokers x Crankdat, Miss Monique & More",
+      "deck": "Dropping weekly on Fridays, \u2018On-Deck Circle\u2019 is EDM.com\u2019s weekly roundup of 9 brand-new tracks from the scene\u2019s biggest DJs and producers.",
+      "url": "https://edm.com/music-releases/on-deck-circle-illenium-the-chainsmokers-x-crankdat-miss-monique-more/",
+      "publishedAt": "2026-12-18T18:46:34+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "EDM.com Fresh Picks: Steller, Boombox Cartel, Loosid, & More",
+      "deck": "Every Friday, EDM.com\u2019s \u2018Fresh Picks\u2019 series showcases bold new electronic music from the scene\u2019s most promising DJs and producers.",
+      "url": "https://edm.com/music-releases/fresh-picks-steller-boombox-cartel-loosid-more/",
+      "publishedAt": "2026-12-18T18:46:33+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "Wooli, Don Diablo, Ray Volpe and More Rework ILLENIUM\u2019s \u2018ODYSSEY\u2019 on 46-Track Album: Listen",
+      "deck": "The massive collection of official remixes spans dubstep, techno, house and drum & bass.",
+      "url": "https://edm.com/music-releases/llenium-odyssey-46-track-remix-album/",
+      "publishedAt": "2026-12-18T18:17:24+00:00"
     },
     {
       "cat": "MUSIC",
@@ -90,6 +1269,87 @@
       "deck": "Looking back at the year in prog, whatever it may be.",
       "url": "https://daily.bandcamp.com/best-of-2026/prog-is-a-state-of-mind-5",
       "publishedAt": "2026-12-18T14:28:20+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "Bandcamp Daily",
+      "title": "The Best Electronic Music of 2026",
+      "deck": "Our guide to the year\u2019s crucial electronic music.",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-electronic-music-of-2026",
+      "publishedAt": "2026-12-18T14:28:12+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
+      "deck": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal\u2026",
+      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/",
+      "publishedAt": "2026-12-18T09:20:57+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Heavy Metal Redux",
+      "deck": "Mysteriously furnished with the stems to Winter\u2019s 2024 album, the Darkside guitarist channeled a stretch of late-night mischief-making into this semi-authorized bootleg of\u2026",
+      "url": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/",
+      "publishedAt": "2026-12-18T05:02:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "nowhere else to be",
+      "deck": "The enigmatic Canadian duo makes a splash on its ambitious and meticulously crafted debut, calling back to two decades of indie rock classics.",
+      "url": "https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be/",
+      "publishedAt": "2026-12-18T05:01:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "MACHIKO",
+      "deck": "The California singer\u2019s second album communicates the newfound luxury of self-understanding with plush R&B productions that feel modern yet classically sophisticated.",
+      "url": "https://pitchfork.com/reviews/albums/joyce-wrice-machiko/",
+      "publishedAt": "2026-12-18T05:00:00+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW MUSIC \u00b7 EDM",
+      "source": "EDM.com",
+      "title": "IDMAs Reveal 2027 Categories, Advisory Board and New Nomination Process",
+      "deck": "The road to the 2027 International Dance Music Awards now starts with an online access request and ends with a fan vote that runs through February.",
+      "url": "https://edm.com/news/idmas-2027-categories-advisory-board-new-nomination-process/",
+      "publishedAt": "2026-12-17T17:52:17+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
+      "deck": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as \u201cour year\u201d during its title drought in the ground effect era. The Silver Arrows dominated its\u2026",
+      "url": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/",
+      "publishedAt": "2026-12-17T17:00:03+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW RELEASE",
+      "source": "Bandcamp Daily",
+      "title": "The Best Video Game Music of 2026",
+      "deck": "Revisiting the best soundtracks and scores of the past 12 months.",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-video-game-music-of-2026",
+      "publishedAt": "2026-12-17T14:59:12+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "NEW RELEASE",
+      "source": "Bandcamp Daily",
+      "title": "The Best Metal Albums of 2026",
+      "deck": "These are the best heavy records of 2026.",
+      "url": "https://daily.bandcamp.com/best-of-2026/the-best-metal-albums-of-2026",
+      "publishedAt": "2026-12-17T14:59:05+00:00"
     }
   ]
 }
