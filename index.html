@@ -6,7 +6,13 @@
   <title>VIDUR.US — Vidur Maheshwari</title>
   <meta name="description" content="Vidur Maheshwari's personal hub in San Francisco — SF/MTV weather, Pierce St Muni tracker, Morning Wire headlines, web utilities, and hardware build logs." />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+  <meta name="theme-color" content="#f5f0e4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="VIDUR.US" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
   <div class="page">
@@ -63,10 +69,11 @@
 
       <!-- Functional Dateline & Navigation -->
       <div class="dateline">
-        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <span id="gazette-date">SAN FRANCISCO</span>
         <nav class="nav-links" aria-label="Primary">
           <a href="./" aria-current="page">Front Page</a>
           <a href="./commute/">Commute</a>
+          <a href="./sf/">SF Events</a>
           <a href="./notes/">Build Log</a>
           <a href="./breathe/">Breathe</a>
           <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
@@ -132,16 +139,19 @@
           </div>
         </div>
 
-        <!-- Morning Wire (RSS Auto-Updated via GitHub Action -> feeds.json) -->
+        <!-- Curated Wire (Deep Scrollable Feed via GitHub Action -> feeds.json) -->
         <div class="wire-header">
           <span class="wire-title">Morning Wire</span>
           <div class="wire-filters" role="group" aria-label="Filter Morning Wire">
             <button type="button" class="btn wire-filter" data-wire="ALL" aria-pressed="true">All</button>
-            <button type="button" class="btn wire-filter" data-wire="MUSIC" aria-pressed="false">New Music</button>
+            <button type="button" class="btn wire-filter" data-wire="MUSIC" aria-pressed="false">Music</button>
             <button type="button" class="btn wire-filter" data-wire="F1" aria-pressed="false">F1</button>
             <button type="button" class="btn wire-filter" data-wire="NFL" aria-pressed="false">NFL</button>
+            <button type="button" class="btn wire-filter" data-wire="TECH" aria-pressed="false">Tech</button>
+            <button type="button" class="btn wire-filter" data-wire="SF" aria-pressed="false">SF</button>
           </div>
         </div>
+        <div id="wire-subbar" class="wire-subbar"></div>
 
         <div id="wire-container">
           <p class="deck">Loading Morning Wire…</p>
@@ -166,21 +176,12 @@
             </a>
           </li>
           <li>
-            <a href="https://vidur.us/sf-mtv-weather/" target="_blank" rel="noreferrer">
+            <a href="./sf/">
               <div class="classified-head">
-                <span class="classified-title">SF–MTV Weather Dashboard</span>
-                <span class="classified-route">/sf-mtv-weather/ ↗</span>
+                <span class="classified-title">SF Events &amp; Gigs</span>
+                <span class="classified-route">/sf/</span>
               </div>
-              <p class="classified-desc">Fog vs. peninsula sun, side-by-side via Open-Meteo and Chart.js.</p>
-            </a>
-          </li>
-          <li>
-            <a href="https://vidur.us/psych/" target="_blank" rel="noreferrer">
-              <div class="classified-head">
-                <span class="classified-title">Psych Episode Picker</span>
-                <span class="classified-route">/psych/ ↗</span>
-              </div>
-              <p class="classified-desc">Wait for iiiiiit… instant random episode selector for quick rewatches.</p>
+              <p class="classified-desc">Bay Area electronic shows (19hz) &amp; SF Funcheap events, filterable by tonight, weekend, venue, and genre.</p>
             </a>
           </li>
           <li>
@@ -201,12 +202,21 @@
               <p class="classified-desc">ATtiny85 v3 firmware notes, wiring tables, OpenSCAD enclosure, and hybrid hosting architecture.</p>
             </a>
           </li>
+          <li>
+            <a href="https://vidur.us/psych/" target="_blank" rel="noreferrer">
+              <div class="classified-head">
+                <span class="classified-title">Psych Episode Picker</span>
+                <span class="classified-route">/psych/ ↗</span>
+              </div>
+              <p class="classified-desc">Wait for iiiiiit… instant random episode selector for quick rewatches.</p>
+            </a>
+          </li>
         </ul>
 
         <!-- Recent Hardware Dispatch tucked into right rail to balance broadsheet columns -->
         <div class="side-hardware">
           <h2 class="section-rule">
-            <span>Recent Hardware Dispatch</span>
+            <span>Recent Hardware Build</span>
             <a href="./notes/">Read Log →</a>
           </h2>
           <div class="classified-title">ATtiny85 LED-Ring Breathing Guide (v3)</div>
@@ -258,13 +268,44 @@
     </footer>
   </div>
 
-  <script src="./app.js"></script>
+  <script src="./app.js?v=4"></script>
   <script>
+    const WIRE_READ_KEY = "vidur_wire_read_v1";
+    const WIRE_BATCH_SIZE = 12;
     let wireItems = [];
+    let wireUpdatedAt = null;
+    let wireLoadError = false;
     let activeWire = "ALL";
+    let currentFiltered = [];
+    let renderedCount = 0;
+    let isLoadingBatch = false;
+    let wireObserver = null;
+
+    function getReadSet() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(WIRE_READ_KEY) || "[]");
+        return new Set(Array.isArray(parsed) ? parsed : []);
+      } catch (_) {
+        return new Set();
+      }
+    }
+
+    function markRead(url) {
+      if (!url) return;
+      const readSet = getReadSet();
+      readSet.delete(url);
+      readSet.add(url);
+      const trimmed = Array.from(readSet).slice(-300);
+      try {
+        localStorage.setItem(WIRE_READ_KEY, JSON.stringify(trimmed));
+      } catch (_) {}
+    }
 
     function formatRelativeTime(iso) {
-      const diffMins = Math.max(0, Math.round((Date.now() - new Date(iso).getTime()) / 60000));
+      if (!iso) return "";
+      const ts = new Date(iso).getTime();
+      if (!Number.isFinite(ts)) return "";
+      const diffMins = Math.max(0, Math.round((Date.now() - ts) / 60000));
       if (diffMins < 5) return "Just now";
       if (diffMins < 60) return `${diffMins}m ago`;
       const hrs = Math.round(diffMins / 60);
@@ -273,12 +314,12 @@
     }
 
     function interleaveWireItems(items) {
-      const buckets = { NFL: [], F1: [], MUSIC: [], OTHER: [] };
+      const buckets = { F1: [], NFL: [], MUSIC: [], TECH: [], SF: [], OTHER: [] };
       items.forEach((item) => {
         if (buckets[item.cat]) buckets[item.cat].push(item);
         else buckets.OTHER.push(item);
       });
-      const order = ["F1", "NFL", "MUSIC", "OTHER"];
+      const order = ["F1", "MUSIC", "NFL", "TECH", "SF", "OTHER"];
       const mixed = [];
       let added = true;
       while (added) {
@@ -293,49 +334,165 @@
       return mixed;
     }
 
+    function formatWireSourceMeta(item) {
+      const rel = formatRelativeTime(item.publishedAt);
+      return rel ? `${escapeHtml(item.source)} · ${rel}` : escapeHtml(item.source);
+    }
+
+    function renderWireListItem(item, readSet) {
+      const href = safeHttpUrl(item.url);
+      const isRead = href && readSet.has(href) ? " is-read" : "";
+      const titleHtml = href
+        ? `<a class="wire-link" href="${escapeHtml(href)}" target="_blank" rel="noreferrer">${escapeHtml(item.title)}</a>`
+        : `<span>${escapeHtml(item.title)}</span>`;
+      return `
+        <li class="wire-item${isRead}" data-wire-url="${escapeHtml(href)}">
+          <div class="wire-meta">
+            <span class="wire-tag">${escapeHtml(item.tag)}</span>
+            <span class="wire-source">${formatWireSourceMeta(item)}</span>
+          </div>
+          <h3 class="wire-item-title">${titleHtml}</h3>
+          <p class="wire-item-deck">${escapeHtml(item.deck)}</p>
+        </li>
+      `;
+    }
+
+    function updateWireSubbar(shownCount, totalCount) {
+      const subbar = document.getElementById("wire-subbar");
+      if (!subbar) return;
+      const relUpdated = formatRelativeTime(wireUpdatedAt);
+      const updatedLabel = relUpdated ? `Updated ${relUpdated}` : "";
+      subbar.innerHTML = `
+        <span>Showing ${shownCount} of ${totalCount} dispatches</span>
+        <span>${escapeHtml(updatedLabel)}</span>
+      `;
+    }
+
+    function loadNextBatch() {
+      if (isLoadingBatch || renderedCount >= currentFiltered.length) return;
+      isLoadingBatch = true;
+      requestAnimationFrame(() => {
+        try {
+          const list = document.getElementById("wire-list");
+          if (!list) return;
+          const readSet = getReadSet();
+          const nextSlice = currentFiltered.slice(renderedCount, renderedCount + WIRE_BATCH_SIZE);
+          if (nextSlice.length) {
+            list.insertAdjacentHTML("beforeend", nextSlice.map((item) => renderWireListItem(item, readSet)).join(""));
+            renderedCount += nextSlice.length;
+          }
+          updateWireSubbar(renderedCount, currentFiltered.length);
+
+          const remaining = Math.max(0, currentFiltered.length - renderedCount);
+          const loadMoreBtn = document.getElementById("wire-load-more-btn");
+          const sentinel = document.getElementById("wire-sentinel");
+          if (remaining > 0 && loadMoreBtn) {
+            loadMoreBtn.textContent = `Load More Dispatches (${remaining} more)`;
+          } else {
+            if (wireObserver) {
+              wireObserver.disconnect();
+              wireObserver = null;
+            }
+            if (sentinel) sentinel.remove();
+          }
+        } finally {
+          isLoadingBatch = false;
+        }
+      });
+    }
+
     function renderWire() {
       const container = document.getElementById("wire-container");
+      const subbar = document.getElementById("wire-subbar");
       if (!container) return;
-      const filtered = activeWire === "ALL"
+
+      if (wireObserver) {
+        wireObserver.disconnect();
+        wireObserver = null;
+      }
+      isLoadingBatch = false;
+
+      if (wireLoadError) {
+        if (subbar) subbar.textContent = "Wire temporarily unavailable";
+        container.innerHTML = `<p class="deck">Morning Wire could not be loaded right now. Please refresh in a moment.</p>`;
+        return;
+      }
+
+      currentFiltered = activeWire === "ALL"
         ? interleaveWireItems(wireItems)
         : wireItems.filter((i) => i.cat === activeWire);
-      if (!filtered.length) {
+
+      if (!currentFiltered.length) {
+        renderedCount = 0;
+        if (subbar) subbar.textContent = "";
         container.innerHTML = `<p class="deck">No headlines in this category yet.</p>`;
         return;
       }
-      const [lead, ...rest] = filtered.slice(0, 5);
+
+      const readSet = getReadSet();
+      const shown = currentFiltered.slice(0, WIRE_BATCH_SIZE);
+      renderedCount = shown.length;
+      const remaining = Math.max(0, currentFiltered.length - renderedCount);
+
+      updateWireSubbar(renderedCount, currentFiltered.length);
+
+      const [lead, ...rest] = shown;
+      const leadHref = safeHttpUrl(lead.url);
+      const leadRead = leadHref && readSet.has(leadHref) ? " is-read" : "";
+      const leadTitleHtml = leadHref
+        ? `<a class="wire-link" href="${escapeHtml(leadHref)}" target="_blank" rel="noreferrer">${escapeHtml(lead.title)}</a>`
+        : `<span>${escapeHtml(lead.title)}</span>`;
+
       container.innerHTML = `
-        <article class="wire-lead">
+        <article class="wire-lead${leadRead}" data-wire-url="${escapeHtml(leadHref)}">
           <div class="wire-meta">
             <span class="wire-tag lead">${escapeHtml(lead.tag)}</span>
-            <span class="wire-source">${escapeHtml(lead.source)} · ${formatRelativeTime(lead.publishedAt)}</span>
+            <span class="wire-source">${formatWireSourceMeta(lead)}</span>
           </div>
-          <h2 class="headline"><a href="${escapeHtml(lead.url)}" target="_blank" rel="noreferrer">${escapeHtml(lead.title)}</a></h2>
+          <h2 class="headline">${leadTitleHtml}</h2>
           <p class="deck" style="margin-bottom:0;">${escapeHtml(lead.deck)}</p>
         </article>
-        <ul class="wire-list">
-          ${rest.map((item) => `
-            <li class="wire-item">
-              <div class="wire-meta">
-                <span class="wire-tag">${escapeHtml(item.tag)}</span>
-                <span class="wire-source">${escapeHtml(item.source)} · ${formatRelativeTime(item.publishedAt)}</span>
-              </div>
-              <h3 class="wire-item-title"><a href="${escapeHtml(item.url)}" target="_blank" rel="noreferrer">${escapeHtml(item.title)}</a></h3>
-              <p class="wire-item-deck">${escapeHtml(item.deck)}</p>
-            </li>
-          `).join("")}
+        <ul class="wire-list" id="wire-list">
+          ${rest.map((item) => renderWireListItem(item, readSet)).join("")}
         </ul>
+        ${remaining > 0 ? `
+          <div class="wire-load-more-wrap" id="wire-sentinel">
+            <button type="button" class="btn wire-load-more" id="wire-load-more-btn">
+              Load More Dispatches (${remaining} more)
+            </button>
+          </div>
+        ` : ""}
       `;
+
+      const loadMoreBtn = document.getElementById("wire-load-more-btn");
+      if (loadMoreBtn) {
+        loadMoreBtn.addEventListener("click", loadNextBatch);
+
+        if ("IntersectionObserver" in window) {
+          const sentinel = document.getElementById("wire-sentinel");
+          if (sentinel) {
+            wireObserver = new IntersectionObserver((entries) => {
+              if (entries.some((e) => e.isIntersecting)) {
+                loadNextBatch();
+              }
+            }, { rootMargin: "220px 0px" });
+            wireObserver.observe(sentinel);
+          }
+        }
+      }
     }
 
     async function loadMorningWire() {
       try {
-        const res = await fetch("./feeds.json");
+        const res = await fetch("./feeds.json", { cache: "no-cache" });
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         wireItems = Array.isArray(data.items) ? data.items : [];
+        wireUpdatedAt = data.updatedAt || null;
+        wireLoadError = false;
       } catch (_) {
         wireItems = [];
+        wireLoadError = true;
       }
       renderWire();
     }
@@ -380,6 +537,19 @@
           </a>
         `;
       }).join("");
+    }
+
+    const wireContainerEl = document.getElementById("wire-container");
+    if (wireContainerEl) {
+      wireContainerEl.addEventListener("click", (e) => {
+        const link = e.target.closest(".wire-link");
+        if (!link) return;
+        const parent = link.closest("[data-wire-url]");
+        if (parent && parent.dataset.wireUrl) {
+          markRead(parent.dataset.wireUrl);
+          parent.classList.add("is-read");
+        }
+      });
     }
 
     document.querySelectorAll(".wire-filter").forEach((btn) => {

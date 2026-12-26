@@ -6,7 +6,13 @@
   <title>Breathing Guide — VIDUR.US</title>
   <meta name="description" content="Interactive 12-LED WS2812B breathing pacer simulator (v3 Lung Bloom vs Original v1) paired with Vidur's ATtiny85 hardware build." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="theme-color" content="#f5f0e4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="VIDUR.US" />
+  <link rel="stylesheet" href="../styles.css?v=4" />
   <style>
     .sim-frame-wrap {
       border: 1.5px solid var(--rule-strong);
@@ -75,10 +81,11 @@
       </div>
 
       <div class="dateline">
-        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <span id="gazette-date">SAN FRANCISCO</span>
         <nav class="nav-links" aria-label="Primary">
           <a href="../">Front Page</a>
           <a href="../commute/">Commute</a>
+          <a href="../sf/">SF Events</a>
           <a href="../notes/">Build Log</a>
           <a href="./" aria-current="page">Breathe</a>
           <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
@@ -92,14 +99,14 @@
         <div class="sim-frame-bar">
           <span><strong>LIVE SIMULATOR</strong> · CYCLIC SIGH · COHERENT · BOX (SPACE TO PAUSE)</span>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="./simulator.html" target="_blank" rel="noreferrer" style="color: var(--green); font-weight: 700;">Fullscreen Simulator ↗</a>
+            <a href="./simulator.html?v=4" target="_blank" rel="noreferrer" style="color: var(--green); font-weight: 700;">Fullscreen Simulator ↗</a>
             <a href="https://github.com/vidurm09/breathing_guide" target="_blank" rel="noreferrer">Repo ↗</a>
           </div>
         </div>
         <iframe
           id="breathe-sim-iframe"
           class="sim-iframe"
-          src="./simulator.html"
+          src="./simulator.html?v=4"
           title="ATtiny85 12-LED Breathing Guide Simulator"
           loading="eager"
         ></iframe>
@@ -180,7 +187,7 @@
     </footer>
   </div>
 
-  <script src="../app.js"></script>
+  <script src="../app.js?v=4"></script>
   <script>
     const simFrame = document.getElementById("breathe-sim-iframe");
     if (simFrame) {

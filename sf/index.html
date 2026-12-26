@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SF Events — VIDUR.US</title>
+  <meta name="description" content="San Francisco & Bay Area electronic shows (19hz) and local happenings (SF Funcheap) on VIDUR.US." />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="theme-color" content="#f5f0e4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="VIDUR.US" />
+  <link rel="stylesheet" href="../styles.css?v=4" />
+  <style>
+    .desk-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px 16px;
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      border-bottom: 2px solid var(--rule-strong);
+    }
+
+    .desk-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(1.35rem, 3vw, 1.85rem);
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .desk-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-muted);
+      background: var(--paper-alt);
+      border: 1px solid var(--rule-strong);
+      padding: 4px 8px;
+      white-space: nowrap;
+    }
+
+    .desk-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .desk-search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      width: 100%;
+    }
+
+    @media (min-width: 780px) {
+      .desk-controls {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .desk-search-wrap {
+        width: auto;
+        flex: 0 1 300px;
+      }
+    }
+
+    .desk-search-wrap input.control-input {
+      width: 100%;
+      cursor: text;
+    }
+
+    .events-list {
+      border: 1.5px solid var(--rule-strong);
+      background: var(--paper-card);
+    }
+
+    .event-row {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 12px 14px;
+      padding: 13px 14px;
+      border-bottom: 1px solid var(--rule);
+      align-items: start;
+    }
+
+    .event-row:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 680px) {
+      .event-row {
+        grid-template-columns: 74px 1fr auto;
+        padding: 14px 16px;
+      }
+    }
+
+    .event-date-box {
+      border: 1.5px solid var(--rule-strong);
+      background: var(--paper-alt);
+      text-align: center;
+      padding: 6px 4px;
+      font-family: var(--font-mono);
+      line-height: 1.15;
+    }
+
+    .event-date-box.is-today {
+      background: var(--vermilion);
+      border-color: var(--vermilion);
+      color: #fff;
+    }
+
+    .event-date-dow {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.85;
+    }
+
+    .event-date-md {
+      font-size: 13px;
+      font-weight: 700;
+      margin-top: 2px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .event-body {
+      min-width: 0;
+    }
+
+    .event-kicker-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px 10px;
+      margin-bottom: 3px;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .event-source {
+      font-weight: 700;
+      color: var(--green);
+    }
+
+    .event-source.electronic {
+      color: var(--vermilion);
+    }
+
+    .event-time {
+      color: var(--ink-muted);
+    }
+
+    .event-title {
+      margin: 0 0 4px;
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+
+    .event-title a {
+      text-decoration: none;
+    }
+
+    .event-title a:hover {
+      color: var(--vermilion);
+      text-decoration: underline;
+    }
+
+    .event-venue {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-soft);
+      margin-bottom: 5px;
+    }
+
+    .event-summary {
+      margin: 0 0 6px;
+      font-size: 13.5px;
+      color: var(--ink-soft);
+      line-height: 1.45;
+    }
+
+    .event-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 4px;
+    }
+
+    .event-tag {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      padding: 2px 6px;
+      border: 1px solid var(--rule);
+      background: var(--paper);
+      color: var(--ink-muted);
+    }
+
+    .event-aside {
+      grid-column: 2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+    }
+
+    @media (min-width: 680px) {
+      .event-aside {
+        grid-column: auto;
+        flex-direction: column;
+        align-items: flex-end;
+        text-align: right;
+        min-width: 118px;
+      }
+    }
+
+    .event-price {
+      font-weight: 700;
+      color: var(--ink);
+      background: var(--paper-alt);
+      border: 1px solid var(--rule);
+      padding: 3px 7px;
+      white-space: nowrap;
+    }
+
+    .event-price.is-free {
+      color: var(--green);
+      border-color: var(--green);
+    }
+
+    .event-ext {
+      font-size: 11px;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .desk-empty {
+      padding: 28px 18px;
+      text-align: center;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-muted);
+    }
+
+    .desk-pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .desk-pagination.hidden {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a href="../commute/" class="ear">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
+          <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+          <div class="ear-row"><span>SF Hi / Lo</span><strong id="ear-sf-hilo">-- / --</strong></div>
+        </a>
+
+        <div class="masthead-center">
+          <div class="masthead-kicker">San Francisco &amp; Bay Area</div>
+          <h1 class="masthead-title"><a href="../">VIDUR.US</a></h1>
+          <div class="masthead-sub">Bay Area Electronic Shows, Club Nights &amp; Local Happenings</div>
+        </div>
+
+        <a href="../commute/" class="ear">
+          <div class="ear-title red">
+            <span>SF Outlook</span>
+            <span id="ear-outlook-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>Rain</span><strong id="ear-outlook-rain">--% --</strong></div>
+          <div class="ear-row"><span>UV</span><strong id="ear-outlook-uv">--</strong></div>
+          <div class="ear-row"><span>Sunset</span><strong id="ear-outlook-sunset">--</strong></div>
+        </a>
+      </div>
+
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../">Front Page</a>
+          <a href="../commute/">Commute</a>
+          <a href="./" aria-current="page">SF Events</a>
+          <a href="../notes/">Build Log</a>
+          <a href="../breathe/">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
+        </nav>
+        <span class="dateline-location dateline-right">19HZ · FUNCHEAP</span>
+      </div>
+    </header>
+
+    <main>
+      <div class="desk-header">
+        <h2 class="desk-title">San Francisco &amp; Bay Area Events</h2>
+        <span id="events-meta-badge" class="desk-badge" aria-live="polite">LOADING LISTINGS…</span>
+      </div>
+
+      <div class="desk-controls">
+        <div class="btn-group" role="group" aria-label="Filter events">
+          <button type="button" class="btn event-filter" data-filter="ALL" aria-pressed="true">All</button>
+          <button type="button" class="btn event-filter" data-filter="TONIGHT" aria-pressed="false">Tonight</button>
+          <button type="button" class="btn event-filter" data-filter="WEEKEND" aria-pressed="false">This Weekend</button>
+          <button type="button" class="btn event-filter" data-filter="ELECTRONIC" aria-pressed="false">Electronic (19hz)</button>
+          <button type="button" class="btn event-filter" data-filter="SF" aria-pressed="false">SF Events (Funcheap)</button>
+        </div>
+
+        <div class="desk-search-wrap">
+          <label for="event-search" class="sr-only">Search events by title, venue, city, or genre</label>
+          <input
+            id="event-search"
+            class="control-input"
+            type="search"
+            placeholder="Search title, venue, city, genre…"
+            aria-label="Search events by title, venue, city, or genre"
+          />
+        </div>
+      </div>
+
+      <div id="events-list" class="events-list">
+        <div class="desk-empty">Loading San Francisco &amp; Bay Area listings…</div>
+      </div>
+
+      <div id="desk-pagination" class="desk-pagination hidden">
+        <button id="load-more-btn" type="button" class="btn primary">Load More Events</button>
+      </div>
+    </main>
+
+    <footer class="colophon">
+      <span>SOURCES: 19HZ.INFO (BAY AREA) · SF FUNCHEAP</span>
+      <span><a href="../">← BACK TO FRONT PAGE</a></span>
+    </footer>
+  </div>
+
+  <script src="../app.js?v=4"></script>
+  <script>
+    const PAGE_SIZE = 25;
+    let allEvents = [];
+    let updatedAtIso = "";
+    let activeFilter = "ALL";
+    let searchQuery = "";
+    let visibleCount = PAGE_SIZE;
+
+    function resolveEventUrl(raw) {
+      if (typeof safeHttpUrl === "function") {
+        return safeHttpUrl(raw, "");
+      }
+      const trimmed = typeof raw === "string" ? raw.trim() : "";
+      if (!trimmed) return "";
+      try {
+        const parsed = new URL(trimmed);
+        return parsed.protocol === "http:" || parsed.protocol === "https:" ? parsed.href : "";
+      } catch (_) {
+        return "";
+      }
+    }
+
+    function getPtTodayIso() {
+      const parts = new Intl.DateTimeFormat("en-CA", {
+        timeZone: "America/Los_Angeles",
+        year: "numeric",
+        month: "2-digit",
+        day: "2-digit"
+      }).formatToParts(new Date());
+      const map = Object.fromEntries(parts.map((p) => [p.type, p.value]));
+      return `${map.year}-${map.month}-${map.day}`;
+    }
+
+    function getWeekendIsoSet(todayIso) {
+      const [y, m, d] = todayIso.split("-").map(Number);
+      const base = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+      const dow = base.getUTCDay(); // 0=Sun, 5=Fri, 6=Sat
+      const offsets = [];
+      if (dow === 5) {
+        offsets.push(0, 1, 2);
+      } else if (dow === 6) {
+        offsets.push(0, 1);
+      } else if (dow === 0) {
+        offsets.push(0);
+      } else {
+        const daysToFri = 5 - dow;
+        offsets.push(daysToFri, daysToFri + 1, daysToFri + 2);
+      }
+      const set = new Set();
+      offsets.forEach((off) => {
+        const dt = new Date(base.getTime() + off * 86400000);
+        set.add(dt.toISOString().slice(0, 10));
+      });
+      return set;
+    }
+
+    function formatDateBadge(isoDate) {
+      if (!isoDate || !/^\d{4}-\d{2}-\d{2}$/.test(isoDate)) {
+        return { dow: "TBA", md: "--" };
+      }
+      const [y, m, d] = isoDate.split("-").map(Number);
+      const dt = new Date(Date.UTC(y, m - 1, d, 12, 0, 0));
+      const dow = dt.toLocaleDateString("en-US", { weekday: "short", timeZone: "UTC" });
+      const md = dt.toLocaleDateString("en-US", { month: "short", day: "numeric", timeZone: "UTC" });
+      return { dow, md };
+    }
+
+    function formatUpdatedLabel(iso) {
+      if (!iso) return "";
+      const dt = new Date(iso);
+      if (Number.isNaN(dt.getTime())) return "";
+      return dt.toLocaleString("en-US", {
+        timeZone: "America/Los_Angeles",
+        month: "short",
+        day: "numeric",
+        hour: "numeric",
+        minute: "2-digit"
+      });
+    }
+
+    function getFilteredEvents() {
+      const todayIso = getPtTodayIso();
+      const weekendSet = getWeekendIsoSet(todayIso);
+      const q = searchQuery.trim().toLowerCase();
+
+      return allEvents.filter((ev) => {
+        if (ev.date && ev.date < todayIso) return false;
+        if (activeFilter === "TONIGHT" && ev.date !== todayIso) return false;
+        if (activeFilter === "WEEKEND" && !weekendSet.has(ev.date)) return false;
+        if (activeFilter === "ELECTRONIC" && ev.cat !== "ELECTRONIC") return false;
+        if (activeFilter === "SF" && ev.cat !== "SF") return false;
+
+        if (q) {
+          const hay = [
+            ev.title,
+            ev.venue,
+            ev.city,
+            ev.source,
+            ev.price,
+            ev.summary,
+            ...(Array.isArray(ev.tags) ? ev.tags : [])
+          ].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function updateMetaBadge(filteredCount) {
+      const badge = document.getElementById("events-meta-badge");
+      if (!badge) return;
+      const updated = formatUpdatedLabel(updatedAtIso);
+      const countText = `${filteredCount} ${filteredCount === 1 ? "EVENT" : "EVENTS"}`;
+      badge.textContent = updated ? `${countText} · UPDATED ${updated.toUpperCase()}` : countText;
+    }
+
+    function renderEvents() {
+      const container = document.getElementById("events-list");
+      const pagination = document.getElementById("desk-pagination");
+      const loadMoreBtn = document.getElementById("load-more-btn");
+      const filtered = getFilteredEvents();
+      const todayIso = getPtTodayIso();
+
+      updateMetaBadge(filtered.length);
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="desk-empty">No matching Bay Area events for this filter. Try switching filters or clearing your search.</div>`;
+        pagination.classList.add("hidden");
+        return;
+      }
+
+      const slice = filtered.slice(0, visibleCount);
+      container.innerHTML = slice.map((ev) => {
+        const badge = formatDateBadge(ev.date);
+        const isToday = ev.date === todayIso;
+        const isElectronic = ev.cat === "ELECTRONIC";
+        const tags = Array.isArray(ev.tags) ? ev.tags.slice(0, 5) : [];
+        const priceText = (ev.price || "").trim();
+        const isFree = /^free\b/i.test(priceText);
+        const venueLine = [ev.venue, ev.city].filter(Boolean).join(" · ");
+        const showSummary = ev.summary && ev.cat === "SF";
+        const eventUrl = resolveEventUrl(ev.url);
+        const titleHtml = eventUrl
+          ? `<a href="${escapeHtml(eventUrl)}" target="_blank" rel="noreferrer">${escapeHtml(ev.title)}</a>`
+          : escapeHtml(ev.title);
+        const detailsHtml = eventUrl
+          ? `<a class="event-ext" href="${escapeHtml(eventUrl)}" target="_blank" rel="noreferrer">Details ↗</a>`
+          : "";
+
+        return `
+          <article class="event-row">
+            <div class="event-date-box ${isToday ? "is-today" : ""}">
+              <div class="event-date-dow">${escapeHtml(isToday ? "TODAY" : badge.dow)}</div>
+              <div class="event-date-md">${escapeHtml(badge.md)}</div>
+            </div>
+
+            <div class="event-body">
+              <div class="event-kicker-row">
+                <span class="event-source ${isElectronic ? "electronic" : ""}">${escapeHtml(ev.source || ev.cat)}</span>
+                ${ev.time ? `<span class="event-time">${escapeHtml(ev.time)}</span>` : ""}
+              </div>
+              <h3 class="event-title">
+                ${titleHtml}
+              </h3>
+              ${venueLine ? `<div class="event-venue">${escapeHtml(venueLine)}</div>` : ""}
+              ${showSummary ? `<p class="event-summary">${escapeHtml(ev.summary)}</p>` : ""}
+              ${tags.length ? `<div class="event-tags">${tags.map((t) => `<span class="event-tag">${escapeHtml(t)}</span>`).join("")}</div>` : ""}
+            </div>
+
+            <div class="event-aside">
+              ${priceText ? `<span class="event-price ${isFree ? "is-free" : ""}">${escapeHtml(priceText)}</span>` : ""}
+              ${detailsHtml}
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      const remaining = filtered.length - slice.length;
+      if (remaining > 0) {
+        pagination.classList.remove("hidden");
+        loadMoreBtn.textContent = `Load More (${remaining} remaining)`;
+      } else {
+        pagination.classList.add("hidden");
+      }
+    }
+
+    async function loadEventsData() {
+      try {
+        const res = await fetch("../events.json", { cache: "no-cache" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        updatedAtIso = data.updatedAt || "";
+        allEvents = Array.isArray(data.items) ? data.items : [];
+        renderEvents();
+      } catch (err) {
+        const container = document.getElementById("events-list");
+        container.innerHTML = `<div class="desk-empty">Unable to load events right now. Please refresh shortly.</div>`;
+        const badge = document.getElementById("events-meta-badge");
+        if (badge) badge.textContent = "OFFLINE";
+      }
+    }
+
+    document.querySelectorAll(".event-filter").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeFilter = btn.dataset.filter;
+        visibleCount = PAGE_SIZE;
+        document.querySelectorAll(".event-filter").forEach((b) => {
+          b.setAttribute("aria-pressed", b === btn ? "true" : "false");
+        });
+        renderEvents();
+      });
+    });
+
+    document.getElementById("event-search").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      visibleCount = PAGE_SIZE;
+      renderEvents();
+    });
+
+    document.getElementById("load-more-btn").addEventListener("click", () => {
+      visibleCount += PAGE_SIZE;
+      renderEvents();
+    });
+
+    document.addEventListener("DOMContentLoaded", () => {
+      hydrateWeatherEar();
+      loadEventsData();
+    });
+  </script>
+</body>
+</html>

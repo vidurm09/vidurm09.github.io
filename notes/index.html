@@ -6,7 +6,13 @@
   <title>Build Log &amp; Notes — VIDUR.US</title>
   <meta name="description" content="Hardware build logs and engineering notes from Vidur Maheshwari, including the ATtiny85 LED-ring breathing guide v3 overhaul." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="theme-color" content="#f5f0e4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="VIDUR.US" />
+  <link rel="stylesheet" href="../styles.css?v=4" />
 </head>
 <body>
   <div class="page">
@@ -40,15 +46,16 @@
       </div>
 
       <div class="dateline">
-        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <span id="gazette-date">SAN FRANCISCO</span>
         <nav class="nav-links" aria-label="Primary">
           <a href="../">Front Page</a>
           <a href="../commute/">Commute</a>
+          <a href="../sf/">SF Events</a>
           <a href="./" aria-current="page">Build Log</a>
           <a href="../breathe/">Breathe</a>
           <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
         </nav>
-        <span class="dateline-location dateline-right">BENCH DISPATCHES</span>
+        <span class="dateline-location dateline-right">HARDWARE NOTES</span>
       </div>
     </header>
 
@@ -134,7 +141,7 @@
     </footer>
   </div>
 
-  <script src="../app.js"></script>
+  <script src="../app.js?v=4"></script>
   <script>
     document.addEventListener("DOMContentLoaded", () => {
       hydrateWeatherEar();

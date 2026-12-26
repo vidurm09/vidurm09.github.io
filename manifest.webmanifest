@@ -1,0 +1,59 @@
+{
+  "id": "/",
+  "name": "VIDUR.US",
+  "short_name": "VIDUR",
+  "description": "VIDUR.US — SF commute, curated news wire, SF events, games, music crate, and hardware build logs.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f0e4",
+  "theme_color": "#f5f0e4",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Commute",
+      "short_name": "Commute",
+      "description": "SF ↔ Mountain View weather and live Pierce St Muni departures",
+      "url": "/commute/",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "SF Events",
+      "short_name": "SF Events",
+      "description": "San Francisco & Bay Area electronic shows and local events",
+      "url": "/sf/",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}
