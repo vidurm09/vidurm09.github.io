@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Games — VIDUR.US</title>
+  <meta name="description" content="Daily SF &amp; Bay Area MapTap, F1 Circuit Silhouette, and quick links to MapTap and Krillion." />
+  <meta name="theme-color" content="#f5f0e4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="VIDUR.US" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="stylesheet" href="../styles.css?v=4" />
+  <link rel="stylesheet" href="./games.css?v=4" />
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a href="../commute/" class="ear">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
+          <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+          <div class="ear-row"><span>SF Hi / Lo</span><strong id="ear-sf-hilo">-- / --</strong></div>
+        </a>
+
+        <div class="masthead-center">
+          <div class="masthead-kicker">Daily &amp; Unlimited</div>
+          <h1 class="masthead-title"><a href="../">VIDUR.US</a></h1>
+          <div class="masthead-sub">SF &amp; Bay Area MapTap · F1 Circuit Silhouette</div>
+        </div>
+
+        <a href="../commute/" class="ear">
+          <div class="ear-title red">
+            <span>SF Outlook</span>
+            <span id="ear-outlook-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>Rain</span><strong id="ear-outlook-rain">--% --</strong></div>
+          <div class="ear-row"><span>UV</span><strong id="ear-outlook-uv">--</strong></div>
+          <div class="ear-row"><span>Sunset</span><strong id="ear-outlook-sunset">--</strong></div>
+        </a>
+      </div>
+
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../">Front Page</a>
+          <a href="../commute/">Commute</a>
+          <a href="../sf/">SF Events</a>
+          <a href="./" aria-current="page">Games</a>
+          <a href="../notes/">Build Log</a>
+          <a href="../breathe/">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
+        </nav>
+        <span class="dateline-location dateline-right">GAMES</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="games-intro">
+        <div class="kicker">Daily &amp; Unlimited</div>
+        <h2 class="headline">Games</h2>
+        <p class="deck">
+          Two offline-ready challenges — pinpointing San Francisco &amp; Inner Bay landmarks on a blank vector map, and identifying rotated Formula 1 circuits from their silhouettes alone.
+        </p>
+      </section>
+
+      <section class="offsite-bar" aria-label="Daily Off-Site Puzzles">
+        <div class="offsite-bar-head">
+          <span>Daily Off-Site Puzzles</span>
+          <span class="offsite-bar-note">EXTERNAL LINKS · OPENS IN NEW TAB</span>
+        </div>
+        <div class="offsite-grid">
+          <a class="offsite-card" href="https://www.maptap.gg/" target="_blank" rel="noreferrer">
+            <div>
+              <div class="offsite-card-title">MapTap</div>
+              <div class="offsite-card-desc">Daily 3D globe geography · 5 historical locations</div>
+            </div>
+            <span class="offsite-arrow">Play ↗</span>
+          </a>
+          <a class="offsite-card" href="https://krillion.io/" target="_blank" rel="noreferrer">
+            <div>
+              <div class="offsite-card-title">Krillion</div>
+              <div class="offsite-card-desc">Daily rare-answer trivia dive · 7 prompts</div>
+            </div>
+            <span class="offsite-arrow">Play ↗</span>
+          </a>
+        </div>
+      </section>
+
+      <div class="game-tabs" role="tablist" aria-label="Games">
+        <button
+          type="button"
+          class="game-tab"
+          role="tab"
+          id="tab-sf"
+          data-tab="sf"
+          aria-controls="panel-sf"
+          aria-selected="true"
+        >
+          <span>SF &amp; Bay Area MapTap</span>
+          <span class="game-tab-sub">28 venues, parks, Cal &amp; transit · 5 rounds</span>
+        </button>
+        <button
+          type="button"
+          class="game-tab"
+          role="tab"
+          id="tab-f1"
+          data-tab="f1"
+          aria-controls="panel-f1"
+          aria-selected="false"
+        >
+          <span>F1 Circuit Silhouette</span>
+          <span class="game-tab-sub">20 iconic tracks · rotated daily challenge</span>
+        </button>
+      </div>
+
+      <!-- PANEL 1: SF & BAY AREA MAPTAP -->
+      <section
+        id="panel-sf"
+        class="game-panel"
+        role="tabpanel"
+        aria-labelledby="tab-sf"
+      >
+        <div class="game-shell">
+          <div class="game-topbar">
+            <div class="game-title-group">
+              <h2>SF &amp; Bay Area MapTap</h2>
+              <p>Tap the unlabeled map to drop a pin. Closer to the target earns up to 1,000 points per round.</p>
+            </div>
+            <div class="mode-switch" role="group" aria-label="MapTap Mode">
+              <button type="button" id="sf-mode-daily" class="mode-btn is-active">Daily 5-Round</button>
+              <button type="button" id="sf-mode-unlimited" class="mode-btn">Unlimited</button>
+            </div>
+          </div>
+
+          <div class="stats-strip">
+            <div class="stat-item">
+              <span class="stat-label">Set Score</span>
+              <span id="sf-stat-score" class="stat-val">0 pts</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Today's Daily</span>
+              <span id="sf-stat-daily" class="stat-val">Not Played</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Best 5-Round</span>
+              <span id="sf-stat-best" class="stat-val">0 / 5,000</span>
+            </div>
+          </div>
+
+          <div class="sf-layout">
+            <div class="sf-map-card">
+              <div class="sf-map-toolbar">
+                <div class="zoom-group" role="group" aria-label="Map Zoom">
+                  <button type="button" class="zoom-btn is-active" data-zoom="bay">Full Bay</button>
+                  <button type="button" class="zoom-btn" data-zoom="sf">SF City</button>
+                  <button type="button" class="zoom-btn" data-zoom="eastbay">East Bay</button>
+                </div>
+                <span class="sf-map-hint">Tap map to place or adjust pin</span>
+              </div>
+              <div class="sf-svg-wrap">
+                <svg
+                  id="sf-map-svg"
+                  class="sf-svg"
+                  viewBox="0 0 800 630"
+                  role="img"
+                  aria-label="Interactive vector map of San Francisco and the Inner Bay"
+                ></svg>
+              </div>
+            </div>
+
+            <div class="sf-sidebar">
+              <div class="sf-prompt-card">
+                <div class="sf-round-row">
+                  <span id="sf-round-label">Daily · Round 1 of 5</span>
+                  <span id="sf-category" class="cat-badge">Venues</span>
+                </div>
+                <h3 id="sf-target-name" class="sf-target-name">Loading…</h3>
+                <p id="sf-target-clue" class="sf-target-clue"></p>
+              </div>
+
+              <div class="sf-actions">
+                <button type="button" id="sf-lock-btn" class="btn-gazette btn-primary" disabled>
+                  Lock Pin
+                </button>
+                <button type="button" id="sf-next-btn" class="btn-gazette btn-green" hidden>
+                  Next Location →
+                </button>
+              </div>
+
+              <div id="sf-feedback" class="sf-feedback" hidden>
+                <div id="sf-feedback-score" class="sf-feedback-score"></div>
+                <div id="sf-feedback-dist" class="sf-feedback-dist"></div>
+              </div>
+
+              <div id="sf-summary" class="sf-summary" hidden>
+                <h3>5-Round Summary</h3>
+                <div id="sf-summary-total" class="sf-summary-total">0 / 5,000</div>
+                <p id="sf-summary-msg" style="margin: 0 0 10px; font-size: 14px; color: var(--ink-soft);"></p>
+                <pre id="sf-share-preview" class="sf-share-preview" aria-label="Shareable score summary"></pre>
+                <div class="sf-summary-actions">
+                  <button type="button" id="sf-share-btn" class="btn-gazette btn-primary">
+                    Share Score
+                  </button>
+                  <button type="button" id="sf-replay-daily-btn" class="btn-gazette" hidden>
+                    Replay Daily
+                  </button>
+                  <button type="button" id="sf-play-again-btn" class="btn-gazette btn-green">
+                    Play Unlimited 5-Round →
+                  </button>
+                </div>
+              </div>
+
+              <div class="sf-history">
+                <div class="sf-history-title">Rounds</div>
+                <ul id="sf-history-list" class="sf-history-list"></ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PANEL 2: F1 CIRCUIT SILHOUETTE -->
+      <section
+        id="panel-f1"
+        class="game-panel"
+        role="tabpanel"
+        aria-labelledby="tab-f1"
+        hidden
+      >
+        <div class="game-shell">
+          <div class="game-topbar">
+            <div class="game-title-group">
+              <h2>F1 Circuit Silhouette</h2>
+              <p>Name the Formula 1 circuit from its rotated track outline in 3 guesses. Un-rotates on reveal.</p>
+            </div>
+            <div class="mode-switch" role="group" aria-label="F1 Silhouette Mode">
+              <button type="button" id="f1-mode-daily" class="mode-btn is-active">Daily</button>
+              <button type="button" id="f1-mode-unlimited" class="mode-btn">Unlimited</button>
+            </div>
+          </div>
+
+          <div class="stats-strip">
+            <div class="stat-item">
+              <span class="stat-label">Daily Status</span>
+              <span id="f1-stat-daily" class="stat-val">Unplayed</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Daily Streak</span>
+              <span id="f1-stat-streak" class="stat-val">0 days</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-label">Best Score</span>
+              <span id="f1-stat-best" class="stat-val">0 pts</span>
+            </div>
+          </div>
+
+          <div class="f1-layout">
+            <div class="f1-stage">
+              <div class="f1-stage-meta">
+                <span id="f1-round-tag">Daily Circuit</span>
+                <span id="f1-rotation-badge" class="rotation-badge">Rotated 0°</span>
+              </div>
+              <div class="f1-svg-box">
+                <svg
+                  id="f1-track-svg"
+                  class="f1-svg"
+                  viewBox="-20 -24 280 228"
+                  role="img"
+                  aria-label="Formula 1 circuit silhouette"
+                >
+                  <g id="f1-track-group" class="f1-track-group">
+                    <path
+                      id="f1-track-halo"
+                      d=""
+                      fill="none"
+                      stroke="#cfc8b8"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <path
+                      id="f1-track-path"
+                      d=""
+                      fill="none"
+                      stroke="#171717"
+                      stroke-width="4.2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                    <line
+                      id="f1-sf-line"
+                      x1="0"
+                      y1="0"
+                      x2="0"
+                      y2="0"
+                      stroke="#b83227"
+                      stroke-width="3.2"
+                      stroke-linecap="round"
+                    />
+                  </g>
+                </svg>
+              </div>
+              <div class="f1-legend">
+                <span>■ Black = Circuit Layout</span>
+                <span style="color: var(--vermilion);">| Vermilion = Start / Finish</span>
+              </div>
+            </div>
+
+            <div class="f1-controls">
+              <div class="f1-search-wrap">
+                <label class="f1-search-label" for="f1-search-input">
+                  Filter &amp; Tap Circuit (20 Tracks)
+                </label>
+                <div class="f1-input-row">
+                  <input
+                    id="f1-search-input"
+                    class="f1-input"
+                    type="text"
+                    autocomplete="off"
+                    placeholder="Type circuit, city, or alias (e.g. Monza, COTA)…"
+                    aria-autocomplete="list"
+                    aria-controls="f1-dropdown"
+                  />
+                </div>
+                <ul id="f1-dropdown" class="f1-dropdown" role="listbox" hidden></ul>
+              </div>
+
+              <div id="f1-guesses" class="f1-guesses" aria-live="polite"></div>
+
+              <div class="f1-hints-box">
+                <div class="f1-hints-head">
+                  <span>Progressive Telemetry Hints</span>
+                  <button type="button" id="f1-hint-btn" class="btn-gazette f1-hint-btn">
+                    Reveal Hint
+                  </button>
+                </div>
+                <ul id="f1-hint-list" class="f1-hint-list"></ul>
+              </div>
+
+              <div id="f1-result-card" class="f1-result-card" hidden aria-live="polite">
+                <h3 id="f1-result-title" class="f1-result-title"></h3>
+                <div id="f1-result-meta" class="f1-result-meta"></div>
+              </div>
+
+              <div class="f1-actions">
+                <button type="button" id="f1-next-btn" class="btn-gazette btn-green" hidden>
+                  Next Circuit →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <span>VIDUR.US · GAMES</span>
+      <span><a href="../">← BACK TO FRONT PAGE</a></span>
+    </footer>
+  </div>
+
+  <script src="../app.js?v=4"></script>
+  <script src="./games.js?v=4"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      if (typeof hydrateWeatherEar === "function") {
+        hydrateWeatherEar();
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,18 +1,21 @@
 /* VIDUR.US — Offline-First Service Worker */
 
-const CACHE_NAME = "vidur-us-v4";
+const CACHE_NAME = "vidur-us-v5";
 const NETWORK_TIMEOUT_MS = 5000;
 
 const APP_SHELL_URLS = [
   "./",
   "./commute/",
   "./sf/",
+  "./games/",
   "./notes/",
   "./breathe/",
   "./styles.css?v=4",
   "./app.js?v=4",
   "./favicon.svg",
   "./manifest.webmanifest",
+  "./games/games.css?v=4",
+  "./games/games.js?v=4",
   "./breathe/simulator.html?v=4",
   "./feeds.json",
   "./events.json"
