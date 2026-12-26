@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:33:21.433037+00:00",
+  "updatedAt": "2026-12-26T21:27:29.151797+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 SUNCUT (R)",
-      "subtitle": "Tune in to the sound of SUNCUT, boasting a heartfelt selection of some favourite 45\u2019s through to classic bonafide\u2026",
+      "title": "NTS 1 Live \u00b7 YU SU & MOOPIE (R)",
+      "subtitle": "Kaifeng based DJ & producer Yu Su cooks up an hour of warm meanderings once a month.",
       "slug": "live-1",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/4e4b1395-d826-492a-8d10-8f69e4f4a3c4_1780272000.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/fbb8b2eb-26b3-42ac-8cbf-be09d80738cb_1780185600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 TOTAL STASIS (R)",
-      "subtitle": "An hour a month from LA label Total Stasis, responsible for releases by Ramzi, Aquarian Foundation, Anom Vitruv,\u2026",
+      "title": "NTS 2 Live \u00b7 AARON ANGELL (R)",
+      "subtitle": "Visual artist and ceramicist Aaron Angell plays a vinyl-only monthly selection of music from his collection - usually\u2026",
       "slug": "live-2",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/428010dc-7efd-4c5e-b226-af07478d189a_1780876800.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/a73c5b95-6bd8-4b0d-af47-6f80d0926c19_1777766400.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -325,6 +325,19 @@
   ],
   "albums": [
     {
+      "id": "alb:1884132534",
+      "artist": "SleepTherapy",
+      "title": "Thunderstorms For Sleep",
+      "genre": "EDM / UKG",
+      "releaseDate": "2026-03-03",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/81/72/6f8172ee-774c-2a59-7583-f7c736676694/992014.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/39/cf/3b39cf9b-64b5-6013-297d-8d36332f17bd/mzaf_2046314568466080883.plus.aac.p.m4a",
+      "previewTrack": "Thunderstorms To Sleep pt. 1",
+      "appleMusicUrl": "https://music.apple.com/us/album/thunderstorms-for-sleep/1884132534",
+      "spotifySearchUrl": "https://open.spotify.com/search/SleepTherapy%20Thunderstorms%20For%20Sleep",
+      "source": "Apple Music Charts"
+    },
+    {
       "id": "alb:1884730177",
       "artist": "Prospa",
       "title": "Free Your Mind",
@@ -387,19 +400,6 @@
       "previewTrack": "I Guess We're Not The Same",
       "appleMusicUrl": "https://music.apple.com/us/album/i-guess-were-not-the-same/1837402685?i=1837402879&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Sammy%20Virji%20Same%20Day%20Cleaning",
-      "source": "Curated Crate"
-    },
-    {
-      "id": "alb:1789395243",
-      "artist": "ANOTR",
-      "title": "On A Trip",
-      "genre": "EDM / UKG",
-      "releaseDate": "2025-01-31",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/ea/a0/c2eaa0de-9a41-8aa5-e500-8c1a283899d0/198704312908_Cover.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/8b/15/378b1570-9cb9-a9c4-9e9c-89db01ecfda5/mzaf_7622684842988564036.plus.aac.p.m4a",
-      "previewTrack": "SET IT ON FIRE",
-      "appleMusicUrl": "https://music.apple.com/us/album/set-it-on-fire/1789395243?i=1789395886&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/ANOTR%20On%20A%20Trip",
       "source": "Curated Crate"
     },
     {
