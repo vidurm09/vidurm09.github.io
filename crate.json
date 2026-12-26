@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:49:53.611140+00:00",
+  "updatedAt": "2026-12-26T12:33:21.433037+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 THE OUTSIDERS W/ RICH TUPICA: LONER FOLK VOL. 4 (R)",
-      "subtitle": "From the Host:'The Outsiders host Rich Tupica spins his fourth special of throwback, private-press loner-folk tracks.\u2026",
+      "title": "NTS 1 Live \u00b7 SUNCUT (R)",
+      "subtitle": "Tune in to the sound of SUNCUT, boasting a heartfelt selection of some favourite 45\u2019s through to classic bonafide\u2026",
       "slug": "live-1",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/2fc59220-fab5-423d-9ee3-ed5c52af0bc9_1790726400.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/4e4b1395-d826-492a-8d10-8f69e4f4a3c4_1780272000.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 ABIU (R)",
-      "subtitle": "Tokyo-based DJ & composer Abiu taking you to a higher state, playing tracks from across the house axis.",
+      "title": "NTS 2 Live \u00b7 TOTAL STASIS (R)",
+      "subtitle": "An hour a month from LA label Total Stasis, responsible for releases by Ramzi, Aquarian Foundation, Anom Vitruv,\u2026",
       "slug": "live-2",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/c2e3203e-b585-4e8d-a4ed-4ec6f2b7ce2a_1770163200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/428010dc-7efd-4c5e-b226-af07478d189a_1780876800.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -442,19 +442,6 @@
       "source": "Pitchfork Reviews"
     },
     {
-      "id": "alb:6801188705",
-      "artist": "Able Baker",
-      "title": "Able Baker",
-      "genre": "PSYCH / INDIE",
-      "releaseDate": "2026-10-02",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/60/17/e1601700-2881-1d27-d33f-1fb6dbfeaf3f/205521.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/62/29/38622973-4c79-e4a1-1f63-c7c137730246/mzaf_15183092634240081149.plus.aac.p.m4a",
-      "previewTrack": "All The Bars",
-      "appleMusicUrl": "https://music.apple.com/us/album/all-the-bars/6801188705?i=6801188707&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/Able%20Baker%20Able%20Baker",
-      "source": "Pitchfork Reviews"
-    },
-    {
       "id": "alb:6819725427",
       "artist": "Matilda Tj\u00e4der",
       "title": "SHELF LIFE",
@@ -479,6 +466,19 @@
       "appleMusicUrl": "https://music.apple.com/us/album/rrromeo/6782852893?i=6782852897&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Girl%20Ultra%20Rrromeo",
       "source": "Pitchfork Reviews"
+    },
+    {
+      "id": "alb:6846937694",
+      "artist": "Petey USA",
+      "title": "oooo",
+      "genre": "PSYCH / INDIE",
+      "releaseDate": "2026-12-22",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/39/57/81395778-6660-636a-9f8e-1dd9a3785300/0f5fe20a-0f96-4ab9-bedc-443628bc4239.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/54/94/2d54946f-8e32-117c-16bb-55d1bbd67e32/mzaf_3435781589375340596.plus.aac.p.m4a",
+      "previewTrack": "Lighthouse",
+      "appleMusicUrl": "https://music.apple.com/us/album/lighthouse/6846937694?i=6846937885&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/Petey%20USA%20oooo",
+      "source": "Stereogum"
     },
     {
       "id": "alb:1775512093",
