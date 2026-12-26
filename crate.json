@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T03:32:11.014083+00:00",
+  "updatedAt": "2026-12-26T04:49:53.611140+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 SUSANNAH STARK (R)",
-      "subtitle": "Delving into history and mythology in an hour long mix from multi-lingual Scottish songwriter Susannah Stark, playing\u2026",
+      "title": "NTS 1 Live \u00b7 THE OUTSIDERS W/ RICH TUPICA: LONER FOLK VOL. 4 (R)",
+      "subtitle": "From the Host:'The Outsiders host Rich Tupica spins his fourth special of throwback, private-press loner-folk tracks.\u2026",
       "slug": "live-1",
-      "genre": "EDM / UKG",
+      "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/0bb46074-7e32-45be-9fd2-e4cd6129a0bb_1769731200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/2fc59220-fab5-423d-9ee3-ed5c52af0bc9_1790726400.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 C\u00d5VCO: SURRENDER (R)",
-      "subtitle": "ARTIST, DJ C\u00f5vco sonically birthing a utopian place of chaku chaku. With her bi-monthly invitation, she explores her\u2026",
+      "title": "NTS 2 Live \u00b7 ABIU (R)",
+      "subtitle": "Tokyo-based DJ & composer Abiu taking you to a higher state, playing tracks from across the house axis.",
       "slug": "live-2",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/d5a6d3ab-caa0-4448-aef2-8ca482b9bc76_1769472000.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/c2e3203e-b585-4e8d-a4ed-4ec6f2b7ce2a_1770163200.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
