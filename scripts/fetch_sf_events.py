@@ -44,6 +44,14 @@ TIME_RE = re.compile(
     re.IGNORECASE,
 )
 PRICE_RE = re.compile(r"(?:\bfree\b|\$\d+(?:\s*[-–]\s*\$?\d+)?\b)", re.IGNORECASE)
+TITLE_SLASH_DATE_RE = re.compile(r"^\s*(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\s*[:\-–]\s*")
+DATE_SLASH_RE = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{2,4})\b")
+TRAILING_PRICE_RE = re.compile(
+    r"\s*[-–]\s*(FREE|\$\d+(?:\s*[-–]\s*\$?\d+)?(?:\+)?)\s*$",
+    re.IGNORECASE,
+)
+TRAILING_VENUE_RE = re.compile(r"\s*\(([^()]{2,60})\)\s*$")
+GENERIC_SF_VENUE = {"sf", "san francisco", "bay area", "oakland", "berkeley"}
 VENUE_CITY_RE = re.compile(r"^(.*?)\s*\(([^()]+)\)\s*$")
 
 MONTH_MAP = {
@@ -167,6 +175,39 @@ def resolve_month_day(month_str: str, day_num: int, year_str: str | None, today:
                 return None
 
     if candidate > max_future:
+        return None
+    return candidate.isoformat()
+
+
+def resolve_numeric_date(month: int, day_num: int, year_str: str | None, today: date) -> str | None:
+    if not (1 <= month <= 12 and 1 <= day_num <= 31):
+        return None
+    max_future = today + timedelta(days=365)
+    min_past = today - timedelta(days=30)
+
+    if year_str:
+        yr = int(year_str)
+        if len(year_str) == 2:
+            yr += 2000
+        try:
+            candidate = date(yr, month, day_num)
+        except ValueError:
+            return None
+    else:
+        try:
+            candidate = date(today.year, month, day_num)
+        except ValueError:
+            try:
+                candidate = date(today.year + 1, month, day_num)
+            except ValueError:
+                return None
+        if candidate < min_past:
+            try:
+                candidate = date(today.year + 1, month, day_num)
+            except ValueError:
+                return None
+
+    if candidate > max_future or candidate < min_past:
         return None
     return candidate.isoformat()
 
@@ -394,11 +435,34 @@ def fetch_funcheap_events(today: date) -> list[dict]:
         if not title or not url:
             continue
 
-        # Try to infer event date from title/description first, fallback to pubDate
+        # Event date priority: leading M/D/YY: prefix -> slash date -> month-day -> pubDate -> today
         iso_date = None
-        m_date = DATE_MD_RE.search(f"{title} {desc}")
-        if m_date:
-            iso_date = resolve_month_day(m_date.group(1), int(m_date.group(2)), m_date.group(3), today)
+        m_title_date = TITLE_SLASH_DATE_RE.match(title)
+        if m_title_date:
+            iso_date = resolve_numeric_date(
+                int(m_title_date.group(1)),
+                int(m_title_date.group(2)),
+                m_title_date.group(3),
+                today,
+            )
+            if iso_date:
+                title = title[m_title_date.end():].strip()
+
+        if not iso_date:
+            m_slash = DATE_SLASH_RE.search(f"{title} {desc}")
+            if m_slash:
+                iso_date = resolve_numeric_date(
+                    int(m_slash.group(1)),
+                    int(m_slash.group(2)),
+                    m_slash.group(3),
+                    today,
+                )
+
+        if not iso_date:
+            m_date = DATE_MD_RE.search(f"{title} {desc}")
+            if m_date:
+                iso_date = resolve_month_day(m_date.group(1), int(m_date.group(2)), m_date.group(3), today)
+
         if not iso_date and pub_raw:
             try:
                 dt = parsedate_to_datetime(pub_raw)
@@ -417,12 +481,18 @@ def fetch_funcheap_events(today: date) -> list[dict]:
         m_time = TIME_RE.search(f"{title} {desc}")
         time_str = m_time.group(1) if m_time else ""
 
-        m_price = PRICE_RE.search(f"{title} {desc}")
-        if m_price:
-            matched_price = m_price.group(0)
+        # Trailing "- FREE" / "- $10" beats incidental "$3 Shots" inside the title
+        price = ""
+        m_trail_price = TRAILING_PRICE_RE.search(title)
+        if m_trail_price:
+            matched_price = m_trail_price.group(1).strip()
             price = matched_price.upper() if matched_price.lower() == "free" else matched_price
+            title = title[:m_trail_price.start()].strip()
         else:
-            price = ""
+            m_price = PRICE_RE.search(f"{title} {desc}")
+            if m_price:
+                matched_price = m_price.group(0)
+                price = matched_price.upper() if matched_price.lower() == "free" else matched_price
 
         cats = [clean_text(c.text, max_len=30) for c in item.findall("category") if c.text]
         tags = [c for c in cats if c][:4]
@@ -434,6 +504,17 @@ def fetch_funcheap_events(today: date) -> list[dict]:
             if len(parts) >= 2:
                 title = parts[0]
                 venue = parts[-1]
+
+        if venue == "San Francisco":
+            m_venue = TRAILING_VENUE_RE.search(title)
+            if m_venue:
+                paren = clean_text(m_venue.group(1), max_len=60)
+                if paren.lower() not in GENERIC_SF_VENUE:
+                    venue = paren
+                title = title[:m_venue.start()].strip()
+
+        if not title:
+            continue
 
         events.append({
             "id": make_id("funcheap", title, iso_date, venue),
@@ -450,7 +531,21 @@ def fetch_funcheap_events(today: date) -> list[dict]:
             "summary": desc,
         })
 
-    return events
+    # Keep only the soonest upcoming occurrence per recurring Funcheap series
+    events.sort(key=lambda e: (e["date"], e["title"].lower()))
+    deduped_series: list[dict] = []
+    seen_series: set[str] = set()
+    today_iso = today.isoformat()
+    upcoming = [e for e in events if e["date"] >= today_iso]
+    ordered = upcoming + [e for e in events if e["date"] < today_iso]
+    for ev in ordered:
+        series_key = re.sub(r"[^a-z0-9]+", "", ev["title"].lower())[:52]
+        if series_key in seen_series:
+            continue
+        seen_series.add(series_key)
+        deduped_series.append(ev)
+    deduped_series.sort(key=lambda e: (e["date"], e["title"].lower()))
+    return deduped_series
 
 
 def deduplicate_events(items: list[dict]) -> list[dict]:
@@ -517,8 +612,12 @@ def main() -> None:
 
     existing_by_source: dict[str, list[dict]] = {}
     for ev in existing_items:
-        if isinstance(ev, dict) and str(ev.get("date") or "") >= cutoff_past:
-            existing_by_source.setdefault(str(ev.get("source") or ""), []).append(ev)
+        if not isinstance(ev, dict) or str(ev.get("date") or "") < cutoff_past:
+            continue
+        src = str(ev.get("source") or "")
+        if src == "SF Funcheap" and TITLE_SLASH_DATE_RE.match(str(ev.get("title") or "")):
+            continue
+        existing_by_source.setdefault(src, []).append(ev)
 
     collected: list[dict] = []
     any_fresh = False
@@ -544,14 +643,18 @@ def main() -> None:
         return
 
     collected.sort(key=lambda e: (e["date"], e["source"], e["title"].lower()))
-    deduped = deduplicate_events(collected)[:MAX_EVENTS]
+    deduped_all = deduplicate_events(collected)
+    funcheap_items = [e for e in deduped_all if e["source"] == "SF Funcheap"][:25]
+    other_items = [e for e in deduped_all if e["source"] != "SF Funcheap"]
+    balanced = funcheap_items + other_items[: max(0, MAX_EVENTS - len(funcheap_items))]
+    balanced.sort(key=lambda e: (e["date"], e["source"], e["title"].lower()))
 
     payload = {
         "updatedAt": datetime.now(timezone.utc).isoformat(),
-        "items": deduped,
+        "items": balanced,
     }
     if write_json_atomic_if_changed(target, payload, existing):
-        print(f"Wrote {len(deduped)} events to {target}")
+        print(f"Wrote {len(balanced)} events to {target}")
 
 
 if __name__ == "__main__":
