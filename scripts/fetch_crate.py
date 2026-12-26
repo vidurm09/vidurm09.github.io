@@ -11,6 +11,7 @@ import os
 import re
 import tempfile
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -290,15 +291,43 @@ LANE_ALLOWED_PRIMARY_GENRES: dict[str, set[str]] = {
     "RAP": {"hip-hop/rap", "hip-hop", "rap"},
 }
 COMPILATION_TITLE_RE = re.compile(
-    r"\b(?:greatest\s+hits|very\s+best\s+of|best\s+of\b|essential\s+|anthology|collected\s+works|remastered\s+edition|\d{2}th\s+anniversary)\b",
+    r"\b(?:greatest\s+(?:[a-z]+\s+)?hits|very\s+best\s+of|best\s+of\b|essential\s+|anthology|collected\s+works|remastered\s+edition|\d{2}th\s+anniversary)\b",
     re.IGNORECASE,
 )
 NON_RELEASE_RSS_RE = re.compile(
-    r"^(?:the number ones:|we've got a file on you:|status ain't hood:|watch\b|tour\b|festival\b|best songs of\b|year in review\b)",
+    r"(?:^(?:watch|interview|tour|festival|obituary|r\.i\.p\.|rip)\b"
+    r"|\b(?:best|top)\s+(?:[a-z0-9&'-]+\s+){0,3}(?:songs|albums|tracks|records|music)\s+of\b"
+    r"|\byear\s+in\s+review\b"
+    r"|\bdead\s+at\s+\d+\b"
+    r"|\b(?:festival\s+lineup|tour\s+dates|public\s+domain)\b)",
     re.IGNORECASE,
 )
 ARTIST_STOPWORDS = {"the", "and", "feat", "ft", "with", "x"}
-STALE_BAD_ARTISTS = {"*nsync", "electric light orchestra", "noah kahan", "sondre lerche"}
+ARTIST_GENERIC_PREFIXES = {"dj", "mc", "lil", "big", "young", "dr", "mr", "ms", "st"}
+TITLE_STOPWORDS = {
+    "the", "a", "an", "of", "in", "on", "to", "and", "for", "at", "by", "with",
+    "from", "is", "it", "my", "ep", "lp", "deluxe", "edition", "single", "album",
+    "feat", "ft", "remix", "version", "live", "vol",
+}
+EDITORIAL_PREFIXES = {
+    "watch", "listen", "stream", "review", "album review", "track review",
+    "song review", "sunday review", "interview", "premiere", "video", "feature",
+    "news", "editorial", "podcast", "guide", "opinion", "essay", "report",
+    "breaking", "update", "exclusive",
+}
+TITLE_NOISE_RE = re.compile(
+    r"\s*(?:\([^)]*\)|\[[^\]]*\]|-\s*(?:ep|single|deluxe(?:\s+edition)?))\s*",
+    re.IGNORECASE,
+)
+
+
+def _ascii_fold(text: str | None) -> str:
+    return (
+        unicodedata.normalize("NFKD", text or "")
+        .encode("ascii", "ignore")
+        .decode("ascii")
+        .lower()
+    )
 
 
 def is_recent_release(release_date: str | None, max_age_days: int = MAX_RELEASE_AGE_DAYS) -> bool:
@@ -338,29 +367,105 @@ def primary_genre_matches_lane(primary_genre: str | None, lane: str, artist_titl
 
 def _artist_tokens(name: str) -> list[str]:
     return [
-        tok for tok in re.findall(r"[a-z0-9]+", (name or "").lower())
+        tok for tok in re.findall(r"[a-z0-9]+", _ascii_fold(name))
         if len(tok) >= 2 and tok not in ARTIST_STOPWORDS
     ]
 
 
 def artist_tokens_match(expected_artist: str, found_artist: str) -> bool:
-    exp_compact = re.sub(r"[^a-z0-9]+", "", (expected_artist or "").lower())
-    fnd_compact = re.sub(r"[^a-z0-9]+", "", (found_artist or "").lower())
+    exp_fold = _ascii_fold(expected_artist)
+    fnd_fold = _ascii_fold(found_artist)
+    exp_compact = re.sub(r"[^a-z0-9]+", "", exp_fold)
+    fnd_compact = re.sub(r"[^a-z0-9]+", "", fnd_fold)
     if not exp_compact:
         return True
     if not fnd_compact:
         return False
-    if exp_compact in fnd_compact or fnd_compact in exp_compact:
+    if exp_compact == fnd_compact:
         return True
+    if (
+        len(exp_compact) >= 4
+        and len(fnd_compact) >= 4
+        and (exp_compact in fnd_compact or fnd_compact in exp_compact)
+    ):
+        return True
+
     exp_tokens = _artist_tokens(expected_artist)
-    fnd_tokens = set(_artist_tokens(found_artist))
+    fnd_tokens = _artist_tokens(found_artist)
+    exp_non_prefix = [t for t in exp_tokens if t not in ARTIST_GENERIC_PREFIXES]
+    fnd_non_prefix = [t for t in fnd_tokens if t not in ARTIST_GENERIC_PREFIXES]
+    if exp_non_prefix:
+        exp_tokens = exp_non_prefix
+    if fnd_non_prefix:
+        fnd_tokens = fnd_non_prefix
+
     if not exp_tokens:
         return True
-    return any(tok in fnd_tokens for tok in exp_tokens)
+    if not fnd_tokens:
+        return False
+
+    exp_set = set(exp_tokens)
+    fnd_set = set(fnd_tokens)
+    overlap = exp_set & fnd_set
+    if not overlap or all(t.isdigit() for t in overlap):
+        return False
+
+    if len(exp_set) == 1:
+        return len(overlap) == 1
+    if len(exp_set) == 2:
+        return len(overlap) == 2
+    return (len(overlap) / len(exp_set) >= 0.6) or (
+        len(fnd_set) >= 2 and fnd_set.issubset(exp_set)
+    )
+
+
+def _clean_title_parts(raw: str | None) -> tuple[str, set[str]]:
+    base = str(raw or "").strip()
+    stripped = TITLE_NOISE_RE.sub(" ", base).strip()
+    folded = _ascii_fold(stripped if stripped else base)
+    compact = re.sub(r"[^a-z0-9]+", "", folded)
+    all_toks = [t for t in re.findall(r"[a-z0-9]+", folded) if t]
+    meaningful = {t for t in all_toks if len(t) >= 2 and t not in TITLE_STOPWORDS}
+    if not meaningful:
+        meaningful = set(all_toks)
+    return compact, meaningful
+
+
+def title_tokens_match(expected_title: str, found_album: str, found_track: str = "") -> bool:
+    exp_compact, exp_toks = _clean_title_parts(expected_title)
+    if not exp_compact:
+        return True
+
+    for candidate in (found_album, found_track):
+        if not candidate:
+            continue
+        cand_compact, cand_toks = _clean_title_parts(candidate)
+        if not cand_compact:
+            continue
+        if exp_compact == cand_compact:
+            return True
+        if (
+            min(len(exp_compact), len(cand_compact)) >= 4
+            and (exp_compact in cand_compact or cand_compact in exp_compact)
+        ):
+            return True
+        if not exp_toks or not cand_toks:
+            continue
+        overlap = exp_toks & cand_toks
+        if len(exp_toks) == 1:
+            if len(overlap) == 1 and len(next(iter(overlap))) >= 3:
+                return True
+        elif len(exp_toks) == 2:
+            if len(overlap) == 2:
+                return True
+        else:
+            if len(overlap) >= 2 and (len(overlap) / len(exp_toks) >= 0.5):
+                return True
+    return False
 
 
 def normalize_artist_key(artist: str) -> str:
-    return re.sub(r"[^a-z0-9]+", "", (artist or "").lower())
+    return re.sub(r"[^a-z0-9]+", "", _ascii_fold(artist))
 
 
 def _compile_taste_rules() -> dict[str, list[tuple[re.Pattern[str], int]]]:
@@ -810,10 +915,11 @@ def lookup_album_preview(collection_id: str) -> tuple[str, str]:
 def enrich_via_itunes(
     query: str,
     expected_artist: str = "",
+    expected_title: str = "",
     target_lane: str = "",
     require_recent: bool = True,
 ) -> dict | None:
-    """Enrich an RSS-discovered release via iTunes Search API with strict artist/genre/recency checks."""
+    """Enrich an RSS-discovered release via iTunes Search API with strict artist/title/genre/recency checks."""
     try:
         time.sleep(ITUNES_PACE_SECONDS)
         q = urllib.parse.urlencode({"term": query, "media": "music", "entity": "song", "limit": "6"})
@@ -824,9 +930,12 @@ def enrich_via_itunes(
                 continue
             artist = clean_text(row.get("artistName"), 80)
             title = clean_text(row.get("collectionName") or row.get("trackName"), 100)
+            track_name = clean_text(row.get("trackName"), 80)
             if not artist or not title:
                 continue
             if expected_artist and not artist_tokens_match(expected_artist, artist):
+                continue
+            if expected_title and not title_tokens_match(expected_title, title, track_name):
                 continue
             if is_compilation_title(title):
                 continue
@@ -844,7 +953,7 @@ def enrich_via_itunes(
                 "releaseDate": release_date,
                 "artworkUrl": upgrade_artwork(row.get("artworkUrl100")),
                 "previewUrl": sanitize_url(row.get("previewUrl")),
-                "previewTrack": clean_text(row.get("trackName"), 80),
+                "previewTrack": track_name,
                 "appleMusicUrl": sanitize_url(row.get("collectionViewUrl")) or apple_search_url(artist, title),
                 "primaryGenre": primary_genre,
             }
@@ -882,6 +991,11 @@ def fetch_apple_charts_candidates() -> list[dict]:
         primary_genre = genre_names[0] if genre_names else ""
         if primary_genre and not primary_genre_matches_lane(primary_genre, genre, artist_score):
             continue
+        if artist_score < 10 and any(
+            gn.lower() in OFF_GENRE_PRIMARY or any(part in gn.lower() for part in SOFT_BLOCK_GENRE_PARTS)
+            for gn in genre_names
+        ):
+            continue
         release_date = (row.get("releaseDate") or "")[:10]
         if release_date and score < 10 and not is_recent_release(release_date):
             continue
@@ -907,32 +1021,71 @@ def fetch_apple_charts_candidates() -> list[dict]:
     return candidates
 
 
-def parse_rss_release_title(raw_title: str) -> tuple[str, str]:
+def extract_artist_from_review_url(item_url: str, rel_title: str) -> str:
+    """Recover artist name from album review URL slugs like /reviews/albums/<artist>-<title>/."""
+    if not item_url:
+        return ""
+    try:
+        path = urllib.parse.urlsplit(item_url.strip()).path.lower()
+    except Exception:
+        return ""
+    if "/review" not in path and "/album" not in path:
+        return ""
+    title_slug = re.sub(r"[^a-z0-9]+", "-", _ascii_fold(rel_title)).strip("-")
+    if len(title_slug) < 3:
+        return ""
+    seg = _ascii_fold(path.rstrip("/").rsplit("/", 1)[-1])
+    seg = re.sub(r"^\d+-", "", seg)
+    suffix = f"-{title_slug}"
+    if seg.endswith(suffix):
+        artist_slug = seg[: -len(suffix)].strip("-")
+        if artist_slug:
+            return artist_slug.replace("-", " ")
+    return ""
+
+
+def parse_rss_release_title(raw_title: str, item_url: str = "") -> tuple[str, str]:
     """Extract (artist, release_title) from common music press RSS headlines."""
     title = clean_text(raw_title, max_len=140)
-    # Pitchfork style: "Artist: Album Title"
+    title = re.sub(
+        r"(?::\s*|\s*[\(\[]\s*)(?:listen|stream|watch|review)\s*[\)\]]?\s*$",
+        "",
+        title,
+        flags=re.IGNORECASE,
+    ).strip()
+
+    # Pitchfork / editorial style: "Artist: Album Title"
     if ": " in title:
         left, right = title.split(": ", 1)
-        if 2 <= len(left) <= 45 and 2 <= len(right) <= 80:
-            return left.strip(), right.strip(" \"'“”")
+        left_clean = left.strip()
+        if (
+            2 <= len(left_clean) <= 45
+            and 2 <= len(right) <= 80
+            and left_clean.lower() not in EDITORIAL_PREFIXES
+            and not re.search(r"\b(?:19|20)\d{2}\b", left_clean)
+        ):
+            return left_clean, right.strip(" \"'“”‘’")
 
     # Dash / em-dash style: "Artist - Title" or "Artist — Title"
     for sep in (" — ", " – ", " - "):
         if sep in title:
             left, right = title.split(sep, 1)
             if 2 <= len(left) <= 45 and 2 <= len(right) <= 80:
-                return left.strip(), right.strip(" \"'“”")
+                return left.strip(), right.strip(" \"'“”‘’")
 
-    # News headline with quoted release: 'Yeat Drops New Album "LYFESTYLE"'
+    # News headline with quoted release: 'Yeat Drops New Album "LYFESTYLE"' or ‘The Middle’
     m = re.match(
-        r"^([A-Z0-9][^\"“”]{1,40}?)\s+(?:Drops?|Releases?|Shares?|Unveils?|Announces?|Debuts?|Premieres?|Returns With)\b.*?[\"“]([^\"”]{2,65})[\"”]",
+        r"^([A-Z0-9][^\"“”‘’]{1,40}?)\s+(?:Drops?|Releases?|Shares?|Unveils?|Announces?|Debuts?|Premieres?|Returns With)\b.*?(?:[\"“]([^\"”]{2,65})[\"”]|‘([^’]{2,65})’)",
         title,
         flags=re.IGNORECASE,
     )
     if m:
-        return m.group(1).strip(), m.group(2).strip()
+        quoted = (m.group(2) or m.group(3) or "").strip()
+        if quoted:
+            return m.group(1).strip(), quoted
 
-    return "", title
+    artist = extract_artist_from_review_url(item_url, title) if item_url else ""
+    return artist, title
 
 
 def fetch_rss_feed_candidates(cfg: dict) -> list[dict]:
@@ -953,6 +1106,13 @@ def fetch_rss_feed_candidates(cfg: dict) -> list[dict]:
         cleaned_raw = clean_text(raw_title, max_len=140)
         if NON_RELEASE_RSS_RE.search(cleaned_raw):
             continue
+        item_url = (node.findtext("link") or "").strip()
+        if not item_url:
+            for el in node.findall(f"{ATOM_NS}link"):
+                href = (el.attrib.get("href") or "").strip()
+                if href and el.attrib.get("rel", "alternate") == "alternate":
+                    item_url = href
+                    break
         desc = (
             node.findtext("description")
             or node.findtext(f"{ATOM_NS}summary")
@@ -966,8 +1126,10 @@ def fetch_rss_feed_candidates(cfg: dict) -> list[dict]:
             or ""
         )
 
-        artist, rel_title = parse_rss_release_title(cleaned_raw)
+        artist, rel_title = parse_rss_release_title(cleaned_raw, item_url)
         if not rel_title or is_compilation_title(rel_title):
+            continue
+        if not artist and len(rel_title.split()) > 6:
             continue
 
         # Skip obvious non-release listicles/tour news unless strongly matched
@@ -983,6 +1145,7 @@ def fetch_rss_feed_candidates(cfg: dict) -> list[dict]:
                 "collectionId": "",
                 "artist": artist or cfg["name"],
                 "expectedArtist": artist,
+                "expectedTitle": rel_title,
                 "title": rel_title,
                 "searchQuery": search_query,
                 "genre": genre,
@@ -1048,6 +1211,7 @@ def fallback_albums() -> list[dict]:
 def build_balanced_albums(
     candidates: list[dict],
     existing_albums: list[dict] | None = None,
+    failed_sources: set[str] | None = None,
 ) -> tuple[list[dict], bool]:
     """Enrich top candidates per lane via iTunes & enforce 6 EDM/UKG · 6 PSYCH/INDIE · 2 RAGE/TRAP · 2 RAP."""
     existing_list = [a for a in (existing_albums or []) if isinstance(a, dict)]
@@ -1056,23 +1220,34 @@ def build_balanced_albums(
             return existing_list, False
         return fallback_albums(), True
 
+    buckets: dict[str, list[dict]] = {g: [] for g in ALBUM_QUOTAS}
+    for cand in candidates:
+        g = cand.get("genre")
+        if g in buckets:
+            buckets[g].append(cand)
+
+    failed_src_set = failed_sources or set()
     cached_by_col_id: dict[str, dict] = {}
     cached_by_key: dict[tuple[str, str], dict] = {}
     existing_by_genre: dict[str, list[dict]] = {g: [] for g in ALBUM_QUOTAS}
     for alb in existing_list:
         alb_artist_lc = str(alb.get("artist") or "").strip().lower()
         alb_title = str(alb.get("title") or "")
-        if alb_artist_lc in STALE_BAD_ARTISTS or is_compilation_title(alb_title):
+        if is_compilation_title(alb_title):
             continue
         g = alb.get("genre")
+        src = str(alb.get("source") or "")
         alb_rel_date = str(alb.get("releaseDate") or "").strip()
+        is_fallback = src == "Curated Crate"
+        is_recent = not alb_rel_date or is_recent_release(alb_rel_date)
         if (
             g in existing_by_genre
-            and alb.get("source") != "Curated Crate"
-            and (not alb_rel_date or is_recent_release(alb_rel_date))
+            and not is_fallback
+            and is_recent
+            and (src in failed_src_set or not buckets[g])
         ):
             existing_by_genre[g].append(alb)
-        if alb.get("artworkUrl") or alb.get("previewUrl"):
+        if (alb.get("artworkUrl") or alb.get("previewUrl")) and (is_fallback or is_recent):
             raw_id = str(alb.get("id") or "")
             if raw_id.startswith("alb:"):
                 cid = raw_id.removeprefix("alb:")
@@ -1081,12 +1256,6 @@ def build_balanced_albums(
             key = (alb_artist_lc, alb_title.lower())
             if key[0] and key[1]:
                 cached_by_key[key] = alb
-
-    buckets: dict[str, list[dict]] = {g: [] for g in ALBUM_QUOTAS}
-    for cand in candidates:
-        g = cand.get("genre")
-        if g in buckets:
-            buckets[g].append(cand)
 
     final_albums: list[dict] = []
     seen_keys: set[str] = set()
@@ -1154,6 +1323,7 @@ def build_balanced_albums(
                     hit = enrich_via_itunes(
                         cand.get("searchQuery") or f"{artist} {title}",
                         expected_artist=cand.get("expectedArtist", ""),
+                        expected_title=cand.get("expectedTitle", ""),
                         target_lane=genre,
                         require_recent=True,
                     )
@@ -1201,7 +1371,7 @@ def build_balanced_albums(
                 }
             )
 
-        # Backfill under-filled lane from existing live albums first, then hardcoded fallbacks
+        # Backfill under-filled lane from existing live albums first (outage-only), then hardcoded fallbacks
         for prev in existing_by_genre[genre]:
             if len(selected_for_genre) >= quota:
                 break
@@ -1240,6 +1410,7 @@ def build_balanced_albums(
                     hit = enrich_via_itunes(
                         f"{fb_artist} {fb_title}",
                         expected_artist=fb_artist,
+                        expected_title=fb_title,
                         target_lane="",
                         require_recent=False,
                     )
@@ -1386,23 +1557,36 @@ def main() -> None:
 
     # 3. Live New Releases (Apple Music Charts + 6 Editorial RSS Feeds -> iTunes Enrichment -> 6/6/2/2 Quota)
     raw_candidates: list[dict] = []
+    failed_album_sources: set[str] = set()
     try:
         apple_cands = fetch_apple_charts_candidates()
-        raw_candidates.extend(apple_cands)
+        if apple_cands:
+            raw_candidates.extend(apple_cands)
+        else:
+            failed_album_sources.add("Apple Music Charts")
         print(f"Fetched {len(apple_cands)} Apple Music Charts candidates")
     except Exception as exc:
+        failed_album_sources.add("Apple Music Charts")
         print(f"Skipping Apple Music Charts: {exc}")
 
     for feed_cfg in ALBUM_RSS_FEEDS:
         try:
             rss_cands = fetch_rss_feed_candidates(feed_cfg)
-            raw_candidates.extend(rss_cands)
+            if rss_cands:
+                raw_candidates.extend(rss_cands)
+            else:
+                failed_album_sources.add(feed_cfg["name"])
             print(f"Fetched {len(rss_cands)} candidates from {feed_cfg['name']}")
         except Exception as exc:
+            failed_album_sources.add(feed_cfg["name"])
             print(f"Skipping {feed_cfg['name']}: {exc}")
 
     albums_fresh = bool(raw_candidates)
-    albums, albums_fallback_used = build_balanced_albums(raw_candidates, existing_albums=existing_albums)
+    albums, albums_fallback_used = build_balanced_albums(
+        raw_candidates,
+        existing_albums=existing_albums,
+        failed_sources=failed_album_sources,
+    )
     if albums_fallback_used:
         print("Using fallback albums (offline or restricted network).")
 

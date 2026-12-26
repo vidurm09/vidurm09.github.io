@@ -43,15 +43,23 @@ TIME_RE = re.compile(
     r"\b(\d{1,2}(?::\d{2})?\s*(?:am|pm)(?:\s*[-–]\s*\d{1,2}(?::\d{2})?\s*(?:am|pm))?)\b",
     re.IGNORECASE,
 )
-PRICE_RE = re.compile(r"(?:\bfree\b|\$\d+(?:\s*[-–]\s*\$?\d+)?\b)", re.IGNORECASE)
+PRICE_RE = re.compile(
+    r"(?:\bfree\b|\$\d+(?:\.\d{2})?(?:\s*[-–—]\s*\$?\d+(?:\.\d{2})?)?\b)",
+    re.IGNORECASE,
+)
 TITLE_SLASH_DATE_RE = re.compile(r"^\s*(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?\s*[:\-–]\s*")
 DATE_SLASH_RE = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{2,4})\b")
 TRAILING_PRICE_RE = re.compile(
-    r"\s*[-–]\s*(FREE|\$\d+(?:\s*[-–]\s*\$?\d+)?(?:\+)?)\s*$",
+    r"\s*[-–—]\s*(FREE|\$\d+(?:\.\d{2})?(?:\s*[-–—]\s*\$?\d+(?:\.\d{2})?)?(?:\+)?)\s*$",
     re.IGNORECASE,
 )
 TRAILING_VENUE_RE = re.compile(r"\s*\(([^()]{2,60})\)\s*$")
 GENERIC_SF_VENUE = {"sf", "san francisco", "bay area", "oakland", "berkeley"}
+NON_VENUE_PAREN_RE = re.compile(
+    r"^(?:\d{2}\+|all\s+ages|sold\s+out|cancel(?:ed|led)|postponed|rescheduled|free|online|virtual|livestream|day\s*\d+|part\s*\d+|\$\d.*)$",
+    re.IGNORECASE,
+)
+PLACEHOLDER_TAG_RE = re.compile(r"^(?:-+\s*select\b.*|none|n/a|uncategorized)$", re.IGNORECASE)
 VENUE_CITY_RE = re.compile(r"^(.*?)\s*\(([^()]+)\)\s*$")
 
 MONTH_MAP = {
@@ -494,8 +502,8 @@ def fetch_funcheap_events(today: date) -> list[dict]:
                 matched_price = m_price.group(0)
                 price = matched_price.upper() if matched_price.lower() == "free" else matched_price
 
-        cats = [clean_text(c.text, max_len=30) for c in item.findall("category") if c.text]
-        tags = [c for c in cats if c][:4]
+        cats = [clean_text(c.text, max_len=30).strip("* ").strip() for c in item.findall("category") if c.text]
+        tags = [c for c in cats if c and not PLACEHOLDER_TAG_RE.match(c)][:4]
 
         venue = "San Francisco"
         city = "San Francisco"
@@ -509,9 +517,11 @@ def fetch_funcheap_events(today: date) -> list[dict]:
             m_venue = TRAILING_VENUE_RE.search(title)
             if m_venue:
                 paren = clean_text(m_venue.group(1), max_len=60)
-                if paren.lower() not in GENERIC_SF_VENUE:
+                if paren.lower() in GENERIC_SF_VENUE:
+                    title = title[:m_venue.start()].strip()
+                elif not NON_VENUE_PAREN_RE.match(paren):
                     venue = paren
-                title = title[:m_venue.start()].strip()
+                    title = title[:m_venue.start()].strip()
 
         if not title:
             continue
