@@ -1,6 +1,6 @@
 /* VIDUR.US — Offline-First Service Worker */
 
-const CACHE_NAME = "vidur-us-v5";
+const CACHE_NAME = "vidur-us-v6";
 const NETWORK_TIMEOUT_MS = 5000;
 
 const APP_SHELL_URLS = [
@@ -8,6 +8,7 @@ const APP_SHELL_URLS = [
   "./commute/",
   "./sf/",
   "./games/",
+  "./crate/",
   "./notes/",
   "./breathe/",
   "./styles.css?v=4",
@@ -16,9 +17,12 @@ const APP_SHELL_URLS = [
   "./manifest.webmanifest",
   "./games/games.css?v=4",
   "./games/games.js?v=4",
+  "./crate/crate.css?v=4",
+  "./crate/crate.js?v=4",
   "./breathe/simulator.html?v=4",
   "./feeds.json",
-  "./events.json"
+  "./events.json",
+  "./crate.json"
 ];
 
 self.addEventListener("install", (event) => {

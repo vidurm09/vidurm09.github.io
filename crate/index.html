@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Crate — VIDUR.US</title>
+  <meta name="description" content="The Crate on VIDUR.US: distraction-free YouTube long-form live sets, live NTS Radio & Infinite Mixtapes, taste-ranked EDM/UKG, Psych/Indie & Rap/Rage releases with 30s previews, and live KEXP 90.3 FM spins." />
+  <meta name="theme-color" content="#f5f0e4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="VIDUR.US" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="stylesheet" href="../styles.css?v=4" />
+  <link rel="stylesheet" href="./crate.css?v=4" />
+</head>
+<body>
+  <div class="page">
+    <header class="masthead">
+      <div class="masthead-top">
+        <a href="../commute/" class="ear">
+          <div class="ear-title green">
+            <span>Bay Weather</span>
+            <span id="ear-weather-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>SF (Pac Hts)</span><strong id="ear-sf-temp">--°F</strong></div>
+          <div class="ear-row"><span>Mtn View</span><strong id="ear-mtv-temp">--°F</strong></div>
+          <div class="ear-row"><span>SF Hi / Lo</span><strong id="ear-sf-hilo">-- / --</strong></div>
+        </a>
+
+        <div class="masthead-center">
+          <div class="masthead-kicker">The Crate · Music &amp; Live Sets</div>
+          <h1 class="masthead-title"><a href="../">VIDUR.US</a></h1>
+          <div class="masthead-sub">Long-Form Live Sets, NTS Mixtapes &amp; 90.3 FM KEXP Spins</div>
+        </div>
+
+        <a href="../commute/" class="ear">
+          <div class="ear-title red">
+            <span>SF Outlook</span>
+            <span id="ear-outlook-status" class="ear-badge">LOADING</span>
+          </div>
+          <div class="ear-row"><span>Rain</span><strong id="ear-outlook-rain">--% --</strong></div>
+          <div class="ear-row"><span>UV</span><strong id="ear-outlook-uv">--</strong></div>
+          <div class="ear-row"><span>Sunset</span><strong id="ear-outlook-sunset">--</strong></div>
+        </a>
+      </div>
+
+      <div class="dateline">
+        <span id="gazette-date">SAN FRANCISCO</span>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../">Front Page</a>
+          <a href="../commute/">Commute</a>
+          <a href="../sf/">SF Events</a>
+          <a href="../games/">Games</a>
+          <a href="./" aria-current="page">Crate</a>
+          <a href="../notes/">Build Log</a>
+          <a href="../breathe/">Breathe</a>
+          <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
+        </nav>
+        <span class="dateline-location dateline-right">THE CRATE</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="crate-header" aria-label="Crate overview">
+        <div class="crate-header-copy">
+          <div class="kicker green">No Shorts · No Algorithm · Just Full Sets &amp; Albums</div>
+          <h2 class="headline">The Crate</h2>
+          <p class="deck">
+            Full-length Boiler Room, Cercle, KEXP, Tiny Desk, COLORS, and Mixmag sets pulled from YouTube <span class="mono">UULF</span> long-form feeds, paired with live NTS Radio &amp; Infinite Mixtapes, taste-ranked EDM/UKG · Psych/Indie · Rap/Rage releases, and live KEXP spins.
+          </p>
+        </div>
+
+        <aside class="crate-meta-box" aria-label="Crate inventory">
+          <div class="crate-meta-row"><span>YouTube Sets</span><strong id="meta-yt-count">--</strong></div>
+          <div class="crate-meta-row"><span>NTS Radio &amp; Mixes</span><strong id="meta-nts-count">--</strong></div>
+          <div class="crate-meta-row"><span>Recent Albums</span><strong id="meta-album-count">--</strong></div>
+          <div class="crate-meta-row"><span>Last Pressed</span><strong id="meta-updated">--</strong></div>
+        </aside>
+      </section>
+
+      <section class="crate-controls" aria-label="Filter controls">
+        <div class="crate-tabs" role="tablist" aria-label="Crate sections">
+          <button type="button" class="crate-tab" role="tab" data-tab="all" aria-selected="true">All</button>
+          <button type="button" class="crate-tab" role="tab" data-tab="youtube" aria-selected="false">Live Sets (YouTube)</button>
+          <button type="button" class="crate-tab" role="tab" data-tab="nts" aria-selected="false">NTS Radio &amp; Mixtapes</button>
+          <button type="button" class="crate-tab" role="tab" data-tab="albums" aria-selected="false">Recent Albums</button>
+          <button type="button" class="crate-tab" role="tab" data-tab="kexp" aria-selected="false">KEXP Live</button>
+          <button type="button" class="crate-tab" role="tab" data-tab="saved" aria-selected="false">
+            Saved Crate <span id="saved-tab-count" class="crate-tab-count">(0)</span>
+          </button>
+        </div>
+
+        <div class="crate-subbar">
+          <div id="genre-filters-wrap" class="genre-filters" role="group" aria-label="Filter by genre">
+            <span class="genre-label">Genre:</span>
+            <button type="button" class="genre-pill" data-genre="all" aria-pressed="true">All Genres</button>
+            <button type="button" class="genre-pill" data-genre="edm" aria-pressed="false">EDM / UKG</button>
+            <button type="button" class="genre-pill" data-genre="psych" aria-pressed="false">PSYCH / INDIE</button>
+            <button type="button" class="genre-pill" data-genre="rap" aria-pressed="false">RAP / RAGE</button>
+          </div>
+          <div id="crate-status-note" class="crate-status-note">Loading crate.json…</div>
+        </div>
+      </section>
+
+      <!-- YouTube Live Sets -->
+      <section id="section-youtube" class="crate-section" aria-labelledby="heading-youtube">
+        <h2 id="heading-youtube" class="section-rule">
+          <span>Live Sets · YouTube Long-Form (UULF)</span>
+          <span id="yt-section-count" class="crate-section-sub">Loading…</span>
+        </h2>
+        <div id="yt-grid" class="yt-grid"></div>
+      </section>
+
+      <!-- NTS Radio & Infinite Mixtapes -->
+      <section id="section-nts" class="crate-section" aria-labelledby="heading-nts">
+        <h2 id="heading-nts" class="section-rule">
+          <span>NTS Radio &amp; Infinite Mixtapes</span>
+          <span id="nts-section-count" class="crate-section-sub">Loading…</span>
+        </h2>
+        <div id="nts-grid" class="nts-grid"></div>
+      </section>
+
+      <!-- Recent Albums -->
+      <section id="section-albums" class="crate-section" aria-labelledby="heading-albums">
+        <h2 id="heading-albums" class="section-rule">
+          <span>Recent Albums</span>
+          <span id="album-section-count" class="crate-section-sub">Loading…</span>
+        </h2>
+        <div id="album-grid" class="album-grid"></div>
+      </section>
+
+      <!-- KEXP Live Spins -->
+      <section id="section-kexp" class="crate-section" aria-labelledby="heading-kexp" hidden>
+        <h2 id="heading-kexp" class="section-rule">
+          <span>KEXP 90.3 FM Seattle · Live Spins</span>
+          <span class="crate-section-sub">api.kexp.org/v2/plays/</span>
+        </h2>
+        <div class="kexp-toolbar">
+          <div class="kexp-live-badge">
+            <span class="kexp-dot" aria-hidden="true"></span>
+            <span id="kexp-status-text">Ready to tune in</span>
+          </div>
+          <button type="button" id="kexp-refresh-btn" class="crate-btn crate-btn-sm">↻ Refresh Spins</button>
+        </div>
+        <div id="kexp-list" class="kexp-list"></div>
+      </section>
+
+      <!-- Saved Crate -->
+      <section id="section-saved" class="crate-section" aria-labelledby="heading-saved" hidden>
+        <h2 id="heading-saved" class="section-rule">
+          <span>Saved Crate · Local Shelf</span>
+          <span class="crate-section-sub">Stored in browser localStorage</span>
+        </h2>
+        <div id="saved-container"></div>
+      </section>
+    </main>
+
+    <footer class="colophon">
+      <span>VIDUR.US · THE CRATE</span>
+      <span><a href="../">← BACK TO FRONT PAGE</a></span>
+    </footer>
+  </div>
+
+  <!-- Distraction-free YouTube Embed Modal -->
+  <div id="yt-modal-backdrop" class="crate-modal-backdrop" hidden>
+    <div class="crate-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="crate-modal-head">
+        <div>
+          <div id="modal-kicker" class="crate-modal-kicker">LIVE SET</div>
+          <h3 id="modal-title" class="crate-modal-title">Loading set…</h3>
+        </div>
+        <div class="crate-modal-actions">
+          <button type="button" id="modal-save-btn" class="crate-btn crate-btn-save crate-btn-sm" aria-pressed="false">★ Save</button>
+          <button type="button" id="modal-close-btn" class="crate-btn crate-btn-sm" aria-label="Close player">✕ Close</button>
+        </div>
+      </div>
+      <div class="crate-modal-video">
+        <iframe
+          id="modal-iframe"
+          title="Distraction-free YouTube Live Set Player"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+        ></iframe>
+      </div>
+      <div class="crate-modal-foot">
+        <span>youtube-nocookie.com · No sidebar · No Shorts · No autoplay next</span>
+        <a id="modal-ext-link" href="https://www.youtube.com" target="_blank" rel="noreferrer">Open on YouTube ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Compact Sticky Audio Player Bar (30s Previews + NTS Live Streams) -->
+  <div id="audio-bar" class="audio-bar" hidden aria-live="polite">
+    <div class="audio-bar-inner">
+      <div id="audio-bar-info" class="audio-bar-info">▶ Audio Player</div>
+      <div class="audio-bar-progress" aria-hidden="true">
+        <div id="audio-bar-fill" class="audio-bar-fill"></div>
+      </div>
+      <span id="audio-bar-time" class="audio-bar-time">0s / 30s</span>
+      <button type="button" id="audio-bar-toggle" class="crate-btn crate-btn-sm">❚❚ Pause</button>
+      <button type="button" id="audio-bar-close" class="crate-btn crate-btn-sm" aria-label="Stop audio">✕ Stop</button>
+    </div>
+  </div>
+
+  <script src="../app.js?v=4"></script>
+  <script src="./crate.js?v=4"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      hydrateWeatherEar();
+    });
+  </script>
+</body>
+</html>
