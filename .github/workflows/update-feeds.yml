@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
+
 jobs:
   update-feeds:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -20,17 +25,27 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Fetch latest RSS feeds
-        run: python3 scripts/fetch_feeds.py
-
-      - name: Commit updated feeds.json
+      - name: Fetch latest RSS feeds and SF events
         run: |
-          if git diff --quiet feeds.json; then
+          python3 scripts/fetch_feeds.py || { echo "::warning::fetch_feeds.py failed"; true; }
+          python3 scripts/fetch_sf_events.py || { echo "::warning::fetch_sf_events.py failed"; true; }
+
+      - name: Commit updated data JSONs
+        run: |
+          if git diff --quiet feeds.json events.json; then
             echo "No feed updates"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add feeds.json
-          git commit -m "chore: refresh Morning Wire feeds"
-          git push
+          git add feeds.json events.json
+          git commit -m "chore: refresh Morning Wire and SF Events feeds"
+          for attempt in 1 2 3; do
+            if git pull --rebase --autostash && git push; then
+              exit 0
+            fi
+            echo "::warning::git push attempt ${attempt} failed; retrying..."
+            sleep $((attempt * 3))
+          done
+          echo "::error::git push failed after 3 attempts"
+          exit 1

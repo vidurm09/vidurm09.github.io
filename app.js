@@ -32,6 +32,20 @@ function escapeHtml(str) {
     .replace(/'/g, "&#39;");
 }
 
+function safeHttpUrl(raw, fallback = "") {
+  const trimmed = typeof raw === "string" ? raw.trim() : "";
+  if (!trimmed) return fallback;
+  try {
+    const parsed = new URL(trimmed);
+    if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+      return parsed.href;
+    }
+  } catch (_) {
+    // Reject malformed or non-HTTP(S) URLs
+  }
+  return fallback;
+}
+
 function weatherCodeLabel(code) {
   if (code === 0) return "Clear";
   if (code <= 3) return "Partly Cloudy";
@@ -76,7 +90,7 @@ function setGazetteDateline() {
   const compact = typeof window !== "undefined" && window.innerWidth < 640;
   const formatted = now.toLocaleDateString("en-US", compact
     ? { timeZone: "America/Los_Angeles", weekday: "short", month: "short", day: "numeric" }
-    : { timeZone: "America/Los_Angeles", weekday: "long", month: "long", day: "numeric", year: "numeric" }
+    : { timeZone: "America/Los_Angeles", weekday: "short", month: "short", day: "numeric", year: "numeric" }
   );
   el.textContent = formatted.toUpperCase();
 }
@@ -93,34 +107,42 @@ async function fetchCityWeather(loc) {
     timezone: "America/Los_Angeles",
     forecast_days: "1"
   });
-  const res = await fetch(`https://api.open-meteo.com/v1/forecast?${params.toString()}`);
-  if (!res.ok) throw new Error(`Weather HTTP ${res.status}`);
-  const data = await res.json();
-  const precipMm = Number(data.current.precipitation || 0);
-  const precipProb = Math.round(
-    (data.daily && data.daily.precipitation_probability_max && data.daily.precipitation_probability_max[0]) || 0
-  );
-  const uvNow = Math.round(Number(data.current.uv_index || 0));
-  const uvMax = Math.round(
-    (data.daily && data.daily.uv_index_max && data.daily.uv_index_max[0]) || uvNow
-  );
-  const sunset = formatSunsetShort(data.daily && data.daily.sunset && data.daily.sunset[0]);
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 8000);
+  try {
+    const res = await fetch(`https://api.open-meteo.com/v1/forecast?${params.toString()}`, {
+      signal: controller.signal
+    });
+    if (!res.ok) throw new Error(`Weather HTTP ${res.status}`);
+    const data = await res.json();
+    const precipMm = Number(data.current.precipitation || 0);
+    const precipProb = Math.round(
+      (data.daily && data.daily.precipitation_probability_max && data.daily.precipitation_probability_max[0]) || 0
+    );
+    const uvNow = Math.round(Number(data.current.uv_index || 0));
+    const uvMax = Math.round(
+      (data.daily && data.daily.uv_index_max && data.daily.uv_index_max[0]) || uvNow
+    );
+    const sunset = formatSunsetShort(data.daily && data.daily.sunset && data.daily.sunset[0]);
 
-  return {
-    temp: Math.round(data.current.temperature_2m),
-    feelsLike: Math.round(data.current.apparent_temperature),
-    wind: Math.round(data.current.wind_speed_10m),
-    condition: weatherCodeLabel(data.current.weather_code),
-    high: Math.round(data.daily.temperature_2m_max[0]),
-    low: Math.round(data.daily.temperature_2m_min[0]),
-    precipProb,
-    precipMm,
-    precipIntensity: precipIntensityLabel(precipMm, precipProb),
-    uvNow,
-    uvMax,
-    sunset,
-    hourlyTemps: (data.hourly.temperature_2m || []).slice(8, 21).map((v) => Math.round(v))
-  };
+    return {
+      temp: Math.round(data.current.temperature_2m),
+      feelsLike: Math.round(data.current.apparent_temperature),
+      wind: Math.round(data.current.wind_speed_10m),
+      condition: weatherCodeLabel(data.current.weather_code),
+      high: Math.round(data.daily.temperature_2m_max[0]),
+      low: Math.round(data.daily.temperature_2m_min[0]),
+      precipProb,
+      precipMm,
+      precipIntensity: precipIntensityLabel(precipMm, precipProb),
+      uvNow,
+      uvMax,
+      sunset,
+      hourlyTemps: (data.hourly.temperature_2m || []).slice(8, 21).map((v) => Math.round(v))
+    };
+  } finally {
+    clearTimeout(timer);
+  }
 }
 
 function hydrateOutlookEar(sf, isLive) {
@@ -216,6 +238,7 @@ async function fetchTransitArrivals(stopIds) {
       const meta = VIDUR_CONFIG.defaultStops.find((s) => s.id === String(item.stopId));
       const mins = (item.estimatedArrivalTimes || [])
         .map((ts) => Math.max(0, Math.round((new Date(ts).getTime() - now) / 60000)))
+        .filter(Number.isFinite)
         .slice(0, 2);
       return {
         id: String(item.stopId),
@@ -298,3 +321,9 @@ function renderSparklineSvg(temps, strokeColor, sharedRange) {
 document.addEventListener("DOMContentLoaded", () => {
   setGazetteDateline();
 });
+
+if ("serviceWorker" in navigator && window.location.protocol.startsWith("http")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("/sw.js").catch(() => {});
+  });
+}

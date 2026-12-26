@@ -6,7 +6,13 @@
   <title>Commute — VIDUR.US</title>
   <meta name="description" content="Live San Francisco & Mountain View weather alongside configurable SF Muni arrivals for 1626 Pierce St." />
   <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
-  <link rel="stylesheet" href="../styles.css" />
+  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
+  <meta name="theme-color" content="#f5f0e4" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="VIDUR.US" />
+  <link rel="stylesheet" href="../styles.css?v=4" />
 </head>
 <body>
   <div class="page page-commute">
@@ -40,15 +46,16 @@
       </div>
 
       <div class="dateline">
-        <span id="gazette-date">SAN FRANCISCO EDITION</span>
+        <span id="gazette-date">SAN FRANCISCO</span>
         <nav class="nav-links" aria-label="Primary">
           <a href="../">Front Page</a>
           <a href="./" aria-current="page">Commute</a>
+          <a href="../sf/">SF Events</a>
           <a href="../notes/">Build Log</a>
           <a href="../breathe/">Breathe</a>
           <a href="https://github.com/vidurm09" target="_blank" rel="noreferrer" class="nav-github">GitHub ↗</a>
         </nav>
-        <span id="feed-mode-label" class="dateline-right" aria-live="polite">CHECKING TRANSIT.VIDUR.US</span>
+        <span id="feed-mode-label" class="dateline-location dateline-right" aria-live="polite">CHECKING TRANSIT.VIDUR.US</span>
       </div>
     </header>
 
@@ -142,7 +149,7 @@
     </footer>
   </div>
 
-  <script src="../app.js"></script>
+  <script src="../app.js?v=4"></script>
   <script>
     const STORAGE_KEY = "vidur_pierce_stops_v1";
     const initialLineParam = new URLSearchParams(window.location.search).get("line");
