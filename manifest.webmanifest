@@ -54,6 +54,20 @@
       "description": "San Francisco & Bay Area electronic shows and local events",
       "url": "/sf/",
       "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Games",
+      "short_name": "Games",
+      "description": "SF MapTap and F1 Circuit Silhouette",
+      "url": "/games/",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "The Crate",
+      "short_name": "The Crate",
+      "description": "Curated music listening crate",
+      "url": "/crate/",
+      "icons": [{ "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" }]
     }
   ]
 }
