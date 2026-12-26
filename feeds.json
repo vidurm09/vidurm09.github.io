@@ -1,6 +1,51 @@
 {
-  "updatedAt": "2026-12-26T01:40:08.671702+00:00",
+  "updatedAt": "2026-12-26T02:51:45.150689+00:00",
   "items": [
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Rams, Seahawks tied 10-10 at halftime on Christmas night",
+      "deck": "Los Angeles got a 31-yard field goal as time expired in the second quarter to tie the game.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-seahawks-tied-10-10-at-halftime-on-christmas-night",
+      "publishedAt": "2026-12-26T02:47:17+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Mike Pettine moves upstairs for final three Cowboys games",
+      "deck": "The Cowboys are cooked for 2026.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-pettine-moves-upstairs-for-final-three-cowboys-games",
+      "publishedAt": "2026-12-26T02:30:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Brian Schottenheimer admits \"scout team packet\" of Jaguars plays was left on bench before Frisco Bowl",
+      "deck": "At a time when the status of Cowboys coach Brian Schottenheimer is undecided at best, someone on his staff got sloppy.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-admits-scout-team-packet-of-jaguars-plays-was-left-on-bench-before-frisco-bowl",
+      "publishedAt": "2026-12-26T02:14:19+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+      "deck": "Article URL: https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6 Comments URL: https://news.ycombinator.com/item?id=51056347 Points: 5 # Comments: 2",
+      "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-26T01:55:21+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Zaire Franklin denies cheap shot on Kyle Monangai",
+      "deck": "Friday's win by the Bears over the Packers came with a cost.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-denies-cheap-shot-on-kyle-monangai",
+      "publishedAt": "2026-12-26T01:54:30+00:00"
+    },
     {
       "cat": "NFL",
       "tag": "NFL",
@@ -32,8 +77,17 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
+      "title": "Thin NbP wires outperform copper in computer chips \u2013 ASM International",
+      "deck": "Article URL: https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/ Comments URL: https://news.ycombinator.com/item?id=51055742 Points: 7 #\u2026",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "publishedAt": "2026-12-26T00:39:14+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
       "title": "Dolphin Progress Release 2612",
-      "deck": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 6 # Comments: 1",
+      "deck": "Article URL: https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/ Comments URL: https://news.ycombinator.com/item?id=51055724 Points: 38 # Comments: 7",
       "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
       "publishedAt": "2026-12-26T00:37:41+00:00"
     },
@@ -42,7 +96,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Bash is the only tool a coding agent needs",
-      "deck": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 26 # Comments: 20",
+      "deck": "Article URL: https://ytimesy.com/blog/bash-only Comments URL: https://news.ycombinator.com/item?id=51055600 Points: 66 # Comments: 54",
       "url": "https://ytimesy.com/blog/bash-only",
       "publishedAt": "2026-12-26T00:25:10+00:00"
     },
@@ -51,7 +105,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Hardening Neural Networks for Space",
-      "deck": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 6 # Comments: 0",
+      "deck": "Article URL: https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/ Comments URL: https://news.ycombinator.com/item?id=51055548 Points: 14 # Comments: 0",
       "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
       "publishedAt": "2026-12-26T00:19:57+00:00"
     },
@@ -105,7 +159,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Evil Attractor States in LLMs",
-      "deck": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 36 #\u2026",
+      "deck": "Article URL: https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms Comments URL: https://news.ycombinator.com/item?id=51054983 Points: 78 #\u2026",
       "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
       "publishedAt": "2026-12-25T23:17:07+00:00"
     },
@@ -132,7 +186,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "150 Years of the Telephone",
-      "deck": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 46 # Comments: 11",
+      "deck": "Article URL: https://spectrum.ieee.org/ieee-150-years-telephone Comments URL: https://news.ycombinator.com/item?id=51054657 Points: 53 # Comments: 13",
       "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
       "publishedAt": "2026-12-25T22:34:07+00:00"
     },
@@ -155,33 +209,6 @@
       "publishedAt": "2026-12-25T22:15:00+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Patriots list Tommy DeVito, Rhamondre Stevenson as questionable",
-      "deck": "Patriots quarterback Tommy DeVito will carry a questionable designation into Sunday's game against the Jets.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-list-tommy-devito-rhamondre-stevenson-as-questionable",
-      "publishedAt": "2026-12-25T21:42:59+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Lions clinch playoff berth due to Packers loss",
-      "deck": "The Lions will take the field on Monday night knowing that they will be in the postseason.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-clinch-playoff-berth-due-to-packers-loss",
-      "publishedAt": "2026-12-25T21:33:26+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Mike Evans, Deebo Samuel ruled out for Sunday",
-      "deck": "The 49ers will be without both wideouts against the Chiefs",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-evans-deebo-samuel-ruled-out-for-sunday",
-      "publishedAt": "2026-12-25T21:16:27+00:00"
-    },
-    {
       "cat": "TECH",
       "tag": "MAKER \u00b7 TECH",
       "source": "Adafruit",
@@ -200,29 +227,11 @@
       "publishedAt": "2026-12-25T21:00:07+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Kyle Monangai injured when Zaire Franklin twists his leg after the play was over",
-      "deck": "The Bears were furious at the Packers' linebacker after the play.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kyle-monangai-injured-when-zaire-franklin-twists-his-leg-after-the-play-was-over",
-      "publishedAt": "2026-12-25T20:59:59+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Recreation of the EIM-1 wedding alignment incident",
-      "deck": "Article URL: https://heartofthelake.art/ Comments URL: https://news.ycombinator.com/item?id=51053701 Points: 42 # Comments: 36",
-      "url": "https://heartofthelake.art/",
-      "publishedAt": "2026-12-25T20:44:57+00:00"
-    },
-    {
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "deck": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 113 # Comments: 52",
+      "deck": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 124 # Comments: 57",
       "url": "https://github.com/daedlock/hyperbox",
       "publishedAt": "2026-12-25T20:26:59+00:00"
     },
@@ -231,7 +240,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "I Built a Ruby Compiler",
-      "deck": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 94 # Comments: 54",
+      "deck": "Article URL: https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/ Comments URL: https://news.ycombinator.com/item?id=51053272 Points: 107 # Comments: 59",
       "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
       "publishedAt": "2026-12-25T20:05:39+00:00"
     },
@@ -249,7 +258,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
-      "deck": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 199 # Comments: 119",
+      "deck": "Article URL: https://twitter.com/_sholtodouglas/status/2136543791209455758 Comments URL: https://news.ycombinator.com/item?id=51053188 Points: 233 # Comments: 134",
       "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
       "publishedAt": "2026-12-25T19:58:31+00:00"
     },
@@ -267,7 +276,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Hy4.1 Flash",
-      "deck": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 107 # Comments: 15",
+      "deck": "Article URL: https://github.com/Tencent-Hunyuan/Hy4.1-flash Comments URL: https://news.ycombinator.com/item?id=51053113 Points: 119 # Comments: 22",
       "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
       "publishedAt": "2026-12-25T19:50:33+00:00"
     },
@@ -285,7 +294,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "deck": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 120 # Comments: 5",
+      "deck": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 127 # Comments: 5",
       "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
       "publishedAt": "2026-12-25T18:32:19+00:00"
     },
@@ -294,7 +303,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Challenging projects every programmer should try (2019)",
-      "deck": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 127 # Comments: 61",
+      "deck": "Article URL: https://austinhenley.com/blog/challengingprojects.html Comments URL: https://news.ycombinator.com/item?id=51052301 Points: 133 # Comments: 69",
       "url": "https://austinhenley.com/blog/challengingprojects.html",
       "publishedAt": "2026-12-25T18:26:27+00:00"
     },
@@ -303,7 +312,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Freenet 1.0",
-      "deck": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 718 # Comments: 239",
+      "deck": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 769 # Comments: 260",
       "url": "https://freenet.org/about/news/freenet-1-0/",
       "publishedAt": "2026-12-25T18:01:56+00:00"
     },
@@ -315,15 +324,6 @@
       "deck": "Although the Perseverance rover has stolen much of the limelight the past years as it trundled over the surface of Mars alongside its Ingenuity helicopter buddy, the\u2026",
       "url": "https://hackaday.com/2026/12/25/the-curiosity-rover-becomes-longest-operating-mars-surface-mission/",
       "publishedAt": "2026-12-25T18:00:25+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "What makes a quantum programming language?",
-      "deck": "Article URL: https://abhamra.com/blog/what-makes-a-quantum-pl/ Comments URL: https://news.ycombinator.com/item?id=51052017 Points: 45 # Comments: 10",
-      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
-      "publishedAt": "2026-12-25T17:59:16+00:00"
     },
     {
       "cat": "MUSIC",
