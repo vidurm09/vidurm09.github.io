@@ -15,7 +15,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -267,6 +267,100 @@ TAG_RE = re.compile(r"<[^>]+>")
 ILLEGAL_XML_RE = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\ufffe\uffff]")
 BOILERPLATE_RE = re.compile(r"\s*The post\s+.+?\s+appeared first on\s+.*$", re.IGNORECASE)
 YOUTUBE_ID_RE = re.compile(r"^[A-Za-z0-9_-]{11}$")
+
+MAX_RELEASE_AGE_DAYS = 550  # ~18 months
+OFF_GENRE_PRIMARY = {
+    "pop", "country", "holiday", "christmas", "soundtrack", "classical",
+    "comedy", "children's music", "christian", "gospel", "k-pop", "latin",
+    "latino", "música mexicana", "singer/songwriter", "folk", "spoken word",
+    "anime", "j-pop", "easy listening", "vocal", "new age",
+}
+HARD_BLOCK_GENRE_PARTS = ("holiday", "christmas", "soundtrack", "comedy", "children", "classical", "spoken word")
+SOFT_BLOCK_GENRE_PARTS = ("holiday", "christmas", "soundtrack", "country", "folk", "singer/songwriter")
+LANE_ALLOWED_PRIMARY_GENRES: dict[str, set[str]] = {
+    "EDM / UKG": {
+        "electronic", "dance", "house", "techno", "drum & bass", "dubstep",
+        "ambient", "trance", "garage", "breakbeat", "club", "downtempo",
+    },
+    "PSYCH / INDIE": {
+        "alternative", "indie", "indie rock", "rock", "psychedelic", "punk",
+        "shoegaze", "electronic", "britpop", "post-punk", "hard rock",
+    },
+    "RAGE / TRAP": {"hip-hop/rap", "hip-hop", "rap"},
+    "RAP": {"hip-hop/rap", "hip-hop", "rap"},
+}
+COMPILATION_TITLE_RE = re.compile(
+    r"\b(?:greatest\s+hits|very\s+best\s+of|best\s+of\b|essential\s+|anthology|collected\s+works|remastered\s+edition|\d{2}th\s+anniversary)\b",
+    re.IGNORECASE,
+)
+NON_RELEASE_RSS_RE = re.compile(
+    r"^(?:the number ones:|we've got a file on you:|status ain't hood:|watch\b|tour\b|festival\b|best songs of\b|year in review\b)",
+    re.IGNORECASE,
+)
+ARTIST_STOPWORDS = {"the", "and", "feat", "ft", "with", "x"}
+STALE_BAD_ARTISTS = {"*nsync", "electric light orchestra", "noah kahan", "sondre lerche"}
+
+
+def is_recent_release(release_date: str | None, max_age_days: int = MAX_RELEASE_AGE_DAYS) -> bool:
+    raw = str(release_date or "").strip()
+    if not raw:
+        return True
+    try:
+        if len(raw) >= 10 and raw[4] == "-" and raw[7] == "-":
+            rel = date.fromisoformat(raw[:10])
+        elif len(raw) >= 4 and raw[:4].isdigit():
+            rel = date(int(raw[:4]), 7, 1)
+        else:
+            return True
+    except ValueError:
+        return True
+    cutoff = datetime.now(timezone.utc).date() - timedelta(days=max_age_days)
+    return rel >= cutoff
+
+
+def is_compilation_title(title: str | None) -> bool:
+    return bool(COMPILATION_TITLE_RE.search(str(title or "")))
+
+
+def primary_genre_matches_lane(primary_genre: str | None, lane: str, artist_title_score: int = 0) -> bool:
+    pg = str(primary_genre or "").strip().lower()
+    if not pg:
+        return True
+    if artist_title_score >= 10:
+        return not any(part in pg for part in HARD_BLOCK_GENRE_PARTS)
+    if pg in OFF_GENRE_PRIMARY or any(part in pg for part in SOFT_BLOCK_GENRE_PARTS):
+        return False
+    allowed = LANE_ALLOWED_PRIMARY_GENRES.get(lane, set())
+    if not allowed:
+        return True
+    return any(tok in pg for tok in allowed)
+
+
+def _artist_tokens(name: str) -> list[str]:
+    return [
+        tok for tok in re.findall(r"[a-z0-9]+", (name or "").lower())
+        if len(tok) >= 2 and tok not in ARTIST_STOPWORDS
+    ]
+
+
+def artist_tokens_match(expected_artist: str, found_artist: str) -> bool:
+    exp_compact = re.sub(r"[^a-z0-9]+", "", (expected_artist or "").lower())
+    fnd_compact = re.sub(r"[^a-z0-9]+", "", (found_artist or "").lower())
+    if not exp_compact:
+        return True
+    if not fnd_compact:
+        return False
+    if exp_compact in fnd_compact or fnd_compact in exp_compact:
+        return True
+    exp_tokens = _artist_tokens(expected_artist)
+    fnd_tokens = set(_artist_tokens(found_artist))
+    if not exp_tokens:
+        return True
+    return any(tok in fnd_tokens for tok in exp_tokens)
+
+
+def normalize_artist_key(artist: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "", (artist or "").lower())
 
 
 def _compile_taste_rules() -> dict[str, list[tuple[re.Pattern[str], int]]]:
@@ -713,11 +807,16 @@ def lookup_album_preview(collection_id: str) -> tuple[str, str]:
     return "", ""
 
 
-def enrich_via_itunes(query: str) -> dict | None:
-    """Enrich an RSS-discovered release via iTunes Search API for artwork & 30s preview."""
+def enrich_via_itunes(
+    query: str,
+    expected_artist: str = "",
+    target_lane: str = "",
+    require_recent: bool = True,
+) -> dict | None:
+    """Enrich an RSS-discovered release via iTunes Search API with strict artist/genre/recency checks."""
     try:
         time.sleep(ITUNES_PACE_SECONDS)
-        q = urllib.parse.urlencode({"term": query, "media": "music", "entity": "song", "limit": "3"})
+        q = urllib.parse.urlencode({"term": query, "media": "music", "entity": "song", "limit": "6"})
         data = http_get_json(f"https://itunes.apple.com/search?{q}", timeout=8)
         results = (data.get("results") or []) if isinstance(data, dict) else []
         for row in results:
@@ -727,16 +826,27 @@ def enrich_via_itunes(query: str) -> dict | None:
             title = clean_text(row.get("collectionName") or row.get("trackName"), 100)
             if not artist or not title:
                 continue
+            if expected_artist and not artist_tokens_match(expected_artist, artist):
+                continue
+            if is_compilation_title(title):
+                continue
+            release_date = (row.get("releaseDate") or "")[:10]
+            if require_recent and release_date and not is_recent_release(release_date):
+                continue
+            primary_genre = clean_text(row.get("primaryGenreName"), 40)
+            _, art_score = score_taste(f"{artist} {title}")
+            if target_lane and not primary_genre_matches_lane(primary_genre, target_lane, art_score):
+                continue
             return {
                 "collectionId": str(row.get("collectionId") or row.get("trackId") or "").strip(),
                 "artist": artist,
                 "title": title,
-                "releaseDate": (row.get("releaseDate") or "")[:10],
+                "releaseDate": release_date,
                 "artworkUrl": upgrade_artwork(row.get("artworkUrl100")),
                 "previewUrl": sanitize_url(row.get("previewUrl")),
                 "previewTrack": clean_text(row.get("trackName"), 80),
                 "appleMusicUrl": sanitize_url(row.get("collectionViewUrl")) or apple_search_url(artist, title),
-                "primaryGenre": clean_text(row.get("primaryGenreName"), 40),
+                "primaryGenre": primary_genre,
             }
     except Exception:
         pass
@@ -757,14 +867,23 @@ def fetch_apple_charts_candidates() -> list[dict]:
         title = clean_text(row.get("name"), 100)
         if not artist or not title:
             continue
+        if is_compilation_title(title):
+            continue
         genre_names = [
             g.get("name", "")
             for g in (row.get("genres") or [])
-            if isinstance(g, dict) and g.get("name")
+            if isinstance(g, dict) and g.get("name") and g.get("name").lower() != "music"
         ]
         joined_genres = " ".join(genre_names)
         genre, score = score_taste(f"{artist} {title} {joined_genres}")
         if score <= 0:
+            continue
+        _, artist_score = score_taste(f"{artist} {title}")
+        primary_genre = genre_names[0] if genre_names else ""
+        if primary_genre and not primary_genre_matches_lane(primary_genre, genre, artist_score):
+            continue
+        release_date = (row.get("releaseDate") or "")[:10]
+        if release_date and score < 10 and not is_recent_release(release_date):
             continue
         candidates.append(
             {
@@ -774,7 +893,7 @@ def fetch_apple_charts_candidates() -> list[dict]:
                 "title": title,
                 "genre": genre,
                 "score": score,
-                "releaseDate": (row.get("releaseDate") or "")[:10],
+                "releaseDate": release_date,
                 "artworkUrl": upgrade_artwork(row.get("artworkUrl100")),
                 "previewUrl": "",
                 "previewTrack": "",
@@ -831,6 +950,9 @@ def fetch_rss_feed_candidates(cfg: dict) -> list[dict]:
             or node.findtext(f"{ATOM_NS}title")
             or ""
         )
+        cleaned_raw = clean_text(raw_title, max_len=140)
+        if NON_RELEASE_RSS_RE.search(cleaned_raw):
+            continue
         desc = (
             node.findtext("description")
             or node.findtext(f"{ATOM_NS}summary")
@@ -844,8 +966,8 @@ def fetch_rss_feed_candidates(cfg: dict) -> list[dict]:
             or ""
         )
 
-        artist, rel_title = parse_rss_release_title(raw_title)
-        if not rel_title:
+        artist, rel_title = parse_rss_release_title(cleaned_raw)
+        if not rel_title or is_compilation_title(rel_title):
             continue
 
         # Skip obvious non-release listicles/tour news unless strongly matched
@@ -860,6 +982,7 @@ def fetch_rss_feed_candidates(cfg: dict) -> list[dict]:
                 "id": "",
                 "collectionId": "",
                 "artist": artist or cfg["name"],
+                "expectedArtist": artist,
                 "title": rel_title,
                 "searchQuery": search_query,
                 "genre": genre,
@@ -937,8 +1060,17 @@ def build_balanced_albums(
     cached_by_key: dict[tuple[str, str], dict] = {}
     existing_by_genre: dict[str, list[dict]] = {g: [] for g in ALBUM_QUOTAS}
     for alb in existing_list:
+        alb_artist_lc = str(alb.get("artist") or "").strip().lower()
+        alb_title = str(alb.get("title") or "")
+        if alb_artist_lc in STALE_BAD_ARTISTS or is_compilation_title(alb_title):
+            continue
         g = alb.get("genre")
-        if g in existing_by_genre and alb.get("source") != "Curated Crate":
+        alb_rel_date = str(alb.get("releaseDate") or "").strip()
+        if (
+            g in existing_by_genre
+            and alb.get("source") != "Curated Crate"
+            and (not alb_rel_date or is_recent_release(alb_rel_date))
+        ):
             existing_by_genre[g].append(alb)
         if alb.get("artworkUrl") or alb.get("previewUrl"):
             raw_id = str(alb.get("id") or "")
@@ -946,7 +1078,7 @@ def build_balanced_albums(
                 cid = raw_id.removeprefix("alb:")
                 if cid and not cid.startswith("sample-"):
                     cached_by_col_id[cid] = alb
-            key = (str(alb.get("artist") or "").lower(), str(alb.get("title") or "").lower())
+            key = (alb_artist_lc, alb_title.lower())
             if key[0] and key[1]:
                 cached_by_key[key] = alb
 
@@ -958,6 +1090,7 @@ def build_balanced_albums(
 
     final_albums: list[dict] = []
     seen_keys: set[str] = set()
+    seen_artists: set[str] = set()
     fallbacks_by_genre: dict[str, list[dict]] = {g: [] for g in ALBUM_QUOTAS}
     for fb in fallback_albums():
         fallbacks_by_genre[fb["genre"]].append(fb)
@@ -975,6 +1108,10 @@ def build_balanced_albums(
         for cand in ranked:
             if len(selected_for_genre) >= quota or enriched_attempts >= quota * 3:
                 break
+
+            cand_artist_key = normalize_artist_key(cand.get("artist", ""))
+            if cand_artist_key and cand_artist_key in seen_artists:
+                continue
 
             enriched_attempts += 1
             artist = cand["artist"]
@@ -998,7 +1135,11 @@ def build_balanced_albums(
                 else:
                     preview_url, preview_track = lookup_album_preview(col_id)
             elif cand.get("needsItunesSearch"):
-                if cached and (cached.get("artworkUrl") or cached.get("previewUrl")):
+                if (
+                    cached
+                    and (cached.get("artworkUrl") or cached.get("previewUrl"))
+                    and (not cached.get("releaseDate") or is_recent_release(cached.get("releaseDate")))
+                ):
                     cached_id = str(cached.get("id") or "")
                     if cached_id.startswith("alb:") and not cached_id.startswith("alb:sample-"):
                         col_id = cached_id.removeprefix("alb:") or col_id
@@ -1010,7 +1151,12 @@ def build_balanced_albums(
                     release_date = cached.get("releaseDate") or release_date
                     apple_url = sanitize_url(cached.get("appleMusicUrl")) or apple_url
                 else:
-                    hit = enrich_via_itunes(cand.get("searchQuery") or f"{artist} {title}")
+                    hit = enrich_via_itunes(
+                        cand.get("searchQuery") or f"{artist} {title}",
+                        expected_artist=cand.get("expectedArtist", ""),
+                        target_lane=genre,
+                        require_recent=True,
+                    )
                     if not hit:
                         continue
                     col_id = hit["collectionId"] or col_id
@@ -1031,10 +1177,13 @@ def build_balanced_albums(
                         if genre == "RAGE / TRAP" and re_genre != "RAGE / TRAP":
                             continue
 
+            artist_key = normalize_artist_key(artist)
             dedup_key = f"{artist.lower()}::{title.lower()}"
-            if dedup_key in seen_keys:
+            if dedup_key in seen_keys or (artist_key and artist_key in seen_artists):
                 continue
             seen_keys.add(dedup_key)
+            if artist_key:
+                seen_artists.add(artist_key)
 
             selected_for_genre.append(
                 {
@@ -1056,20 +1205,56 @@ def build_balanced_albums(
         for prev in existing_by_genre[genre]:
             if len(selected_for_genre) >= quota:
                 break
-            dedup_key = f"{str(prev.get('artist') or '').lower()}::{str(prev.get('title') or '').lower()}"
-            if dedup_key in seen_keys:
+            prev_artist = str(prev.get("artist") or "")
+            prev_artist_key = normalize_artist_key(prev_artist)
+            dedup_key = f"{prev_artist.lower()}::{str(prev.get('title') or '').lower()}"
+            if dedup_key in seen_keys or (prev_artist_key and prev_artist_key in seen_artists):
                 continue
             seen_keys.add(dedup_key)
+            if prev_artist_key:
+                seen_artists.add(prev_artist_key)
             selected_for_genre.append(prev)
 
         for fb in fallbacks_by_genre[genre]:
             if len(selected_for_genre) >= quota:
                 break
-            dedup_key = f"{fb['artist'].lower()}::{fb['title'].lower()}"
-            if dedup_key in seen_keys:
+            fb_artist = fb["artist"]
+            fb_title = fb["title"]
+            fb_artist_key = normalize_artist_key(fb_artist)
+            dedup_key = f"{fb_artist.lower()}::{fb_title.lower()}"
+            if dedup_key in seen_keys or (fb_artist_key and fb_artist_key in seen_artists):
                 continue
+            entry = dict(fb)
+            if not entry.get("artworkUrl") or not entry.get("previewUrl"):
+                cached_fb = cached_by_key.get((fb_artist.lower(), fb_title.lower()))
+                if cached_fb and (cached_fb.get("artworkUrl") or cached_fb.get("previewUrl")):
+                    cached_id = str(cached_fb.get("id") or "")
+                    if cached_id.startswith("alb:") and not cached_id.startswith("alb:sample-"):
+                        entry["id"] = cached_id
+                    entry["artworkUrl"] = sanitize_url(cached_fb.get("artworkUrl")) or entry.get("artworkUrl", "")
+                    entry["previewUrl"] = sanitize_url(cached_fb.get("previewUrl")) or entry.get("previewUrl", "")
+                    entry["previewTrack"] = cached_fb.get("previewTrack") or entry.get("previewTrack", "")
+                    entry["releaseDate"] = cached_fb.get("releaseDate") or entry.get("releaseDate", "")
+                    entry["appleMusicUrl"] = sanitize_url(cached_fb.get("appleMusicUrl")) or entry.get("appleMusicUrl", "")
+                else:
+                    hit = enrich_via_itunes(
+                        f"{fb_artist} {fb_title}",
+                        expected_artist=fb_artist,
+                        target_lane="",
+                        require_recent=False,
+                    )
+                    if hit:
+                        if hit.get("collectionId"):
+                            entry["id"] = f"alb:{hit['collectionId']}"
+                        entry["artworkUrl"] = hit["artworkUrl"] or entry.get("artworkUrl", "")
+                        entry["previewUrl"] = hit["previewUrl"] or entry.get("previewUrl", "")
+                        entry["previewTrack"] = hit["previewTrack"] or entry.get("previewTrack", "")
+                        entry["releaseDate"] = hit["releaseDate"] or entry.get("releaseDate", "")
+                        entry["appleMusicUrl"] = hit["appleMusicUrl"] or entry.get("appleMusicUrl", "")
             seen_keys.add(dedup_key)
-            selected_for_genre.append(fb)
+            if fb_artist_key:
+                seen_artists.add(fb_artist_key)
+            selected_for_genre.append(entry)
 
         final_albums.extend(selected_for_genre)
 
