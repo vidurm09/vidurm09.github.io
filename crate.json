@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T12:45:05.062710+00:00",
+  "updatedAt": "2026-12-27T21:55:32.582095+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 CHANEL BEADS (R)",
-      "subtitle": "The Shane Lavers-fronted NYC indie group return to the NTS airwaves.",
+      "title": "NTS 1 Live \u00b7 VIBRATIONS FOR A BETTER WORLD W/ AOKI TAKAMASA (R)",
+      "subtitle": "Sticky Groove for Every Direction.",
       "slug": "live-1",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/23d01ee8-0435-4ec8-836a-0c1a4288d612_1774915200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/46e445a7-09f3-4183-9685-a721c7c7b29a_1731369600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 IN FOCUS: KING SUNNY ADE (R)",
-      "subtitle": "Nigerian musician King Sunny Ade enjoys royal status from two monarchies \u2013 firstly due to his birth into Yoruba\u2026",
+      "title": "NTS 2 Live \u00b7 Miles Davis at 100: Life After Miles (R)",
+      "subtitle": "The series closes with music from the wider Miles Davis universe, spotlighting players who passed through his bands\u2026",
       "slug": "live-2",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/923b25fd-0d34-4d95-88a5-f2b50a32c786_1774915200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/e1716cc8-351b-4315-a592-ab785044f752_1779840000.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -325,6 +325,19 @@
   ],
   "albums": [
     {
+      "id": "alb:1884132534",
+      "artist": "SleepTherapy",
+      "title": "Thunderstorms For Sleep",
+      "genre": "EDM / UKG",
+      "releaseDate": "2026-03-03",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/81/72/6f8172ee-774c-2a59-7583-f7c736676694/992014.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/39/cf/3b39cf9b-64b5-6013-297d-8d36332f17bd/mzaf_2046314568466080883.plus.aac.p.m4a",
+      "previewTrack": "Thunderstorms To Sleep pt. 1",
+      "appleMusicUrl": "https://music.apple.com/us/album/thunderstorms-for-sleep/1884132534",
+      "spotifySearchUrl": "https://open.spotify.com/search/SleepTherapy%20Thunderstorms%20For%20Sleep",
+      "source": "Apple Music Charts"
+    },
+    {
       "id": "alb:1884730177",
       "artist": "Prospa",
       "title": "Free Your Mind",
@@ -387,19 +400,6 @@
       "previewTrack": "I Guess We're Not The Same",
       "appleMusicUrl": "https://music.apple.com/us/album/i-guess-were-not-the-same/1837402685?i=1837402879&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Sammy%20Virji%20Same%20Day%20Cleaning",
-      "source": "Curated Crate"
-    },
-    {
-      "id": "alb:1789395243",
-      "artist": "ANOTR",
-      "title": "On A Trip",
-      "genre": "EDM / UKG",
-      "releaseDate": "2025-01-31",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/ea/a0/c2eaa0de-9a41-8aa5-e500-8c1a283899d0/198704312908_Cover.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/8b/15/378b1570-9cb9-a9c4-9e9c-89db01ecfda5/mzaf_7622684842988564036.plus.aac.p.m4a",
-      "previewTrack": "SET IT ON FIRE",
-      "appleMusicUrl": "https://music.apple.com/us/album/set-it-on-fire/1789395243?i=1789395886&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/ANOTR%20On%20A%20Trip",
       "source": "Curated Crate"
     },
     {
@@ -468,17 +468,17 @@
       "source": "Pitchfork Reviews"
     },
     {
-      "id": "alb:6846937694",
-      "artist": "Petey USA",
-      "title": "oooo",
+      "id": "alb:6803308437",
+      "artist": "Yuma Koda",
+      "title": "Amid Kinos",
       "genre": "PSYCH / INDIE",
-      "releaseDate": "2026-12-22",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/39/57/81395778-6660-636a-9f8e-1dd9a3785300/0f5fe20a-0f96-4ab9-bedc-443628bc4239.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/54/94/2d54946f-8e32-117c-16bb-55d1bbd67e32/mzaf_3435781589375340596.plus.aac.p.m4a",
-      "previewTrack": "Lighthouse",
-      "appleMusicUrl": "https://music.apple.com/us/album/lighthouse/6846937694?i=6846937885&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/Petey%20USA%20oooo",
-      "source": "Stereogum"
+      "releaseDate": "2026-10-02",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/cf/18/40cf1899-d6c1-863c-68b7-0053907e8346/4580789784729.png/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/14/58/a2145892-adda-a007-546e-53b233bb29ce/mzaf_1310429807354731749.plus.aac.p.m4a",
+      "previewTrack": "artemisia (feat. Julia Shortreed)",
+      "appleMusicUrl": "https://music.apple.com/us/album/artemisia-feat-julia-shortreed/6803308437?i=6803308444&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/Yuma%20Koda%20Amid%20Kinos",
+      "source": "Pitchfork Reviews"
     },
     {
       "id": "alb:1775512093",
