@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:27:20.128625+00:00",
+  "updatedAt": "2026-12-27T12:44:57.374413+00:00",
   "items": [
     {
       "id": "19hz-25619055ff",
@@ -55,6 +55,22 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "Make-Out Room \u00b7 San Francisco \u00b7 new wave, disco, funk"
+    },
+    {
+      "id": "19hz-44e4544cc4",
+      "title": "Christmas w/ Runtime",
+      "url": "https://facebook.com/events/s/christmas-with-runtime/3630868677090806/",
+      "date": "2026-12-26",
+      "time": "(9pm-4am)",
+      "venue": "TBA",
+      "city": "Sacramento",
+      "tags": [
+        "drum and bass"
+      ],
+      "price": "$10 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "TBA \u00b7 Sacramento \u00b7 drum and bass"
     },
     {
       "id": "19hz-5655a369ff",
@@ -447,6 +463,23 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "Phonobar \u00b7 San Francisco \u00b7 hip-hop, club"
+    },
+    {
+      "id": "19hz-d5a214dddd",
+      "title": "Saturday Morning Vibes",
+      "url": "https://www.instagram.com/p/DhRiEqwhlj4/",
+      "date": "2026-12-26",
+      "time": "(6am)",
+      "venue": "Fame",
+      "city": "San Francisco",
+      "tags": [
+        "tech house",
+        "bass house"
+      ],
+      "price": "$25 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Fame \u00b7 San Francisco \u00b7 tech house, bass house"
     },
     {
       "id": "19hz-ceffb5b271",
@@ -1501,6 +1534,25 @@
       "summary": "The Midway \u00b7 San Francisco \u00b7 moombahton, trap, club music"
     },
     {
+      "id": "19hz-1fbf8f2a58",
+      "title": "For The Love Feat. San Quinn, Lil Mc + More",
+      "url": "https://www.eventbrite.com/e/beats-for-peace-for-the-love-new-years-eve-at-the-train-station-oak-ca-tickets-2005347146297",
+      "date": "2026-12-31",
+      "time": "(9:30pm-5am)",
+      "venue": "Train Station Restaurant & Lounge",
+      "city": "Oakland",
+      "tags": [
+        "hip-hop",
+        "R&B",
+        "dubstep",
+        "bass music"
+      ],
+      "price": "$15 pre / $25 | All Ages",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Train Station Restaurant & Lounge \u00b7 Oakland \u00b7 hip-hop, R&B, dubstep"
+    },
+    {
       "id": "19hz-e257aa5140",
       "title": "Form NYE",
       "url": "https://oaklandcontinentalclub.com/cc_events/bad-apple-nye-dec-31-oakland/",
@@ -2102,57 +2154,6 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "1015 Folsom \u00b7 San Francisco \u00b7 house"
-    },
-    {
-      "id": "19hz-06e42567a0",
-      "title": "Beltran (Open To Close)",
-      "url": "https://www.axs.com/events/1629416",
-      "date": "2027-01-01",
-      "time": "(8pm)",
-      "venue": "Shed A At Pier 48",
-      "city": "San Francisco",
-      "tags": [
-        "tech house"
-      ],
-      "price": "$68-85 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Shed A At Pier 48 \u00b7 San Francisco \u00b7 tech house"
-    },
-    {
-      "id": "19hz-b846897397",
-      "title": "Boof: New Year's Day: flirty800, Memphy, Josh Steers, Beverly Chills, Arreola Grande, koreaboo",
-      "url": "https://shotgun.live/events/boof-new-years-day",
-      "date": "2027-01-01",
-      "time": "(8pm-3am)",
-      "venue": "The Foundry",
-      "city": "San Francisco",
-      "tags": [
-        "techno",
-        "house",
-        "club",
-        "pop"
-      ],
-      "price": "$30-50 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Foundry \u00b7 San Francisco \u00b7 techno, house, club"
-    },
-    {
-      "id": "19hz-1837d45820",
-      "title": "Down Get Down!",
-      "url": "https://www.eventbrite.com/e/strut-sf-f8-present-nyd-sun-down-get-down-tickets-2006011875520",
-      "date": "2027-01-01",
-      "time": "(9pm-3am)",
-      "venue": "F8 1192 Folsom",
-      "city": "San Francisco",
-      "tags": [
-        "house"
-      ],
-      "price": "free w/rsvp b4 10pm / $10 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 house"
     },
     {
       "id": "funcheap-cf2c8438da",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T04:37:56.561150+00:00",
+  "updatedAt": "2026-12-27T12:45:05.062710+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 CONOR THOMAS (R)",
-      "subtitle": "Irrevelent, asymmetric selections by Boomkat lifer, Conor Thomas; caretaker of The Death of Rave and R* T*** labels,\u2026",
+      "title": "NTS 1 Live \u00b7 CHANEL BEADS (R)",
+      "subtitle": "The Shane Lavers-fronted NYC indie group return to the NTS airwaves.",
       "slug": "live-1",
-      "genre": "EDM / UKG",
+      "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/2c0122f5-c4e3-401b-94a4-e6c8666a477b_1768003200.png",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/23d01ee8-0435-4ec8-836a-0c1a4288d612_1774915200.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 DOVE - CAR CRASH (R)",
-      "subtitle": "Osaka / Berlin musician Dove shares music that captures romance in everyday life. \"Sheltering from the rain and\u2026",
+      "title": "NTS 2 Live \u00b7 IN FOCUS: KING SUNNY ADE (R)",
+      "subtitle": "Nigerian musician King Sunny Ade enjoys royal status from two monarchies \u2013 firstly due to his birth into Yoruba\u2026",
       "slug": "live-2",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/49099952-d78a-4ae3-a75a-66892fa92abc_1776211200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/923b25fd-0d34-4d95-88a5-f2b50a32c786_1774915200.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -520,16 +520,16 @@
       "source": "Apple Music Charts"
     },
     {
-      "id": "alb:6848496869",
-      "artist": "Jeezy",
-      "title": "Abominable",
+      "id": "alb:1621803882",
+      "artist": "Future",
+      "title": "I NEVER LIKED YOU",
       "genre": "RAP",
-      "releaseDate": "2026-12-18",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e6/3c/b2/e63cb2e1-60d4-79fa-942f-6981810fdbd1/cover_4062851391825.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/c1/81/ecc18172-74fd-e8a7-a259-cd14e97d59ae/mzaf_673359325790789191.plus.aac.p.m4a",
-      "previewTrack": "Pledge Allegiance",
-      "appleMusicUrl": "https://music.apple.com/us/album/abominable/6848496869",
-      "spotifySearchUrl": "https://open.spotify.com/search/Jeezy%20Abominable",
+      "releaseDate": "2022-04-29",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c1/27/d1/c127d12a-d259-dbd9-7d02-75056e376fb6/196589131805.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/aa/71/89aa7108-af9c-0615-1035-4511d0d71ee4/mzaf_11298685763780480755.plus.aac.p.m4a",
+      "previewTrack": "712PM",
+      "appleMusicUrl": "https://music.apple.com/us/album/i-never-liked-you/1621803882",
+      "spotifySearchUrl": "https://open.spotify.com/search/Future%20I%20NEVER%20LIKED%20YOU",
       "source": "Apple Music Charts"
     }
   ]
