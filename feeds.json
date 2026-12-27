@@ -1,6 +1,222 @@
 {
-  "updatedAt": "2026-12-26T21:27:18.994934+00:00",
+  "updatedAt": "2026-12-27T04:37:26.155019+00:00",
   "items": [
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Rams slim postseason hopes still alive with Vikings loss to Commanders",
+      "deck": "After Friday night\u2019s loss to the Seahawks, it looked like the Rams season was effectively over.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/rams-slim-postseason-hopes-still-alive-with-vikings-loss-to-commanders",
+      "publishedAt": "2026-12-27T04:30:36+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Kirk Cousins throws back-breaking interception, Commanders beat Vikings 17-10",
+      "deck": "Minnesota had a chance to at least tie the game late in the fourth quarter, but Cousins' poor pass allowed Washington to come away with a victory.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-throws-back-breaking-interception-commanders-beat-vikings-17-10",
+      "publishedAt": "2026-12-27T04:21:48+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Justin Jefferson sets NFL record for receiving yards in first seven seasons",
+      "deck": "Jefferson passed Torry Holt on the list in the third quarter of Saturday's game against the Commanders.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-sets-nfl-record-for-receiving-yards-in-first-seven-seasons",
+      "publishedAt": "2026-12-27T03:16:10+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Almighty Magnet Leads The Field",
+      "deck": "Artist\u2019s impression of Starburst-1 Credit: Portal Space Systems \" data-large-file=\"https://hackaday.com/wp-content/uploads/2026/12/starburst-1-p-1080.jpg?w=800\" /> Zenno\u2026",
+      "url": "https://hackaday.com/2026/12/26/almighty-magnet-leads-the-field/",
+      "publishedAt": "2026-12-27T03:00:41+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Jacory Croskey-Merritt scores 1-yard TD, ties Commanders-Vikings at 10-10",
+      "deck": "Croskey-Merritt led the charge on Washington's opening possession of the third quarter.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jacory-croskey-merritt-scores-1-yard-td-ties-commanders-vikings-at-10-10",
+      "publishedAt": "2026-12-27T02:56:51+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Ask HN: How Would AI Smell?",
+      "deck": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on\u2026",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "publishedAt": "2026-12-27T02:48:26+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Show HN: An ESP32 Car Gauge",
+      "deck": "Article URL: https://github.com/zhengnanli/round-gauge Comments URL: https://news.ycombinator.com/item?id=51069573 Points: 23 # Comments: 7",
+      "url": "https://github.com/zhengnanli/round-gauge",
+      "publishedAt": "2026-12-27T02:35:48+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Vikings lead Commanders 10-3 at halftime",
+      "deck": "While Minnesota's offense started off hot, the unit cooled off as the first half continued on Saturday night.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/vikings-lead-commanders-10-3-at-halftime",
+      "publishedAt": "2026-12-27T02:34:17+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer",
+      "deck": "Article URL: https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer Comments URL: https://news.ycombinator.com/item?id=51069516 Points: 25 # Comments: 4",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "publishedAt": "2026-12-27T02:28:47+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Compute on Demand \u2013 P2P GPU Compute Marketplace and MCP Server on Base",
+      "deck": "Article URL: https://github.com/Pinchloaf/compute-on-demand-mainnet Comments URL: https://news.ycombinator.com/item?id=51069464 Points: 7 # Comments: 3",
+      "url": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "publishedAt": "2026-12-27T02:19:58+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Justin Jefferson becomes second player ever to have 1,000 yards in each of his first seven seasons",
+      "deck": "Vikings wideout Justin Jefferson has reached another career milestone.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/justin-jefferson-becomes-second-player-ever-to-have-1-000-yards-in-each-of-his-first-seven-seasons",
+      "publishedAt": "2026-12-27T01:58:14+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "NFL claims there was no \"clear and obvious\" evidence seen to overturn Pat Bryant II fumble",
+      "deck": "When it comes to officiating, the NFL's current approach to transparency is, in most cases, to state the obvious.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-claims-there-was-no-clear-and-obvious-evidence-seen-to-overturn-pat-bryant-ii-fumble",
+      "publishedAt": "2026-12-27T01:53:45+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Kirk Cousins puts in QB sneak for 1-yard touchdown, Vikings up 7-0",
+      "deck": "The Vikings can clinch a playoff berth with a victory over the Commanders.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/kirk-cousins-puts-in-qb-sneak-for-1-yard-touchdown-vikings-up-7-0",
+      "publishedAt": "2026-12-27T01:24:02+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "deck": "The Bengals remained in first place in the AFC North with their win over the Colts on Saturday..",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "publishedAt": "2026-12-27T00:50:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Bengals rout Colts 41-23, take another step toward AFC North title",
+      "deck": "Joe Burrow threw four touchdowns while Anthony Richardson had five turnovers.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bengals-rout-colts-41-23-take-another-step-toward-afc-north-title",
+      "publishedAt": "2026-12-27T00:36:26+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+      "deck": "Article URL: https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/ Comments URL: https://news.ycombinator.com/item?id=51068653 Points: 76\u2026",
+      "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+      "publishedAt": "2026-12-27T00:26:40+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Anthony Richardson returns, but Colts still trail 34-16",
+      "deck": "It looked like Colts quarterback Anthony Richardson was done for the day when he went to the locker room with an apparent left elbow injury late in the third quarter, but he\u2026",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-returns-but-colts-still-trail-34-16",
+      "publishedAt": "2026-12-27T00:09:39+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Vape breathes New Life as Metronome",
+      "deck": "To a hardware hackers delight, microcontrollers, displays and batteries are available for free if you look in the right places. For [fernangus], a vapes board, display,\u2026",
+      "url": "https://hackaday.com/2026/12/26/vape-breathes-new-life-as-metronome/",
+      "publishedAt": "2026-12-27T00:00:23+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Anthony Richardson goes to locker room after fourth turnover, Bengals lead 34-16",
+      "deck": "Richardson appeared to hurt his left elbow while losing a fumble.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/anthony-richardson-out-for-colts-after-fourth-turnover-bengals-lead-34-16",
+      "publishedAt": "2026-12-26T23:55:40+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Frankie Luvu is active for Commanders-Vikings",
+      "deck": "The Commanders will have one of their key defenders available as they try to prevent the Vikings from clinching a postseason berth on Saturday night.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/frankie-luvu-is-active-for-commanders-vikings",
+      "publishedAt": "2026-12-26T23:54:05+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Illinois beats North Carolina, Bill Belichick finishes his fourth straight losing season",
+      "deck": "North Carolina made some progress in its second season under head coach Bill Belichick by making a bowl game this year.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/illinois-beats-north-carolina-bill-belichick-finishes-his-fourth-straight-losing-season",
+      "publishedAt": "2026-12-26T23:42:33+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "The Art of the Holzhausen",
+      "deck": "Article URL: https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html Comments URL: https://news.ycombinator.com/item?id=51068052 Points: 43 #\u2026",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "publishedAt": "2026-12-26T23:19:56+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Reflections on Gandhi (1949)",
+      "deck": "Article URL: https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/ Comments URL:\u2026",
+      "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/",
+      "publishedAt": "2026-12-26T21:38:21+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "deck": "Article URL: https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b Comments URL:\u2026",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "publishedAt": "2026-12-26T21:18:28+00:00"
+    },
     {
       "cat": "TECH",
       "tag": "MAKER \u00b7 TECH",
@@ -23,55 +239,19 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "UK Pirate Radio \u2013 the archive of British pirate radio stations",
-      "deck": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 21 # Comments: 0",
+      "title": "UK Pirate Radio \u2013 Archive of British pirate radio stations",
+      "deck": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 151 # Comments: 42",
       "url": "https://ukpirateradio.co.uk/",
       "publishedAt": "2026-12-26T20:44:20+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "49ers don't activate Isaac Guerendo for Sunday's game",
-      "deck": "Running back Isaac Guerendo returned to 49ers practice this week, but he will not make his return to game action in Sunday's game against the Chiefs.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-dont-activate-isaac-guerendo-for-sundays-game",
-      "publishedAt": "2026-12-26T20:29:32+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Ravens rule out CB Nate Wiggins, S Jaylinn Hawkins",
-      "deck": "The Ravens will not have at least three defensive starters for Sunday's game against the Browns.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-rule-out-cb-nate-wiggins-s-jaylinn-hawkins",
-      "publishedAt": "2026-12-26T20:27:27+00:00"
     },
     {
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "C/C++: Faster Than Light Compiler",
-      "deck": "Article URL: https://rysana.com/ftlc Comments URL: https://news.ycombinator.com/item?id=51066178 Points: 7 # Comments: 3",
-      "url": "https://rysana.com/ftlc",
-      "publishedAt": "2026-12-26T20:23:20+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Chase Brown is inactive for the Bengals on Saturday afternoon",
-      "deck": "The Bengals will not have their top running back available as they try to continue their playoff push on Saturday afternoon.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-brown-is-inactive-for-the-bengals-on-saturday-afternoon",
-      "publishedAt": "2026-12-26T20:08:02+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Browns elevate LB Krys Barnes, DE Khordae Sydnor",
-      "deck": "The Browns elevated linebacker Krys Barnes and defensive end Khordae Sydnor from the practice squad for Sunday's game against the Ravens.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-elevate-lb-krys-barnes-de-khordae-sydnor",
-      "publishedAt": "2026-12-26T20:03:26+00:00"
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "deck": "Article URL: https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/ Comments URL: https://news.ycombinator.com/item?id=51065904 Points: 80 # Comments: 3",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "publishedAt": "2026-12-26T20:01:22+00:00"
     },
     {
       "cat": "F1",
@@ -83,24 +263,6 @@
       "publishedAt": "2026-12-26T20:00:04+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "The failure to notice Pat Bryant II was down could resonate to the Super Bowl",
-      "deck": "The last time the Bills and Broncos played, the game ended with an obvious controversy regarding a catch turned into an interception.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-failure-to-notice-pat-bryant-ii-was-down-could-resonate-to-the-super-bowl",
-      "publishedAt": "2026-12-26T19:59:35+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Patriots call Christian Gonzalez questionable for Sunday's game due to illness",
-      "deck": "The Patriots added a player to their injury report for Sunday's game against the Jets on Saturday.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patriots-call-christian-gonzalez-questionable-for-sundays-game-due-to-illness",
-      "publishedAt": "2026-12-26T19:52:12+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 RAP",
       "source": "Stereogum",
@@ -108,15 +270,6 @@
       "deck": "",
       "url": "https://stereogum.com/2646801/doja-cat-drops-surprise-mixtape-girljunk/music/",
       "publishedAt": "2026-12-26T19:43:26+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Panthers activate LT Ikem Ekwonu from PUP; CB Jaycee Horn remains on IR",
-      "deck": "The Panthers had an open roster spot that they filled Saturday by activating left tackle Ikem Ekwonu from the physically unable to perform list, the team announced.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-activate-lt-ikem-ekwonu-from-pup-cb-jaycee-horn-remains-on-ir",
-      "publishedAt": "2026-12-26T19:39:54+00:00"
     },
     {
       "cat": "MUSIC",
@@ -135,24 +288,6 @@
       "deck": "A 41 year-old construction worker was arrested in the Mission this morning by what appear to be ICE agents. Witnesses describe ICE arrest of man in heart of Mission District",
       "url": "https://missionlocal.org/2026/12/witnesses-describe-ice-arrest-of-man-in-heart-of-mission-district/",
       "publishedAt": "2026-12-26T19:12:28+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Agent issues statement defending Packers LB Zaire Franklin",
-      "deck": "Drew Rosenhaus insists Franklin did not intend to injure Bears RB Kyle Monangai.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/agent-issues-statement-defending-packers-lb-zaire-franklin",
-      "publishedAt": "2026-12-26T18:43:38+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Steelers downgrade TE Pat Freiermuth to out for Sunday vs. Panthers",
-      "deck": "The Steelers will be without another key starting member of the offense for Sunday's game against the Panthers.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/steelers-downgrade-te-pat-freiermuth-to-out-for-sunday-vs-panthers",
-      "publishedAt": "2026-12-26T18:26:06+00:00"
     },
     {
       "cat": "TECH",
@@ -177,18 +312,9 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-      "deck": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 95 #\u2026",
+      "deck": "Article URL: https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root Comments URL: https://news.ycombinator.com/item?id=51063954 Points: 163 #\u2026",
       "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
       "publishedAt": "2026-12-26T17:35:31+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Ask HN: How are you hoping to build a business in the AI era?",
-      "deck": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution\u2026",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "publishedAt": "2026-12-26T17:23:59+00:00"
     },
     {
       "cat": "SF",
@@ -203,26 +329,8 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "My blog does not have DNSSEC any more",
-      "deck": "Article URL: https://www.ralfj.de/blog/2026/12/22/dnssec.html Comments URL: https://news.ycombinator.com/item?id=51063338 Points: 46 # Comments: 20",
-      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-      "publishedAt": "2026-12-26T16:48:44+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Ask HN: What is with the whole stop reading code posts?",
-      "deck": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don\u2019t write code, reading code produces\u2026",
-      "url": "https://news.ycombinator.com/item?id=51063238",
-      "publishedAt": "2026-12-26T16:42:17+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "deck": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 541 # Comments: 218",
+      "deck": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 865 # Comments: 364",
       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "publishedAt": "2026-12-26T16:19:19+00:00"
     },
@@ -230,55 +338,10 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "Global Blackboard service outage due to security incident",
-      "deck": "Article URL: https://status.blackboard.com/incidents/c35ypdd8l8zq Comments URL: https://news.ycombinator.com/item?id=51062716 Points: 102 # Comments: 37",
-      "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-      "publishedAt": "2026-12-26T16:09:16+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Matt LaFleur: Penalties were killer for us on Friday",
-      "deck": "Penalties have been a problem for the Packers throughout the 2026 season and that remained the case in Friday's loss to the Bears.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-penalties-were-killer-for-us-on-friday",
-      "publishedAt": "2026-12-26T15:53:44+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Stefon Diggs goes for first win over Vikings",
-      "deck": "Stefon Diggs spent only five years with the Vikings.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/stefon-diggs-goes-for-first-win-over-vikings",
-      "publishedAt": "2026-12-26T15:47:33+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "The rewritten Quarterback of the Future is fully posted, and free",
-      "deck": "Quarterback of the Future is officially in the past.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/the-rewritten-quarterback-of-the-future-is-fully-posted-and-free",
-      "publishedAt": "2026-12-26T15:43:00+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "If using Opus 5.6, check your projects and skills with a different provider",
-      "deck": "Article URL: https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/ Comments URL: https://news.ycombinator.com/item?id=51062162\u2026",
-      "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-      "publishedAt": "2026-12-26T15:33:02+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-      "deck": "Article URL: https://github.com/CyberTofue/Superintelligence-1 Comments URL: https://news.ycombinator.com/item?id=51062125 Points: 192 # Comments: 118",
-      "url": "https://github.com/CyberTofue/Superintelligence-1",
-      "publishedAt": "2026-12-26T15:29:30+00:00"
+      "title": "How BART Works",
+      "deck": "Article URL: https://gaissmai.github.io/bart/ Comments URL: https://news.ycombinator.com/item?id=51062572 Points: 25 # Comments: 15",
+      "url": "https://gaissmai.github.io/bart/",
+      "publishedAt": "2026-12-26T16:00:24+00:00"
     },
     {
       "cat": "TECH",
@@ -297,15 +360,6 @@
       "deck": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no\u2026",
       "url": "https://news.ycombinator.com/item?id=51061881",
       "publishedAt": "2026-12-26T15:10:46+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Micah Parsons defends decision to not speak to reporters after loss to Bears",
-      "deck": "Packers linebacker Micah Parsons exited Soldier Field after Friday's loss to the Bears without speaking to reporters, for the second time in three games.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/micah-parsons-defends-decision-to-not-speak-to-reporters-after-loss-to-bears",
-      "publishedAt": "2026-12-26T15:08:35+00:00"
     },
     {
       "cat": "TECH",
@@ -339,36 +393,9 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "The bitter lesson of biology: Compute doesn\u2019t always win",
-      "deck": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 158 # Comments: 190",
+      "deck": "Article URL: https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology Comments URL: https://news.ycombinator.com/item?id=51061657 Points: 319 # Comments: 344",
       "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
       "publishedAt": "2026-12-26T14:51:39+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "DJ Moore credits \"pure willpower\" for coming back from knee injury to catch game-winning pass",
-      "deck": "The second half of Saturday's game in Denver was a rollercoaster ride for Bills wide receiver DJ Moore.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dj-moore-credits-pure-willpower-for-coming-back-from-knee-injury-to-catch-game-winning-pass",
-      "publishedAt": "2026-12-26T14:45:03+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "We are investigating a security incident affecting the Gem platform",
-      "deck": "Article URL: https://status.gem.com Comments URL: https://news.ycombinator.com/item?id=51061402 Points: 96 # Comments: 61",
-      "url": "https://status.gem.com",
-      "publishedAt": "2026-12-26T14:28:07+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-      "deck": "Article URL:\u2026",
-      "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-      "publishedAt": "2026-12-26T14:19:02+00:00"
     },
     {
       "cat": "TECH",
@@ -378,15 +405,6 @@
       "deck": "The Python for Microcontrollers Newsletter is the place for the latest news involving Python on hardware (microcontrollers AND single board computers like Raspberry Pi).\u2026",
       "url": "https://blog.adafruit.com/2026/12/26/the-python-on-microcontrollers-newsletter-subscribe-for-free-12-26/",
       "publishedAt": "2026-12-26T14:17:00+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Ask HN: Why are phone networks not compromised yet?",
-      "deck": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of\u2026",
-      "url": "https://news.ycombinator.com/item?id=51061126",
-      "publishedAt": "2026-12-26T14:04:54+00:00"
     },
     {
       "cat": "F1",
@@ -596,15 +614,6 @@
       "publishedAt": "2026-12-26T07:14:07+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "Sunset Vibes with a Camper Van Night Light",
-      "deck": "We love projects that incorporate 3D printing, addressable LEDs, microcontrollers and are open-source. [Sentouka008] has created a beautiful project that is \u201cfarming aura\u201d\u2026",
-      "url": "https://hackaday.com/2026/12/25/sunset-vibes-with-a-camper-van-night-light/",
-      "publishedAt": "2026-12-26T06:00:00+00:00"
-    },
-    {
       "cat": "NFL",
       "tag": "NFL",
       "source": "ESPN NFL",
@@ -630,15 +639,6 @@
       "deck": "Conceived in hope of a mainstream breakthrough, the indie rock band\u2019s intimate and messy 1996 album gets the reissue treatment with a bonus disc of alternative takes and\u2026",
       "url": "https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/",
       "publishedAt": "2026-12-26T05:00:00+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "WeAreAllScrewed Is the Fallout Simulator You Wish We Didn\u2019t Need",
-      "deck": "Have you ever wondered what would happen if a nuke went off near you? The math behind calculating the blast damage and fallout is pretty trivial for modern hardware, to\u2026",
-      "url": "https://hackaday.com/2026/12/25/weareallscrewed-is-the-fallout-simulator-you-wish-we-didnt-need/",
-      "publishedAt": "2026-12-26T03:00:00+00:00"
     },
     {
       "cat": "TECH",
