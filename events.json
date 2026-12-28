@@ -1,148 +1,6 @@
 {
-  "updatedAt": "2026-12-27T21:55:12.101136+00:00",
+  "updatedAt": "2026-12-28T15:43:02.775423+00:00",
   "items": [
-    {
-      "id": "19hz-3f6b7d374b",
-      "title": "Analog High w/DJ Addict, Dos Sirenas & Makintosh",
-      "url": "https://www.instagram.com/p/DhRg-JwIZ4-/?img_index=7",
-      "date": "2026-12-27",
-      "time": "(5pm-9pm)",
-      "venue": "Legend Has It",
-      "city": "Sacramento",
-      "tags": [
-        "house",
-        "techno",
-        "breaks"
-      ],
-      "price": "21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Legend Has It \u00b7 Sacramento \u00b7 house, techno, breaks"
-    },
-    {
-      "id": "19hz-dcf9f34f94",
-      "title": "Club Absolution: DJ Keyz, Carnierobber",
-      "url": "https://www.facebook.com/events/29688784290757914/29688802477422762/",
-      "date": "2026-12-27",
-      "time": "(9pm)",
-      "venue": "The Press Club",
-      "city": "Sacramento",
-      "tags": [
-        "goth",
-        "industrial",
-        "EBM"
-      ],
-      "price": "$9 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Press Club \u00b7 Sacramento \u00b7 goth, industrial, EBM"
-    },
-    {
-      "id": "19hz-36847ed161",
-      "title": "Coffee & Beats: Chris Sedayao, Mikle, Stefanking",
-      "url": "https://www.instagram.com/lose_yourself_music/p/DgX6x7dyf97/",
-      "date": "2026-12-27",
-      "time": "(11am-5pm)",
-      "venue": "Hedge Coffee",
-      "city": "San Francisco",
-      "tags": [
-        "house"
-      ],
-      "price": "free",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Hedge Coffee \u00b7 San Francisco \u00b7 house"
-    },
-    {
-      "id": "19hz-5ff25b41de",
-      "title": "Feelmore Sunday: Mr. V, Rated R",
-      "url": "https://www.eventbrite.com/e/feelmore-sunday-tickets-2006904854444",
-      "date": "2026-12-27",
-      "time": "(7pm-11pm)",
-      "venue": "White Rabbit Bar",
-      "city": "San Francisco",
-      "tags": [
-        "nu-disco",
-        "funky house",
-        "soulful house",
-        "deep house"
-      ],
-      "price": "free w/rsvp / free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "White Rabbit Bar \u00b7 San Francisco \u00b7 nu-disco, funky house, soulful house"
-    },
-    {
-      "id": "19hz-2114de3dc0",
-      "title": "industry Sundays: Baytvn, DJ Jd",
-      "url": "https://www.instagram.com/jdzee/p/DhB10ilhmuq/",
-      "date": "2026-12-27",
-      "time": "(9pm-2am)",
-      "venue": "Butter",
-      "city": "San Francisco",
-      "tags": [
-        "disco",
-        "deep house",
-        "funky house",
-        "tech house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Butter \u00b7 San Francisco \u00b7 disco, deep house, funky house"
-    },
-    {
-      "id": "19hz-af9399cda2",
-      "title": "Late Night Clubbing #105: Sato",
-      "url": "https://posh.vip/e/nyx-late-night-clubbing-105-saturday-w-surprise-guest",
-      "date": "2026-12-27",
-      "time": "(1am-6am)",
-      "venue": "TBA",
-      "city": "San Francisco",
-      "tags": [
-        "house",
-        "EDM"
-      ],
-      "price": "",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "TBA \u00b7 San Francisco \u00b7 house, EDM"
-    },
-    {
-      "id": "19hz-4a8d43f1ba",
-      "title": "Sindustry Sundays w/ DJ Jd, Baytvn",
-      "url": "https://ra.co/events/2609289",
-      "date": "2026-12-27",
-      "time": "(9pm-2am)",
-      "venue": "Butter",
-      "city": "San Francisco",
-      "tags": [
-        "disco",
-        "deep house",
-        "tech house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Butter \u00b7 San Francisco \u00b7 disco, deep house, tech house"
-    },
-    {
-      "id": "19hz-8ff1d43001",
-      "title": "Zere & Rosebud, Gabriel Habit, Chrissy Tee, Jamal, The Colonel",
-      "url": "https://www.instagram.com/p/DhRq_C7JRGC/",
-      "date": "2026-12-27",
-      "time": "(10pm-2am)",
-      "venue": "F8 1192 Folsom",
-      "city": "San Francisco",
-      "tags": [
-        "drum and bass",
-        "jungle"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 drum and bass, jungle"
-    },
     {
       "id": "19hz-d0230eb5ef",
       "title": "Amapiano Mondays",
@@ -1606,9 +1464,28 @@
       "summary": "SF Eagle \u00b7 San Francisco \u00b7 electro house, tech house, tribal house"
     },
     {
-      "id": "funcheap-c86197f890",
-      "title": "New Year\u2019s Eve 2026: 5 Free Guided Walking Tours of SF",
-      "url": "https://sf.funcheap.com/new-years-eve-2026-5-free-guided-walking-tours-of-sf/",
+      "id": "funcheap-6b40c93309",
+      "title": "HellaSecret Oakland New Year\u2019s Eve Comedy Bash 2027",
+      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
+      "date": "2026-12-31",
+      "time": "",
+      "venue": "Temescal",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Comedy",
+        "Eating & Drinking",
+        "In Person"
+      ],
+      "price": "$15",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Discover a hidden gem Temescal hotspot for Oaxacan tacos, small-batch mezcal, traditional mole, hilarious comedians & a countdown to 2027. Spend the last night of 2026 laughing,\u2026"
+    },
+    {
+      "id": "funcheap-c14a3d17a7",
+      "title": "New Year\u2019s Eve at Oakland Zoo\u2019s \u201cGlowfari\u201d 2026 Lights Festival",
+      "url": "https://sf.funcheap.com/new-years-eve-at-oakland-zoos-glowfari-2026-lights-festival/",
       "date": "2026-12-31",
       "time": "",
       "venue": "San Francisco",
@@ -1616,32 +1493,51 @@
       "tags": [
         "Annual Event",
         "Top Pick",
-        "In Person",
-        "New Year's Day"
+        "Fairs & Festivals",
+        "In Person"
       ],
-      "price": "FREE",
+      "price": "$29.75",
       "source": "SF Funcheap",
       "cat": "SF",
       "summary": ""
     },
     {
-      "id": "funcheap-51b59bb704",
-      "title": "NYE 2027 Journey Tribute \u201cRockin\u2019 Into The New Year\u201d + Carnival",
-      "url": "https://sf.funcheap.com/nye-2027-journey-tribute-rockin-year-carnival-alameda/",
+      "id": "funcheap-6cf4c331c3",
+      "title": "NYE at \u201cLightscape\u201d: Immersive Holiday Light Trail",
+      "url": "https://sf.funcheap.com/nye-at-lightscape-immersive-holiday-light-trail-golden-gate-park-2/",
       "date": "2026-12-31",
       "time": "",
-      "venue": "Alameda",
+      "venue": "Golden Gate Park",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
-        "Community",
-        "Discount Tix / Promo Codes",
-        "Eating & Drinking"
+        "In Person",
+        "Kids & Families",
+        "Outdoors"
       ],
-      "price": "$41.75",
+      "price": "$32",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": "Come spend New Year\u2019s Eve with Alameda Theatre! Journey Revisited takes the big stage in our Historic Theatre for Rockin\u2019 Into the New Year, a live New Year\u2019s Eve Music Bash. Special\u2026"
+      "summary": ""
+    },
+    {
+      "id": "funcheap-2f6c3e9dcc",
+      "title": "SF\u2019s Epic \u201cPhotosynthesis\u201d Light Show",
+      "url": "https://sf.funcheap.com/sfs-epic-photosynthesis-light-show-conservatory-of-flowers-12/",
+      "date": "2026-12-31",
+      "time": "",
+      "venue": "Conservatory of Flowers",
+      "city": "San Francisco",
+      "tags": [
+        "Annual Event",
+        "Top Pick",
+        "Art & Museums",
+        "Christmas"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
     },
     {
       "id": "19hz-2f09a41166",
@@ -1943,6 +1839,44 @@
       "summary": ""
     },
     {
+      "id": "funcheap-3d4e0feb3a",
+      "title": "New Year\u2019s Day at Oakland Zoo\u2019s \u201cGlowfari\u201d 2026 Lights Festival",
+      "url": "https://sf.funcheap.com/new-years-day-at-oakland-zoos-glowfari-2026-lights-festival/",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Annual Event",
+        "Top Pick",
+        "Fairs & Festivals",
+        "In Person"
+      ],
+      "price": "$29.75",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
+      "id": "funcheap-a007123768",
+      "title": "New Year\u2019s Day at \u201cLightscape\u201d: Immersive Holiday Light Trail",
+      "url": "https://sf.funcheap.com/new-years-day-at-lightscape-immersive-holiday-light-trail-2/",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Kids & Families",
+        "Outdoors"
+      ],
+      "price": "$32",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
       "id": "19hz-047d4b8ab6",
       "title": "Dance... 4 U",
       "url": "https://wl.eventim.us/event/dance-4-u-slayyyter-x-charli-xcx-night/708474?afflky=RickshawStop",
@@ -2141,6 +2075,99 @@
       "summary": "Cat Club \u00b7 San Francisco \u00b7 mashups, pop, EDM"
     },
     {
+      "id": "19hz-1802a68124",
+      "title": "Oliver Smith, Bay Skies, Left On Read",
+      "url": "https://dice.fm/event/6adbdeb979b93500013b393f",
+      "date": "2027-01-02",
+      "time": "(10pm-4am)",
+      "venue": "Halcyon",
+      "city": "San Francisco",
+      "tags": [
+        "trance",
+        "progressive house"
+      ],
+      "price": "$12 b4 11 / $19-30 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Halcyon \u00b7 San Francisco \u00b7 trance, progressive house"
+    },
+    {
+      "id": "19hz-fc132e6698",
+      "title": "Pop Life",
+      "url": "https://www.facebook.com/events/1845355920015000/",
+      "date": "2027-01-02",
+      "time": "(9pm)",
+      "venue": "Madrone Art Bar",
+      "city": "San Francisco",
+      "tags": [
+        "disco",
+        "top 40",
+        "hip-hop",
+        "R&B"
+      ],
+      "price": "$10 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Madrone Art Bar \u00b7 San Francisco \u00b7 disco, top 40, hip-hop"
+    },
+    {
+      "id": "19hz-c8820d6ac7",
+      "title": "Project Tomb Rave: Briggs, CandyCat, Mysteriouswolfgyal, Cuntmille, Zero",
+      "url": "https://www.instagram.com/dyinginmytomb/p/DgjRH6tB-vp/",
+      "date": "2027-01-02",
+      "time": "(10pm-4am)",
+      "venue": "TBA",
+      "city": "San Francisco",
+      "tags": [
+        "hardcore",
+        "juke",
+        "footwork",
+        "hyperpop"
+      ],
+      "price": "$20-25 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "TBA \u00b7 San Francisco \u00b7 hardcore, juke, footwork"
+    },
+    {
+      "id": "19hz-7ff5ca42e3",
+      "title": "Rave Grave: Unoffical Teletech Afters - Afterbrn (Ankn B2B Kerosene), Axjaxx, DJ Simba, Geocash, Maka, Everfish, Sampphire, Scorpio,\u2026",
+      "url": "https://ra.co/events/2614307",
+      "date": "2027-01-02",
+      "time": "(9pm-3am)",
+      "venue": "F8 1192 Folsom",
+      "city": "San Francisco",
+      "tags": [
+        "house",
+        "techno",
+        "dubstep",
+        "bass music"
+      ],
+      "price": "$5.50-11.50 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 house, techno, dubstep"
+    },
+    {
+      "id": "19hz-964555a25d",
+      "title": "Reset 2027: ItsGmo, KLUSH, AfterPRTY, Sol8, Kasa Ma, Cozima",
+      "url": "https://www.eventbrite.com/e/reset-2027-tickets-2003748331198",
+      "date": "2027-01-02",
+      "time": "(9pm-2am)",
+      "venue": "Monarch",
+      "city": "San Francisco",
+      "tags": [
+        "dubstep",
+        "bass music",
+        "trap",
+        "house"
+      ],
+      "price": "$15-65 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Monarch \u00b7 San Francisco \u00b7 dubstep, bass music, trap"
+    },
+    {
       "id": "funcheap-b75aabf93a",
       "title": "New Year\u2019s 2027: SF\u2019s Free Guided Walking Tour Weekend",
       "url": "https://sf.funcheap.com/new-years-2027-sfs-free-guided-walking-tour-weekend-49-tours-2/",
@@ -2153,25 +2180,6 @@
         "Top Pick",
         "In Person",
         "New Year's Day"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-a73f78818a",
-      "title": "\u201cCrazy Funny Asians\u201d Free Comedy Showcase",
-      "url": "https://sf.funcheap.com/crazy-funny-asians-free-comedy-showcase-sf-114/",
-      "date": "2027-01-23",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Comedy",
-        "Discount Tix / Promo Codes",
-        "Downtown San Francisco"
       ],
       "price": "FREE",
       "source": "SF Funcheap",

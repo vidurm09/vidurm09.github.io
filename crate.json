@@ -1,7 +1,51 @@
 {
-  "updatedAt": "2026-12-28T04:59:54.980331+00:00",
+  "updatedAt": "2026-12-28T15:43:18.004639+00:00",
   "sourceMode": "live",
   "youtubeSets": [
+    {
+      "id": "yt:kxoQNk7pUSo",
+      "videoId": "kxoQNk7pUSo",
+      "title": "Kal-El - Juno (Live on KEXP)",
+      "channel": "KEXP",
+      "genre": "PSYCH / INDIE",
+      "publishedAt": "2026-12-28T12:00:09+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/kxoQNk7pUSo/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=kxoQNk7pUSo",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/kxoQNk7pUSo?rel=0"
+    },
+    {
+      "id": "yt:GkKvfjBLZbc",
+      "videoId": "GkKvfjBLZbc",
+      "title": "Kal-El - Juggernaut (Live on KEXP)",
+      "channel": "KEXP",
+      "genre": "PSYCH / INDIE",
+      "publishedAt": "2026-12-28T12:00:06+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/GkKvfjBLZbc/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=GkKvfjBLZbc",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/GkKvfjBLZbc?rel=0"
+    },
+    {
+      "id": "yt:SI5aDQQ4-BI",
+      "videoId": "SI5aDQQ4-BI",
+      "title": "Kal-El - B.T.D.S.C. (Live on KEXP)",
+      "channel": "KEXP",
+      "genre": "PSYCH / INDIE",
+      "publishedAt": "2026-12-28T12:00:00+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/SI5aDQQ4-BI/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=SI5aDQQ4-BI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/SI5aDQQ4-BI?rel=0"
+    },
+    {
+      "id": "yt:EZdiVGwQECI",
+      "videoId": "EZdiVGwQECI",
+      "title": "Tiny Desk Brasil: Criolo",
+      "channel": "NPR Music",
+      "genre": "LIVE SET",
+      "publishedAt": "2026-12-28T10:00:37+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/EZdiVGwQECI/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=EZdiVGwQECI",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/EZdiVGwQECI?rel=0"
+    },
     {
       "id": "yt:FMIhm8c8ttY",
       "videoId": "FMIhm8c8ttY",
@@ -12,39 +56,6 @@
       "thumbnail": "https://i.ytimg.com/vi/FMIhm8c8ttY/hqdefault.jpg",
       "watchUrl": "https://www.youtube.com/watch?v=FMIhm8c8ttY",
       "embedUrl": "https://www.youtube-nocookie.com/embed/FMIhm8c8ttY?rel=0"
-    },
-    {
-      "id": "yt:cSXQfQadL74",
-      "videoId": "cSXQfQadL74",
-      "title": "Sunset Rollercoaster - Believe U (Live on KEXP)",
-      "channel": "KEXP",
-      "genre": "PSYCH / INDIE",
-      "publishedAt": "2026-12-22T12:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/cSXQfQadL74/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=cSXQfQadL74",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/cSXQfQadL74?rel=0"
-    },
-    {
-      "id": "yt:-ZEcfCt6bBc",
-      "videoId": "-ZEcfCt6bBc",
-      "title": "Sunset Rollercoaster - Bluebird (Live on KEXP)",
-      "channel": "KEXP",
-      "genre": "PSYCH / INDIE",
-      "publishedAt": "2026-12-22T12:00:27+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/-ZEcfCt6bBc/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=-ZEcfCt6bBc",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/-ZEcfCt6bBc?rel=0"
-    },
-    {
-      "id": "yt:J90N0_X59fI",
-      "videoId": "J90N0_X59fI",
-      "title": "Sunset Rollercoaster - Teahouse (Live on KEXP)",
-      "channel": "KEXP",
-      "genre": "PSYCH / INDIE",
-      "publishedAt": "2026-12-22T12:00:23+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/J90N0_X59fI/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=J90N0_X59fI",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/J90N0_X59fI?rel=0"
     },
     {
       "id": "yt:p0eJQFhEOHw",
@@ -168,17 +179,6 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/kucLcpuwcY4?rel=0"
     },
     {
-      "id": "yt:5E-yIjq2U-8",
-      "videoId": "5E-yIjq2U-8",
-      "title": "Interpol: Tiny Desk Concert",
-      "channel": "NPR Music",
-      "genre": "LIVE SET",
-      "publishedAt": "2026-12-03T10:00:33+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/5E-yIjq2U-8/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=5E-yIjq2U-8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/5E-yIjq2U-8?rel=0"
-    },
-    {
       "id": "yt:RvRhUHTV_8k",
       "videoId": "RvRhUHTV_8k",
       "title": "Ben B\u00f6hmer live above Cappadocia in Turkey for Cercle",
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 EMMA CAMILLE BARRETO - THE SOUND OF GORDON PARKS W/ JUSTEN LEROY (R)",
-      "subtitle": "Emma Barreto shares rare live and studio recordings, bringing together mid-century operatic performers, composers, and\u2026",
+      "title": "NTS 1 Live \u00b7 NTS GUIDE TO: TREASURE ISLE DUBS & VERSIONS (R)",
+      "subtitle": "60 minutes of dubs and versions from Duke Reid's Treasure Isle label, the legendary Jamaican record label and\u2026",
       "slug": "live-1",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/5b8b1b46-1282-42ca-a4c3-e17d1c2099ff_1785110400.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/0f8c6f44-cd8b-4837-a029-3a0b1eb9bbdb_1785196800.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 KITCHEN TABLE SPACE DEBRIS W/ HOLLY PILOT",
-      "subtitle": "Warm and melancholic indietronica, ambient pop, and post-rock from 1989-2006.",
+      "title": "NTS 2 Live \u00b7 Through the Monsoon W/ Andrea Costanza",
+      "subtitle": "Andrea Costanza presents Through the Monsoon, a cross-genre journey through his sonic worlds. Like being aboard a\u2026",
       "slug": "live-2",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/455b856e-14a6-4b40-ba89-bcb647a0dfd1_1796169600.png",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/20496796-b2bc-40d1-b007-793a286b9394_1796169600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -325,6 +325,19 @@
   ],
   "albums": [
     {
+      "id": "alb:1884132534",
+      "artist": "SleepTherapy",
+      "title": "Thunderstorms For Sleep",
+      "genre": "EDM / UKG",
+      "releaseDate": "2026-03-03",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/81/72/6f8172ee-774c-2a59-7583-f7c736676694/992014.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/39/cf/3b39cf9b-64b5-6013-297d-8d36332f17bd/mzaf_2046314568466080883.plus.aac.p.m4a",
+      "previewTrack": "Thunderstorms To Sleep pt. 1",
+      "appleMusicUrl": "https://music.apple.com/us/album/thunderstorms-for-sleep/1884132534",
+      "spotifySearchUrl": "https://open.spotify.com/search/SleepTherapy%20Thunderstorms%20For%20Sleep",
+      "source": "Apple Music Charts"
+    },
+    {
       "id": "alb:1884730177",
       "artist": "Prospa",
       "title": "Free Your Mind",
@@ -390,19 +403,6 @@
       "source": "Curated Crate"
     },
     {
-      "id": "alb:1789395243",
-      "artist": "ANOTR",
-      "title": "On A Trip",
-      "genre": "EDM / UKG",
-      "releaseDate": "2025-01-31",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/ea/a0/c2eaa0de-9a41-8aa5-e500-8c1a283899d0/198704312908_Cover.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/8b/15/378b1570-9cb9-a9c4-9e9c-89db01ecfda5/mzaf_7622684842988564036.plus.aac.p.m4a",
-      "previewTrack": "SET IT ON FIRE",
-      "appleMusicUrl": "https://music.apple.com/us/album/set-it-on-fire/1789395243?i=1789395886&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/ANOTR%20On%20A%20Trip",
-      "source": "Curated Crate"
-    },
-    {
       "id": "alb:6774158732",
       "artist": "Vanishing Twin",
       "title": "Archives",
@@ -442,6 +442,19 @@
       "source": "Pitchfork Reviews"
     },
     {
+      "id": "alb:6810742990",
+      "artist": "claire rousay & Martyna Basta",
+      "title": "hotel room",
+      "genre": "PSYCH / INDIE",
+      "releaseDate": "2026-09-25",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/66/c1/63/66c16358-9034-616f-4f56-766c9eba45b3/cover.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/83/e9/c183e92f-44d4-8dda-07b8-7d7fef096231/mzaf_12631911455049606694.plus.aac.p.m4a",
+      "previewTrack": "zoom",
+      "appleMusicUrl": "https://music.apple.com/us/album/zoom/6810742990?i=6810742995&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/claire%20rousay%20%26%20Martyna%20Basta%20hotel%20room",
+      "source": "Pitchfork Reviews"
+    },
+    {
       "id": "alb:6819725427",
       "artist": "Matilda Tj\u00e4der",
       "title": "SHELF LIFE",
@@ -465,19 +478,6 @@
       "previewTrack": "Rrromeo",
       "appleMusicUrl": "https://music.apple.com/us/album/rrromeo/6782852893?i=6782852897&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Girl%20Ultra%20Rrromeo",
-      "source": "Pitchfork Reviews"
-    },
-    {
-      "id": "alb:6803308437",
-      "artist": "Yuma Koda",
-      "title": "Amid Kinos",
-      "genre": "PSYCH / INDIE",
-      "releaseDate": "2026-10-02",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/cf/18/40cf1899-d6c1-863c-68b7-0053907e8346/4580789784729.png/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/14/58/a2145892-adda-a007-546e-53b233bb29ce/mzaf_1310429807354731749.plus.aac.p.m4a",
-      "previewTrack": "artemisia (feat. Julia Shortreed)",
-      "appleMusicUrl": "https://music.apple.com/us/album/artemisia-feat-julia-shortreed/6803308437?i=6803308444&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/Yuma%20Koda%20Amid%20Kinos",
       "source": "Pitchfork Reviews"
     },
     {
