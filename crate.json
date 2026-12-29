@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-29T14:38:59.706535+00:00",
+  "updatedAt": "2026-12-29T23:10:44.933171+00:00",
   "sourceMode": "live",
   "youtubeSets": [
+    {
+      "id": "yt:4VoUofxlNsE",
+      "videoId": "4VoUofxlNsE",
+      "title": "GEORGE - Full Performance (Live on KEXP)",
+      "channel": "KEXP",
+      "genre": "PSYCH / INDIE",
+      "publishedAt": "2026-12-29T16:00:16+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4VoUofxlNsE/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=4VoUofxlNsE",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/4VoUofxlNsE?rel=0"
+    },
     {
       "id": "yt:85p4h02C4O8",
       "videoId": "85p4h02C4O8",
@@ -34,17 +45,6 @@
       "thumbnail": "https://i.ytimg.com/vi/3eKhczdQk7w/hqdefault.jpg",
       "watchUrl": "https://www.youtube.com/watch?v=3eKhczdQk7w",
       "embedUrl": "https://www.youtube-nocookie.com/embed/3eKhczdQk7w?rel=0"
-    },
-    {
-      "id": "yt:1rfYr61e5B8",
-      "videoId": "1rfYr61e5B8",
-      "title": "GEORGE - Johnson (dedicated to George F. Johnson) (Live on KEXP)",
-      "channel": "KEXP",
-      "genre": "PSYCH / INDIE",
-      "publishedAt": "2026-12-29T12:00:06+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/1rfYr61e5B8/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=1rfYr61e5B8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/1rfYr61e5B8?rel=0"
     },
     {
       "id": "yt:EZdiVGwQECI",
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 IN FOCUS: BLONDE REDHEAD (R)",
-      "subtitle": "Formed in the febrile community of NYC's 90s underground scene, Blonde Redhead \u2013 comprised of Kazu Makino and twin\u2026",
+      "title": "NTS 1 Live \u00b7 MEENO WAVE (R)",
+      "subtitle": "Sacramento based producer Meeno Wave shares turbo charged cumbia and footwork style tracks from friends and\u2026",
       "slug": "live-1",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/d036c65d-0d84-412f-8491-c1a07a9d4e97_1770595200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/d26a9c08-c11a-4ac3-aa80-b8b4a6457067_1781049600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 NO SUMMER W/ 100 ZIMA",
-      "subtitle": "None yet ever drank a honey\u2019d draught Unnmixed with cup of bitter gall, And cup of gall for honey equally doth call,\u2026",
+      "title": "NTS 2 Live \u00b7 sadsung by D",
+      "subtitle": "Beyond the duality of love into the existential longing of both relationship to person and place, this mix focuses on\u2026",
       "slug": "live-2",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/78dd4bce-8429-46b1-9959-403ae7cdbee8_1796169600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/631cf357-b764-42db-adf3-aec93962a7b8_1796169600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
