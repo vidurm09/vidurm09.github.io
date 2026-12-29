@@ -1,59 +1,6 @@
 {
-  "updatedAt": "2026-12-29T01:32:25.660317+00:00",
+  "updatedAt": "2026-12-29T14:38:49.506919+00:00",
   "items": [
-    {
-      "id": "19hz-d0230eb5ef",
-      "title": "Amapiano Mondays",
-      "url": "https://www.instagram.com/amapianooak/",
-      "date": "2026-12-28",
-      "time": "(8pm)",
-      "venue": "Zanzi",
-      "city": "Oakland",
-      "tags": [
-        "amapiano",
-        "afro house"
-      ],
-      "price": "",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Zanzi \u00b7 Oakland \u00b7 amapiano, afro house"
-    },
-    {
-      "id": "19hz-ac7549ba64",
-      "title": "Death Guild",
-      "url": "https://www.dnalounge.com",
-      "date": "2026-12-28",
-      "time": "(9:30pm-2:30am)",
-      "venue": "DNA Lounge",
-      "city": "San Francisco",
-      "tags": [
-        "goth",
-        "industrial",
-        "synthpop",
-        "noise",
-        "ambient"
-      ],
-      "price": "$5 b4 1030/$8 | 18+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "DNA Lounge \u00b7 San Francisco \u00b7 goth, industrial, synthpop"
-    },
-    {
-      "id": "19hz-21e57f8510",
-      "title": "So House Your Evening So Far?",
-      "url": "https://www.eventbrite.com/e/so-house-your-evening-so-far-tickets-1158414903159",
-      "date": "2026-12-28",
-      "time": "(10pm)",
-      "venue": "The Valencia Room",
-      "city": "San Francisco",
-      "tags": [
-        "house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Valencia Room \u00b7 San Francisco \u00b7 house"
-    },
     {
       "id": "19hz-218df2ca73",
       "title": "House/Not House - Huffy",
@@ -2157,10 +2104,67 @@
       "summary": "Madarae \u00b7 San Francisco \u00b7 house"
     },
     {
-      "id": "funcheap-b7d92f2570",
+      "id": "19hz-fb18810a55",
+      "title": "Further Down: D!ana",
+      "url": "https://www.instagram.com/heavens_blade/p/Dg4TJfrG1fa/",
+      "date": "2027-01-07",
+      "time": "(9pm-1am)",
+      "venue": "There/There",
+      "city": "San Francisco",
+      "tags": [
+        "industrial",
+        "EBM",
+        "dark electro",
+        "new wave"
+      ],
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "There/There \u00b7 San Francisco \u00b7 industrial, EBM, dark electro"
+    },
+    {
+      "id": "funcheap-7c848413d9",
+      "title": "\u201cMortified Live\u201d 21st Anniversary Show at Sketchfest",
+      "url": "https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketchfest-berkeley/",
+      "date": "2027-01-09",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Comedy",
+        "Discount Tix / Promo Codes",
+        "In Person"
+      ],
+      "price": "$20",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
+      "id": "funcheap-2d19b55bc0",
+      "title": "$35 for Locally-Run Independent Internet Service",
+      "url": "https://sf.funcheap.com/35-for-locally-run-independent-internet-service-sf-bay-area-5/",
+      "date": "2027-01-15",
+      "time": "",
+      "venue": "SF + Bay Area",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Community",
+        "Fun & Games",
+        "In Person"
+      ],
+      "price": "$35",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
+      "id": "funcheap-aac4d05e56",
       "title": "Bank of America\u2019s \u201cMuseums On Us\u201d Free Museum Weekend",
-      "url": "https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2027-14/",
-      "date": "2027-08-07",
+      "url": "https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2027-19/",
+      "date": "2027-10-03",
       "time": "",
       "venue": "2027",
       "city": "San Francisco",

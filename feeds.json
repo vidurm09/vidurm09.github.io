@@ -1,14 +1,572 @@
 {
-  "updatedAt": "2026-12-29T01:32:24.546012+00:00",
+  "updatedAt": "2026-12-29T14:38:48.477365+00:00",
   "items": [
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "What happened to Abit motherboards",
+      "deck": "Dave Farquhar has published a history of Abit, the Taiwanese motherboard maker that enthusiasts followed for years. The company was founded in 1989 and built boards for\u2026",
+      "url": "https://blog.adafruit.com/2026/12/29/what-happened-to-abit-motherboards/",
+      "publishedAt": "2026-12-29T14:33:55+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "MAKER \u00b7 TECH",
+      "source": "Adafruit",
+      "title": "Web MiniDisc Pro, a browser app for NetMD recorders",
+      "deck": "specialk has published a guide and user manual for Web MiniDisc Pro, a web app that copies almost any audio file onto a Sony MiniDisc. It talks to the recorder over the\u2026",
+      "url": "https://blog.adafruit.com/2026/12/29/web-minidisc-pro-a-browser-app-for-netmd-recorders/",
+      "publishedAt": "2026-12-29T14:27:54+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Seven things Solak thinks: Brock Bowers and the best TE season since 2020? Jeffery Simmons for DPOY?",
+      "deck": "Let's kick off Week 17 with takes on impressive seasons from Bowers and Simmons, the Chiefs' Super Bowl defense and Drake Maye's eventual return.",
+      "url": "https://www.espn.com/nfl/story/_/id/50902966/week-17-seven-things-solak-thinks-bowers-chiefs-bears",
+      "publishedAt": "2026-12-29T14:20:29+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "NFL rushing leader Gibbs suffers hip contusion late in Lions' MNF win",
+      "deck": "Lions running back Jahmyr Gibbs suffered a hip contusion late in Monday night's win over the Giants.",
+      "url": "https://www.espn.com/nfl/story/_/id/50909618/lions-jahmyr-gibbs-suffer-hip-contusion-late-mnf-win",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Giants QB McCarthy injures throwing thumb in loss, set for more tests",
+      "deck": "Giants quarterback J.J. McCarthy injured his right throwing thumb late in Monday night's 17-10 loss to the Lions and said the team would know more Tuesday.",
+      "url": "https://www.espn.com/nfl/story/_/id/50907648/giants-qb-jj-mccarthy-injures-right-thumb-loss-lions",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Skattebo downplays sideline exchange with Harbaugh, but frustrated over MNF role",
+      "deck": "Giants RB Cam Skattebo dismissed his sideline interaction with John Harbaugh as \"nothing too crazy,\" saying the moment was a \"player-coach\" exchange.",
+      "url": "https://www.espn.com/nfl/story/_/id/50909579/cam-skattebo-downplays-john-harbaugh-sideline-exchange",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "'He just does not quit': St. Brown delivers in Lions' win despite broken rib",
+      "deck": "Playing through a broken rib, Amon-Ra St. Brown registered five receptions for 104 receiving yards, including one catch for 30 yards, in Detroit's 17-10 win over the Giants\u2026",
+      "url": "https://www.espn.com/nfl/story/_/id/50907528/amon-ra-st-brown-plays-broken-rib-104-receiving-yards-lions-win-vs-giants",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Sources: Trotter bros -- Bucs' Josiah, Eagles' Jeremiah -- both have torn ACLs",
+      "deck": "In a cruel twist of fate, Jeremiah Trotter Jr. and Josiah Trotter, brothers who were having outstanding 2026 NFL seasons, both sustained torn ACLs in Week 16.",
+      "url": "https://www.espn.com/nfl/story/_/id/50905521/trotter-brothers-suffer-torn-acls",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "McCarthy says he's not giving up playcalling: In 'best interest' of Steelers",
+      "deck": "Mike McCarthy says he plans to continue calling the Steelers' offensive plays because he \"feel[s] it's in the best interest of the team.\"",
+      "url": "https://www.espn.com/nfl/story/_/id/50904028/mike-mccarthy-says-continue-steelers-playcaller",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Sirianni regrets not giving Ertz chance to set Eagles' record in home finale",
+      "deck": "Eagles coach Nick Sirianni expressed regret about not giving tight end Zach Ertz an opportunity to break the franchise mark for receptions in the home finale.",
+      "url": "https://www.espn.com/nfl/story/_/id/50903446/sirianni-regrets-not-giving-ertz-chance-set-receptions-mark",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Schottenheimer knows talk of change is 'real' as Cowboys stumble to finish line",
+      "deck": "With a 12-19-1 mark in two seasons, Brian Schottenheimer understands the speculation about his status as coach of the Cowboys, telling reporters Monday it's \"all part of the\u2026",
+      "url": "https://www.espn.com/nfl/story/_/id/50904377/amid-talk-change-schottenheimer-focused-next-game",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "\ud83d\udc40 Sizing up AFC wild-card playoff race: The fight for two spots",
+      "deck": "The Browns, Patriots and Steelers are fighting for two wild-card spots, but all three suffered bad losses Sunday. Let's sort out this race with two weeks left.",
+      "url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns",
+      "publishedAt": "2026-12-29T14:20:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "New NFL Power Rankings: We stacked all 32 teams and picked out their Rookies of the Year",
+      "deck": "How does every team stack up with two weeks left? We made our 1-32 ranking and picked each roster's best rookie this season.",
+      "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies",
+      "publishedAt": "2026-12-29T14:20:14+00:00"
+    },
     {
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "Springer Nature websites offline for days after cyberattack",
-      "deck": "Article URL: https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack Comments URL: https://news.ycombinator.com/item?id=51097345\u2026",
-      "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
-      "publishedAt": "2026-12-29T01:05:50+00:00"
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "deck": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL:\u2026",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedAt": "2026-12-29T14:16:35+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "PFT's Week 17 2026 NFL power rankings",
+      "deck": "There's a new sheriff in town.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings",
+      "publishedAt": "2026-12-29T14:13:51+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "FIA president Ben Sulayem calls for F1 driver pay allowance to limit salaries",
+      "deck": "FIA president Mohammed Ben Sulayem has suggested Formula 1 should consider placing a cap on how much its drivers are paid, and joked that the idea would make him unpopular\u2026",
+      "url": "https://www.motorsport.com/f1/news/fia-president-ben-sulayem-calls-for-f1-driver-pay-allowance-to-limit-salaries/10885454/",
+      "publishedAt": "2026-12-29T14:11:46+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Jahmyr Gibbs ties Barry Sanders' Lions record of 91 rushing first downs in a season",
+      "deck": "Lions running back Jahmyr Gibbs is, like Lions running back Barry Sanders before him, best known for highlight-reel runs.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-ties-barry-sanders-lions-record-of-91-rushing-first-downs-in-a-season",
+      "publishedAt": "2026-12-29T14:10:22+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Robot dog walks real dog",
+      "deck": "At Sigmund Stern Recreation Grove. Photo by Jay A. Martin. Robot dog walks real dog",
+      "url": "https://missionlocal.org/2026/12/robot-dog-walks-real-dog/",
+      "publishedAt": "2026-12-29T14:00:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Amon-Ra St. Brown is second player in NFL history with five straight 100-catch seasons",
+      "deck": "Lions wide receiver Amon-Ra St.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/amon-ra-st-brown-is-second-player-in-nfl-history-with-five-straight-100-catch-seasons",
+      "publishedAt": "2026-12-29T13:44:41+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Lewis Hamilton takes a coffee run in New York with a Ferrari Amalfi",
+      "deck": "Lewis Hamilton has swapped the Ferrari garage for the streets of New York, starring alongside the Ferrari Amalfi in a new set of images released by the Italian marque. The\u2026",
+      "url": "https://www.motorsport.com/f1/news/lewis-hamilton-takes-a-coffee-run-in-new-york-with-a-ferrari-amalfi/10885423/",
+      "publishedAt": "2026-12-29T13:35:03+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Malik Nabers: \"Clear as day\" D.J. Reed pulled my jersey, don't understand why there was no PI call",
+      "deck": "As the Giants were trying to come back in the final minute of Monday night's 17-10 loss to the Lions, quarterback J.J.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-nabers-clear-as-day-d-j-reed-pulled-my-jersey-dont-understand-why-there-was-no-pi-call",
+      "publishedAt": "2026-12-29T13:30:24+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "deck": "Article URL: https://github.com/constantterm/gln/tree/main Comments URL: https://news.ycombinator.com/item?id=51103319 Points: 40 # Comments: 6",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "publishedAt": "2026-12-29T13:22:29+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Brian Branch had torso, back evaluated at hospital and is in concussion protocol",
+      "deck": "Lions safety Brian Branch was taken to the hospital after being injured on the final play of the first half of Monday night's 17-10 win over the Giants.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-branch-had-torso-back-evaluated-at-hospital-and-is-in-concussion-protocol",
+      "publishedAt": "2026-12-29T13:16:46+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Buccaneers LB Josiah Trotter tore his ACL days after his brother suffered same injury",
+      "deck": "Week 17 was a rough one for the Trotter family.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buccaneers-lb-josiah-trotter-tore-his-acl-days-after-his-brother-suffered-same-injury",
+      "publishedAt": "2026-12-29T12:59:10+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Lions WR Isaac TeSlaa was inactive for violating team rules",
+      "deck": "The Lions made wide receiver Isaac TeSlaa a healthy scratch for Monday night's game against the Giants and head coach Dan Campbell explained why that was the case after the\u2026",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-wr-isaac-teslaa-was-inactive-for-violating-team-rules",
+      "publishedAt": "2026-12-29T12:52:22+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Sepang denies talks over hosting F1\u2019s 2027 season opener",
+      "deck": "Sepang International Circuit has denied that it is in talks to host the opening round of the 2027 Formula 1 season, or to take over pre-season testing from Bahrain. Reports\u2026",
+      "url": "https://www.motorsport.com/f1/news/sepang-denies-talks-over-hosting-f1s-2027-season-opener/10885434/",
+      "publishedAt": "2026-12-29T12:39:40+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Should Packers keep coach Matt LaFleur? Making the case for and against",
+      "deck": "There's no denying his success -- including developing Jordan Love -- but he hasn't gotten the Packers over the hump in the postseason.",
+      "url": "https://www.espn.com/nfl/story/_/id/50896778/packers-matt-lafleur-contract-fire-playoff-record",
+      "publishedAt": "2026-12-29T12:28:40+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Saints contract incentives: Who could cash in and who could miss out?",
+      "deck": "Chris Olave is just one of many New Orleans players with a shot at adding holiday bonuses in the final two weeks of the season.",
+      "url": "https://www.espn.com/nfl/story/_/id/50906168/new-orleans-saints-contract-incentives-cash-miss-out",
+      "publishedAt": "2026-12-29T12:28:40+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Bruno Senna on missing out on Brawn\u2019s title-winning F1 seat: \u201cYou have to take the gambles\u201d",
+      "deck": "Former Formula 1 driver Bruno Senna has recalled how he came close to a seat with the team that went on to win the 2009 world championship. After finishing as runner-up in\u2026",
+      "url": "https://www.motorsport.com/f1/news/bruno-senna-on-missing-out-on-brawns-title-winning-f1-seat-you-have-to-take-the-gambles/10885425/",
+      "publishedAt": "2026-12-29T12:08:31+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "A Muon was Detected to Ring This Bell",
+      "deck": "Partaking in the awe of the enormity of the universe, this year [Sean Hodgins] wanted to decorate the Christmas tree with as close to real stars as possible. Detecting\u2026",
+      "url": "https://hackaday.com/2026/12/29/a-muon-was-detected-to-ring-this-bell/",
+      "publishedAt": "2026-12-29T12:00:56+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Bayview\u2019s \u2018Mr. Gumbo\u2019 shares his famous stew: Vegan style",
+      "deck": "\"Once the meat eaters got a hold of it,\" said Ball, \"they loved it.\" Now, Ball's \"California greens\" is a holiday table staple. Bayview\u2019s \u2018Mr. Gumbo\u2019 shares his famous stew:\u2026",
+      "url": "https://missionlocal.org/2026/12/bayview-gumbo-social-recipe/",
+      "publishedAt": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Forecasters warn this year's Rose Parade is going to be a historic mess",
+      "deck": "The last time it rained this bad, floods killed dozens.",
+      "url": "https://www.sfgate.com/bayarea/article/rose-parade-rain-22600344.php",
+      "publishedAt": "2026-12-29T12:00:00+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Langlands reciprocity for GL\u2099 over number fields and Grand Riemann Hypothesis",
+      "deck": "Article URL: https://github.com/constantterm/gln Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 58 # Comments: 13",
+      "url": "https://github.com/constantterm/gln",
+      "publishedAt": "2026-12-29T11:58:22+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+      "deck": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live.\u2026",
+      "url": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/",
+      "publishedAt": "2026-12-29T11:55:55+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Zak Brown puts McLaren Speedtail production prototype up for sale",
+      "deck": "McLaren Racing CEO Zak Brown is selling his McLaren Speedtail, which he turned heads in when he pulled up to the Silverstone paddock for the 2025 British Grand Prix weekend.\u2026",
+      "url": "https://www.motorsport.com/f1/news/zak-brown-puts-mclaren-speedtail-production-prototype-up-for-sale/10885415/",
+      "publishedAt": "2026-12-29T11:50:05+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "deck": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL:\u2026",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "publishedAt": "2026-12-29T11:37:46+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "J.J. McCarthy says he doesn't know yet how serious his hand injury is",
+      "deck": "The Giants' starting quarterback said after losing to the Lions that he'll have more testing on Tuesday.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/j-j-mccarthy-says-he-doesnt-know-yet-how-serious-his-hand-injury-is",
+      "publishedAt": "2026-12-29T11:33:33+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Ferrari considers Christian Horner for team chief role despite CEO opposition - Report",
+      "deck": "Ferrari has approached former Red Bull Racing CEO and team principal Christian Horner about its vacant team chief role, but the Briton faces opposition from chief executive\u2026",
+      "url": "https://www.motorsport.com/f1/news/ferrari-considers-christian-horner-for-team-chief-role-despite-ceo-opposition-report/10885409/",
+      "publishedAt": "2026-12-29T11:16:50+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "deck": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL:\u2026",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:12:53+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "deck": "Article URL: https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html Comments URL:\u2026",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "publishedAt": "2026-12-29T10:54:19+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "49ers can't clinch the No. 1 seed this week unless Lions and Bears tie",
+      "deck": "The 49ers won't be able to rest their starters in Week 18 unless something highly unlikely happens: A Lions-Bears tie.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-cant-clinch-the-no-1-seed-this-week-unless-lions-and-bears-tie",
+      "publishedAt": "2026-12-29T10:34:49+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Our verdict on the worst moment of F1 2026",
+      "deck": "What's the worst moment of F1 2026? We asked our team, here's what they said",
+      "url": "https://www.the-race.com/formula-1/our-verdict-on-the-worst-moment-of-f1-2026/",
+      "publishedAt": "2026-12-29T10:19:07+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "F1 2026 recap: Alpine overcomes controversy and turmoil to find light at the end of the tunnel",
+      "deck": "\"It's 'ni'. That means no, it means yes, means in the middle.\" Flavio Briatore perhaps summed up Alpine's season the best when speaking at the Las Vegas Grand Prix weekend.\u2026",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-alpine-overcomes-controversy-and-turmoil-to-find-light-at-the-end-of-the-tunnel/10884478/",
+      "publishedAt": "2026-12-29T09:04:15+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "The Bagnaia Ducati data that should worry Aprilia",
+      "deck": "Aprilia must go into next year super-aware of new signing Pecco Bagnaia's recent form",
+      "url": "https://www.the-race.com/motogp/the-bagnaia-ducati-data-that-should-worry-aprilia/",
+      "publishedAt": "2026-12-29T09:01:05+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Windows on ARM? Try \u201998 on Apple Silicon",
+      "deck": "Windows hasn\u2019t always been totally stuck on x86 \u2014 both Windows CE and NT for Workstations were ported to several different architectures\u2013 but Windows 98 absolutely was.\u2026",
+      "url": "https://hackaday.com/2026/12/29/windows-on-arm-try-98-on-apple-silicon/",
+      "publishedAt": "2026-12-29T09:00:47+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
+      "deck": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies\u2026",
+      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/",
+      "publishedAt": "2026-12-29T08:56:45+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Jahmyr Gibbs says he has \"a little bone bruise\" on his hip, will play Sunday vs. Bears",
+      "deck": "The Lions' star running back will be good to go this week after getting banged up on Monday night.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jahmyr-gibbs-says-he-has-a-little-bone-bruise-on-his-hip-will-play-sunday-vs-bears",
+      "publishedAt": "2026-12-29T08:41:02+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "DIY Drone Blaster from Microwave Oven Parts",
+      "deck": "This microwave drone weapon is firmly in the \u201cDon\u2019t Try This At Home\u201d category, however it is very educational. It\u2019s not [Tech Ingredients] first venture into directive\u2026",
+      "url": "https://hackaday.com/2026/12/28/diy-drone-blaster-from-microwave-oven-parts/",
+      "publishedAt": "2026-12-29T06:00:42+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 16",
+      "deck": "The Lions beat the Giants on Monday night, setting up a Lions-Bears NFC North championship game next week, and leaving the Giants only a game ahead in the NFC East.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-16",
+      "publishedAt": "2026-12-29T05:40:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Woman goes missing with dog in El Dorado County",
+      "deck": "Loved ones are searching for a woman who has been missing since before Christmas.",
+      "url": "https://www.sfgate.com/bayarea/article/jaqueline-slight-missing-22600821.php",
+      "publishedAt": "2026-12-29T05:29:13+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "rm -rf /usr (2011)",
+      "deck": "Article URL: https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123 Comments URL: https://news.ycombinator.com/item?id=51099356 Points: 128 # Comments: 60",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "publishedAt": "2026-12-29T05:28:12+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "After second-quarter sideline exchange with John Harbaugh, Cam Skattebo got one carry",
+      "deck": "In the first quarter of Monday night's loss to the Lions, Giants running back Cam Skattebo had three carries.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/after-second-quarter-sideline-exchange-with-john-harbaugh-cam-skattebo-got-one-carry",
+      "publishedAt": "2026-12-29T05:25:25+00:00"
+    },
+    {
+      "cat": "MUSIC",
+      "tag": "ALBUM REVIEW",
+      "source": "Pitchfork",
+      "title": "Human Assholes",
+      "deck": "The Amsterdam indie rockers\u2019 third album packs jittery energy and extra musical flair into Willem Smit\u2019s stories of everyman uncertainty and triumph.",
+      "url": "https://pitchfork.com/reviews/personal-trainer-human-assholes/",
+      "publishedAt": "2026-12-29T05:00:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ESPN NFL",
+      "title": "Lions hold off the Giants, as Detroit's defense fuels a fourth straight win",
+      "deck": "The Lions set up a huge NFC North showdown with the Bears next week, while the Giants suffered another loss.",
+      "url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
+      "publishedAt": "2026-12-29T04:41:35+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Monday Night Football: Lions hold on to defeat Giants 17-10",
+      "deck": "Giants quarterback J.J. McCarthy injured his throwing hand on the final drive.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-hold-on-to-defeat-giants-17-10",
+      "publishedAt": "2026-12-29T04:34:01+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Gratitude in the Time of Private Equity",
+      "deck": "Article URL: https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/ Comments URL: https://news.ycombinator.com/item?id=51098599 Points: 128 # Comments: 55",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "publishedAt": "2026-12-29T03:48:08+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Giants convert Jahmyr Gibbs' fumble into an Isaiah Likely TD",
+      "deck": "The Giants had only 25 yards in the third quarter.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-convert-jahmyr-gibbs-fumble-into-isaiah-likely-td",
+      "publishedAt": "2026-12-29T03:43:50+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Measuring 20-Nanometer Displacements with an Opto-Interrupter",
+      "deck": "The hardest part of making a highly precise displacement sensor isn\u2019t getting the raw precision \u2013 a sensitive ADC makes that easy \u2013 but eliminating enough error to make that\u2026",
+      "url": "https://hackaday.com/2026/12/28/measuring-20-nanometer-displacements-with-an-opto-interrupter/",
+      "publishedAt": "2026-12-29T03:00:50+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Autopsy: Bullet that killed Olivia Kim Quinn traveled \u2018left to right\u2019",
+      "deck": "No charges yet filed following fatal Dec. 11 encounter between Lowell High educator, off-duty CBP officer Autopsy: Bullet that killed Olivia Kim Quinn traveled \u2018left to right\u2019",
+      "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-autopsy/",
+      "publishedAt": "2026-12-29T02:48:43+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "Storm winds blow train cars off Northern California bridge",
+      "deck": "The falling train cars downed power lines.",
+      "url": "https://www.sfgate.com/bayarea/article/california-bridge-train-derail-22600577.php",
+      "publishedAt": "2026-12-29T02:13:10+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "OpenRouter for Uncensored Models",
+      "deck": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 509 # Comments: 175",
+      "url": "https://openuncensored.com",
+      "publishedAt": "2026-12-29T01:30:04+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Removing a fraud prevention test from Claude",
+      "deck": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points:\u2026",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "publishedAt": "2026-12-29T01:18:53+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Humane",
+      "deck": "Article URL: https://www.yanirnulman.com/humane Comments URL: https://news.ycombinator.com/item?id=51097400 Points: 281 # Comments: 105",
+      "url": "https://www.yanirnulman.com/humane",
+      "publishedAt": "2026-12-29T01:13:50+00:00"
     },
     {
       "cat": "MUSIC",
@@ -20,15 +578,6 @@
       "publishedAt": "2026-12-29T00:40:36+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Inference Cooperative",
-      "deck": "Article URL: https://inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51096845 Points: 15 # Comments: 2",
-      "url": "https://inference.coop/",
-      "publishedAt": "2026-12-29T00:18:46+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 EDM",
       "source": "EDM.com",
@@ -36,15 +585,6 @@
       "deck": "For the organizers of \u00bfPorQu\u00e9No?, a long-held plan to throw their festival by the sea is about to become reality.",
       "url": "https://edm.com/events/tulum-porqueno-festival-2027/",
       "publishedAt": "2026-12-29T00:09:55+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Monday Night Football: Lions WR Amon-Ra St. Brown, Giants OLB Von Miller are active",
-      "deck": "The Lions will have wide receiver Amon-Ra St.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/monday-night-football-lions-wr-amon-ra-st-brown-giants-olb-von-miller-are-active",
-      "publishedAt": "2026-12-29T00:07:05+00:00"
     },
     {
       "cat": "TECH",
@@ -56,15 +596,6 @@
       "publishedAt": "2026-12-29T00:00:01+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Brian Schottenheimer on speculation about his future: It's real; it is what it is",
-      "deck": "Cowboys owner Jerry Jones alluded to big offseason changes following Sunday's 3024 loss to the Jaguars.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brian-schottenheimer-on-speculation-about-his-future-its-real-it-is-what-it-is",
-      "publishedAt": "2026-12-28T23:42:57+00:00"
-    },
-    {
       "cat": "SF",
       "tag": "SAN FRANCISCO",
       "source": "Mission Local",
@@ -74,42 +605,6 @@
       "publishedAt": "2026-12-28T23:42:31+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Zaire Franklin unlikely to be suspended for injuring Kyle Monangai's knee",
-      "deck": "Packers linebacker Zaire Franklin is unlikely to be suspended for injuring the knee of Bears running back Kyle Monangai.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/zaire-franklin-unlikely-to-be-suspended-for-injuring-kyle-monangais-knee",
-      "publishedAt": "2026-12-28T23:20:47+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Progress in the slow removal of high memory",
-      "deck": "Article URL: https://lwn.net/Articles/1111617/ Comments URL: https://news.ycombinator.com/item?id=51096046 Points: 14 # Comments: 0",
-      "url": "https://lwn.net/Articles/1111617/",
-      "publishedAt": "2026-12-28T23:09:32+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Mike Vrabel on Patriots' effort at Jets: \"We played like dog sh-t\"",
-      "deck": "Lost in the conversation regarding whether and when Patriots quarterback Drake Maye will return to the lineup is the question of what in the hell happened to the Patriots\u2026",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-vrabel-on-patriots-effort-at-jets-we-played-like-dog-sh-t",
-      "publishedAt": "2026-12-28T22:51:49+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Cowboys TE Luke Schoonmaker has high-ankle sprain",
-      "deck": "Cowboys tight end Luke Schoonmaker's season, and likely his career in Dallas, is finished.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-te-luke-schoonmaker-has-high-ankle-sprain",
-      "publishedAt": "2026-12-28T22:42:50+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "NEW MUSIC \u00b7 EDM",
       "source": "EDM.com",
@@ -117,15 +612,6 @@
       "deck": "Dolla says the growing volume of AI-generated music on Beatport is becoming difficult to stomach, though he insists his criticism is directed at the people submitting it\u2026",
       "url": "https://edm.com/news/dom-dolla-speaks-out-ai-generated-music-beatport/",
       "publishedAt": "2026-12-28T22:41:51+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "New Polymarket accounts tripled to 32.5% of YES buyers before the Cuba strike",
-      "deck": "Article URL: https://www.petervijeh.com/projects/cuba-strike Comments URL: https://news.ycombinator.com/item?id=51095595 Points: 142 # Comments: 57",
-      "url": "https://www.petervijeh.com/projects/cuba-strike",
-      "publishedAt": "2026-12-28T22:35:04+00:00"
     },
     {
       "cat": "MUSIC",
@@ -147,15 +633,6 @@
     },
     {
       "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "The CIA's Covert Playbook in Cuba: An \"Amtrunk\" Precedent",
-      "deck": "Article URL: https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent Comments URL: https://news.ycombinator.com/item?id=51095482\u2026",
-      "url": "https://nsarchive.gwu.edu/briefing-book/cuba/2026-11-17/cias-covert-playbook-cuba-amtrunk-precedent",
-      "publishedAt": "2026-12-28T22:25:55+00:00"
-    },
-    {
-      "cat": "TECH",
       "tag": "MAKER \u00b7 TECH",
       "source": "Adafruit",
       "title": "Which employer did Guido van Rossum like the most?",
@@ -164,40 +641,13 @@
       "publishedAt": "2026-12-28T22:22:26+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Browns file appeal with Ohio Supreme Court of order that blocks $600 million in stadium funding",
-      "deck": "The Browns' lawyers spent a large chunk of the holiday weekend churning out billable hours.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/browns-file-appeal-with-ohio-supreme-court-of-order-that-blocks-600-million-in-stadium-funding",
-      "publishedAt": "2026-12-28T22:20:00+00:00"
-    },
-    {
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
       "title": "The recovery of the Morris Worm's original source code, after 38 years",
-      "deck": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 63 # Comments: 14",
+      "deck": "Article URL: https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm Comments URL: https://news.ycombinator.com/item?id=51095312 Points: 297 # Comments: 59",
       "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
       "publishedAt": "2026-12-28T22:13:22+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Malik Willis to have core muscle surgery, will miss the rest of the season",
-      "deck": "Dolphins quarterback Malik Willis has played his final snap of the 2026 season.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-to-have-core-muscle-surgery-will-miss-the-rest-of-the-season",
-      "publishedAt": "2026-12-28T22:08:39+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Breaking AES for the Price of a Kebab: DIY Side-Channel Power Analysis [video]",
-      "deck": "Article URL: https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer Comments URL:\u2026",
-      "url": "https://media.ccc.de/v/40c3-2800-breaking-aes-for-the-price-of-a-kebab-diy-side-channel-power-analysis-without-a-chipwhisperer",
-      "publishedAt": "2026-12-28T22:04:21+00:00"
     },
     {
       "cat": "TECH",
@@ -209,24 +659,6 @@
       "publishedAt": "2026-12-28T21:58:15+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Matt LaFleur: Would be \"kind of shocking to me\" if Zaire Franklin were suspended",
-      "deck": "Packers head coach Matt LaFleur told reporters on Monday that he\u2019s not expecting linebacker Zaire Franklin to be suspended after last Friday\u2019s incident with Bears running\u2026",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/matt-lafleur-would-be-kind-of-shocking-to-me-if-zaire-franklin-were-suspended",
-      "publishedAt": "2026-12-28T21:56:20+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Carson Beck will start at QB for Cardinals in Week 17",
-      "deck": "Carson Beck will remain the Cardinals' quarterback in Week 17.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/carson-beck-will-start-at-qb-for-cardinals-in-week-17",
-      "publishedAt": "2026-12-28T21:54:33+00:00"
-    },
-    {
       "cat": "TECH",
       "tag": "MAKER \u00b7 TECH",
       "source": "Adafruit",
@@ -236,24 +668,6 @@
       "publishedAt": "2026-12-28T21:49:24+00:00"
     },
     {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Sean Payton on Pat Bryant II replay blunder: NFL has \"all those angles\"",
-      "deck": "Friday's mistake will likely delay the league's embrace of transparency in the replay process.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/sean-payton-on-pat-bryant-ii-replay-blunder-nfl-has-all-those-angles",
-      "publishedAt": "2026-12-28T21:46:11+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Bills sign TE Zach Davidson to active roster",
-      "deck": "The Bills are signing tight end Zach Davidson to the active roster, the team announced Monday.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bills-sign-te-zach-davidson-to-active-roster",
-      "publishedAt": "2026-12-28T21:42:21+00:00"
-    },
-    {
       "cat": "TECH",
       "tag": "MAKER \u00b7 TECH",
       "source": "Adafruit",
@@ -261,33 +675,6 @@
       "deck": "The source code for Windows 3.1 is now on archive.org, 34 years after Microsoft shipped the operating system, Tom\u2019s Hardware reports. The code came from an IBM OS/2\u2026",
       "url": "https://blog.adafruit.com/2026/12/28/34-year-old-windows-3-1-source-code-leaks/",
       "publishedAt": "2026-12-28T21:41:10+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Ravens activate CB Bilhal Kone from injured reserve",
-      "deck": "The Ravens announced a few roster moves on Monday afternoon.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-activate-cb-bilhal-kone-from-injured-reserve",
-      "publishedAt": "2026-12-28T21:37:06+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Mike McCarthy says it's in the Steelers' best interest for him to continue to call plays",
-      "deck": "The Steelers' head coach is under fire for the team's pathetic offensive performance since cutting Aaron Rodgers.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-says-its-in-the-steelers-best-interest-for-him-to-continue-to-call-plays",
-      "publishedAt": "2026-12-28T21:29:05+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Show HN: Stem Fission, a new music source separation model",
-      "deck": "Hello all! I\u2019m Reuben, and I lead the team that made Stem Fission, a new music source separation model. It takes a song and separates out the vocals/drums/bass/other\u2026",
-      "url": "https://github.com/facebookresearch/stem-fission",
-      "publishedAt": "2026-12-28T21:28:47+00:00"
     },
     {
       "cat": "TECH",
@@ -356,26 +743,8 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "Fraude \u2013 Anthropic Wall of Shame",
-      "deck": "Article URL: https://edison-land.github.io/fraude/?lang=en Comments URL: https://news.ycombinator.com/item?id=51093899 Points: 383 # Comments: 78",
-      "url": "https://edison-land.github.io/fraude/?lang=en",
-      "publishedAt": "2026-12-28T20:39:57+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "deck": "Article URL: https://lamaterial.com/p/x2-six-flags-investigation Comments URL: https://news.ycombinator.com/item?id=51093891 Points: 111 # Comments: 32",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "publishedAt": "2026-12-28T20:39:24+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Check if Claude's trojan ran on your device",
-      "deck": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 655 # Comments: 217",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "deck": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 1045 # Comments: 348",
       "url": "https://github.com/LayoutXML/Umber-Finch-check",
       "publishedAt": "2026-12-28T20:36:56+00:00"
     },
@@ -383,28 +752,10 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "Beyond the Git bottleneck: scaling Git on any server",
-      "deck": "Article URL: https://www.source.dev/journal/beyond-the-git-bottleneck Comments URL: https://news.ycombinator.com/item?id=51093845 Points: 46 # Comments: 9",
-      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
-      "publishedAt": "2026-12-28T20:36:38+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
       "title": "Time to DeClaude",
-      "deck": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1146 # Comments: 234",
+      "deck": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1884 # Comments: 470",
       "url": "https://de-claude.net/",
       "publishedAt": "2026-12-28T20:36:07+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
-      "deck": "Article URL: https://yacht-simulator.up.railway.app Comments URL: https://news.ycombinator.com/item?id=51093827 Points: 59 # Comments: 10",
-      "url": "https://yacht-simulator.up.railway.app",
-      "publishedAt": "2026-12-28T20:35:37+00:00"
     },
     {
       "cat": "F1",
@@ -420,18 +771,9 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "deck": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 584 # Comments: 288",
+      "deck": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 915 # Comments: 409",
       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
       "publishedAt": "2026-12-28T20:16:25+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Raiders lose center Tyler Linderbaum for season with bicep injury",
-      "deck": "Raiders center Tyler Linderbaum will miss the rest of the season after injuring his bicep on Sunday against the Titans.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-lose-center-tyler-linderbaum-for-season-with-bicep-injury",
-      "publishedAt": "2026-12-28T20:12:27+00:00"
     },
     {
       "cat": "F1",
@@ -479,24 +821,6 @@
       "publishedAt": "2026-12-28T17:55:04+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "MAKER \u00b7 TECH",
-      "source": "Adafruit",
-      "title": "A Moon Clock Joins A Raspberry Pi Network",
-      "deck": "Great project from maker Vincent Campos up on Adafruit Playground: A Matrix Portal M4 moon clock (from an AdaBox) that\u2019s now a node on my home network of Raspberry Pies. \ud83d\ude42\u2026",
-      "url": "https://blog.adafruit.com/2026/12/28/a-moon-clock-joins-a-raspberry-pi-network/",
-      "publishedAt": "2026-12-28T17:19:07+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "MAKER \u00b7 TECH",
-      "source": "Adafruit",
-      "title": "The future of the libjpeg-turbo library",
-      "deck": "The libjpeg-turbo project has opened a discussion on GitHub about where the library goes from here. libjpeg-turbo is a JPEG image codec. It uses SIMD instructions, a\u2026",
-      "url": "https://blog.adafruit.com/2026/12/28/the-future-of-the-libjpeg-turbo-library/",
-      "publishedAt": "2026-12-28T17:02:06+00:00"
-    },
-    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Motorsport",
@@ -513,15 +837,6 @@
       "deck": "The works in this exhibition evoke motion, instability and mystery. \u2018Dewey Crumpler: Sonic Lineages,\u2019 at the Museum of the African Diaspora",
       "url": "https://missionlocal.org/2026/12/dewey-crumpler-sonic-lineages-at-the-museum-of-the-african-diaspora/",
       "publishedAt": "2026-12-28T17:00:00+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "Building a Shape-Shifting VTOL Quadcopter",
-      "deck": "Combining the advantages of quadcopters and RC airplanes into a single machine would create a system capable of vertical take-off and landing that does not have to sacrifice\u2026",
-      "url": "https://hackaday.com/2026/12/28/building-a-shape-shifting-vtol-quadcopter/",
-      "publishedAt": "2026-12-28T16:30:04+00:00"
     },
     {
       "cat": "MUSIC",
@@ -551,15 +866,6 @@
       "publishedAt": "2026-12-28T15:45:01+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "The Noise-Reduction Systems that Addressed Audio Tape\u2019s Flaws",
-      "deck": "Analog audio tapes work by magnetizing iron granules to reproduce a recorded voltage waveform. Subsequently, a read head can pick up this pattern and recreate the signal,\u2026",
-      "url": "https://hackaday.com/2026/12/28/the-noise-reduction-systems-that-addressed-audio-tapes-flaws/",
-      "publishedAt": "2026-12-28T15:30:28+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "MUSIC",
       "source": "Stereogum",
@@ -567,15 +873,6 @@
       "deck": "",
       "url": "https://stereogum.com/2655312/bing-crosby-breaks-billboard-record-with-69-year-gap-between-1-albums/news/",
       "publishedAt": "2026-12-28T15:02:15+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Jaguars send Cowboys to fourth straight loss, remain in play for AFC's No. 2 seed",
-      "deck": "The Jaguars started and finished fast, overcoming the Cowboys to keep their hopes of a No. 2 seed alive.",
-      "url": "https://www.espn.com/nfl/story/_/id/50860999/jaguars-beat-cowboys-sunday-night-trevor-lawrence-george-pickens",
-      "publishedAt": "2026-12-28T15:00:33+00:00"
     },
     {
       "cat": "F1",
@@ -587,42 +884,6 @@
       "publishedAt": "2026-12-28T15:00:03+00:00"
     },
     {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "Ex-Ferrari academy boss clears up rumours Maranello \u201cmissed\u201d Kimi Antonelli",
-      "deck": "Watching Bologna-born Kimi Antonelli deliver Italy\u2019s first Formula 1 drivers\u2019 championship since Alberto Ascari in 1953 - wearing Mercedes silver instead of Ferrari red -\u2026",
-      "url": "https://www.motorsport.com/f1/news/ex-ferrari-academy-boss-clears-up-rumors-maranello-missed-kimi-antonelli/10885246/",
-      "publishedAt": "2026-12-28T15:00:03+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "The crucial lesson Sergio Perez didn\u2019t expect to learn at Cadillac",
-      "deck": "\u201cIt\u2019s better to be alone than in bad company,\u201d a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some\u2026",
-      "url": "https://www.motorsport.com/f1/news/the-crucial-lesson-sergio-perez-didnt-expect-to-learn-at-cadillac/10885308/",
-      "publishedAt": "2026-12-28T15:00:03+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Barnwell: What Week 16 losses mean for the Browns, Patriots and Steelers in the AFC wild-card hunt",
-      "deck": "The Browns, Patriots and Steelers are fighting for two wild-card spots, but all three suffered bad losses Sunday. Let's sort out this race with two weeks left.",
-      "url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns",
-      "publishedAt": "2026-12-28T14:37:35+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "How Minnesota pressure led to J.J. McCarthy's New York shine",
-      "deck": "All that happened in Minnesota left McCarthy calloused and hardened, and perhaps ready for the challenges ahead in New York.",
-      "url": "https://www.espn.com/nfl/story/_/id/50891970/giants-jj-mccarthy-takes-new-york-vikings-mnf",
-      "publishedAt": "2026-12-28T14:35:40+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "MUSIC",
       "source": "Stereogum",
@@ -632,33 +893,6 @@
       "publishedAt": "2026-12-28T14:30:02+00:00"
     },
     {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "Stefano Domenicali says F1 movie sequel is already being made with different projects following",
-      "deck": "A year after the Formula 1 CEO asked for patience, Stefano Domenicali has put a date on the follow-up to the F1 movie. The Italian has confirmed that a sequel to the\u2026",
-      "url": "https://www.motorsport.com/f1/news/domenicali-says-f1-movie-sequel-is-already-being-made-with-different-projects-following/10885291/",
-      "publishedAt": "2026-12-28T14:05:02+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Can the Chiefs dominate via defense? Browns' playoff hopes over? NFL Week 16 lingering questions",
-      "deck": "Our NFL Nation reporters react to all the action, answering the biggest questions coming out this weekend's games.",
-      "url": "https://www.espn.com/nfl/story/_/id/50867730/week-16-games-takeaways-questions-2026",
-      "publishedAt": "2026-12-28T13:55:06+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Debating Week 16 overreactions: Did Aaron Glenn save his job?",
-      "deck": "Aaron Glenn staying put? Matt LaFleur on the hot seat? Chiefs winning the AFC West? Let's overreact to Week 16.",
-      "url": "https://www.espn.com/nfl/story/_/id/50892627/week-16-overreactions-2026-graziano-glenn-jets-lafleur",
-      "publishedAt": "2026-12-28T13:55:06+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "MUSIC",
       "source": "Stereogum",
@@ -666,33 +900,6 @@
       "deck": "In The Alternative Number Ones, I\u2019m reviewing every #1 single in the history of the Billboard Modern Rock Tracks/Alternative Songs, starting with the moment that the chart\u2026",
       "url": "https://stereogum.com/2550330/the-alternative-number-ones-eve-6s-inside-out/columns/the-alternative-number-ones/",
       "publishedAt": "2026-12-28T13:54:35+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "Why Haas switched between Brembo and Carbone Industrie brakes throughout 2026",
-      "deck": "In the first part of our exclusive interview with Haas technical director Andrea De Zordo, we looked back on the American team's 2026 season and discussed why seventh place\u2026",
-      "url": "https://www.motorsport.com/f1/news/why-haas-switched-between-brembo-and-carbone-industrie-brakes-throughout-2026/10885242/",
-      "publishedAt": "2026-12-28T13:30:03+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "Ferrari Sporting Director: Felipe Massa could have won Kimi R\u00e4ikk\u00f6nen\u2019s 2007 title",
-      "deck": "Ferrari\u2019s 2007 Formula 1 crown belongs to Kimi R\u00e4ikk\u00f6nen, the Scuderia\u2019s most recent drivers\u2019 champion. Yet one former Maranello insider argues the trophy could just as\u2026",
-      "url": "https://www.motorsport.com/f1/news/either-one-could-have-won-former-ferrari-sporting-director-says-felipe-massa-had-kimi-raikkonens-sp/10885223/",
-      "publishedAt": "2026-12-28T13:00:03+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "The Cube Collective Is Listening",
-      "deck": "A cube with a complex, glowing surface, sits in the corner of the room. Listening, thinking, patiently analysing. It powers up its mmWave radar, detects a human \u2013 and turns\u2026",
-      "url": "https://hackaday.com/2026/12/28/the-cube-collective-is-listening/",
-      "publishedAt": "2026-12-28T12:00:44+00:00"
     },
     {
       "cat": "SF",
@@ -742,15 +949,6 @@
     {
       "cat": "F1",
       "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "The hidden reasons that affected Alpine's 2026 F1 season",
-      "deck": "\"The last walk of shame of the year!\" With those words, Pierre Gasly walked into the Formula 1 paddock at the Yas Marina Circuit in Abu Dhabi on Sunday morning. The\u2026",
-      "url": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/",
-      "publishedAt": "2026-12-28T10:30:02+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
       "source": "The Race",
       "title": "Bidding wars and mid-season exits: The true cost of an F2 seat",
       "deck": "As Lando Norris's team prepares to join F2, driver selection is among its most pressing priorities. But how does a team pick a driver - and what are the costs?",
@@ -776,105 +974,6 @@
       "publishedAt": "2026-12-28T09:14:06+00:00"
     },
     {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "The three factors behind Red Bull's slow start to F1 2026",
-      "deck": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers\u2019 favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July\u2026",
-      "url": "https://www.motorsport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885159/",
-      "publishedAt": "2026-12-28T09:12:14+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "Reverse-Engineering an Ultra-Optimized Panel Voltage Meter",
-      "deck": "Although panel voltage meters do not seem like such an exciting component in general, the round, 22 mm voltage display that [Big Clive] had recently in for a teardown and\u2026",
-      "url": "https://hackaday.com/2026/12/28/reverse-engineering-an-ultra-optimized-panel-voltage-meter/",
-      "publishedAt": "2026-12-28T09:00:35+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Cowboys' Jerry Jones says changes to come in 2027, but mum on names, details",
-      "deck": "Cowboys owner and general manager Jerry Jones acknowledged there will be changes in 2027 but would not get into the who, how and when after his team's 30-24 loss to the\u2026",
-      "url": "https://www.espn.com/nfl/story/_/id/50898509/cowboys-jerry-jones-says-changes-come-2027-mum-names-details",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Heated Jets blow out Pats after QB Smith hurts knee on low hit: Kept 'receipts'",
-      "deck": "Jets quarterback Geno Smith injured his left knee on a low hit late in the first quarter against the Patriots and was ruled out for the second half.",
-      "url": "https://www.espn.com/nfl/story/_/id/50893338/jets-qb-geno-smith-suffers-knee-injury-ruled-out",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Dolphins, on cusp of clinching No. 1 pick, express urgency to win",
-      "deck": "One loss from clinching the No. 1 pick in the 2027 draft, Dolphins players expressed an urgency to win after letting victory slip vs. the Chargers.",
-      "url": "https://www.espn.com/nfl/story/_/id/50895354/dolphins-cusp-securing-no-1-pick-preach-urgency-win",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut",
-      "deck": "The Steelers will prepare rookie Drew Allar to start at quarterback in next Sunday's game against the Titans, coach Mike McCarthy said.",
-      "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "49ers frustrated by sloppy play, missed opportunities as woes vs. Chiefs continue",
-      "deck": "The 49ers now have lost all six meetings against the Chiefs since coach Kyle Shanahan took over in 2017.",
-      "url": "https://www.espn.com/nfl/story/_/id/50897502/49ers-woes-continue-6th-straight-loss-chiefs-shanahan",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "'Championship defense' by Chiefs keeps division hopes alive",
-      "deck": "The Chiefs' defense held the 49ers to a season-low nine points while keeping them out of the end zone on Sunday.",
-      "url": "https://www.espn.com/nfl/story/_/id/50897682/chiefs-defense-rebounds-lights-performance-vs-49ers",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Loop's 44-yard FG gives Ravens 1st win since Oct. 11",
-      "deck": "Tyler Loop kicked a 44-yard field goal in overtime to give the Ravens a 23-20 win over the Browns. It was Baltimore's first win since Oct. 11.",
-      "url": "https://www.espn.com/nfl/story/_/id/50896302/tyler-loop-fg-ot-ends-ravens-9-game-winless-streak",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "Pats DT Williams defends rep after hit on Smith: 'I don't play this game dirty'",
-      "deck": "Patriots defensive tackle Milton Williams passionately defended his reputation after his roughing-the-passer penalty for a play on Jets quarterback Geno Smith.",
-      "url": "https://www.espn.com/nfl/story/_/id/50895285/patriots-dt-williams-defends-reputation-hit-qb-smith",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ESPN NFL",
-      "title": "\ud83d\ude08 'Steal City': Panthers troll Steelers multiple times to lead NFL's petty posts",
-      "deck": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
-      "url": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
-      "publishedAt": "2026-12-28T07:06:54+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "ALBUM REVIEW",
       "source": "Pitchfork",
@@ -882,15 +981,6 @@
       "deck": "Two artists with similarly gauzy, atmospheric styles find common ground in hushed ambient music woven from whispers, field recordings, and zither.",
       "url": "https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/",
       "publishedAt": "2026-12-28T05:00:00+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "Jody Scheckter questions Lewis Hamilton\u2019s joy for racing - and explains why he skips F1 grids",
-      "deck": "Ask Lewis Hamilton why he is still suiting up after 20 Formula 1 seasons, and he points straight to passion. Ask Jody Scheckter why he walked away at 30, and you get the\u2026",
-      "url": "https://www.motorsport.com/f1/news/jody-scheckter-questions-lewis-hamiltons-joy-for-racing-and-explains-why-he-skips-f1-grids/10884493/",
-      "publishedAt": "2026-12-27T23:47:31+00:00"
     },
     {
       "cat": "SF",
@@ -1074,15 +1164,6 @@
     },
     {
       "cat": "SF",
-      "tag": "SAN FRANCISCO",
-      "source": "Mission Local",
-      "title": "These Latin holiday drinks feel like love and family at Christmas time",
-      "deck": "My family loves a warm Christmas holiday drink. While we tend to alternate every year, there\u2019s two that stick out: Chocolatey champurrado and sweet atol de elote. And it\u2019s\u2026",
-      "url": "https://missionlocal.org/2026/12/these-latin-holiday-drinks-feel-like-love-and-family-at-christmas-time/",
-      "publishedAt": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "cat": "SF",
       "tag": "BAY AREA",
       "source": "SFGATE",
       "title": "Recently ID'd Oklahoma Jane Doe had heartbreaking life in Northern California",
@@ -1118,15 +1199,6 @@
       "publishedAt": "2026-12-26T05:00:00+00:00"
     },
     {
-      "cat": "SF",
-      "tag": "SAN FRANCISCO",
-      "source": "Mission Local",
-      "title": "Tenderloin Buzz: looking forward to 2027",
-      "deck": "Here are the stats for all 2026 Live on Larkin events and what to expect in 2027. Tenderloin Buzz: looking forward to 2027",
-      "url": "https://missionlocal.org/2026/12/tenderloin-buzz-looking-to-2027/",
-      "publishedAt": "2026-12-25T20:00:00+00:00"
-    },
-    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
@@ -1134,15 +1206,6 @@
       "deck": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in\u2026",
       "url": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/",
       "publishedAt": "2026-12-25T15:30:05+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "SAN FRANCISCO",
-      "source": "Mission Local",
-      "title": "Merry Christmas from Richmond District seniors to you",
-      "deck": "Dozens of senior citizens wearing red Santa hats sat around a live band and sang Frosty the Snowman, Silent Night and other holiday classics in Cantonese. They danced,\u2026",
-      "url": "https://missionlocal.org/2026/12/merry-christmas-from-richmond-district-seniors-to-you/",
-      "publishedAt": "2026-12-25T12:00:00+00:00"
     },
     {
       "cat": "F1",
@@ -1287,69 +1350,6 @@
       "deck": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from\u2026",
       "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/",
       "publishedAt": "2026-12-23T09:26:38+00:00"
-    },
-    {
-      "cat": "MUSIC",
-      "tag": "ALBUM REVIEW",
-      "source": "Pitchfork",
-      "title": "Shelf Life",
-      "deck": "The Swedish multidisciplinary artist\u2019s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by compulsive\u2026",
-      "url": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/",
-      "publishedAt": "2026-12-23T05:00:00+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "BAY AREA",
-      "source": "SFGATE",
-      "title": "Man who fired shots at SJSU library admits to separate triple-murder",
-      "deck": "Before the murders last year, the 28-year-old shot at SJSU's library in 2019.",
-      "url": "https://www.sfgate.com/bayarea/article/san-jose-triple-murder-22594350.php",
-      "publishedAt": "2026-12-23T01:48:16+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "BAY AREA",
-      "source": "SFGATE",
-      "title": "Why the UC bought a Piedmont mansion and Half Moon Bay Ritz-Calton",
-      "deck": "The UC owns several California properties, such as the Ritz-Carlton in Half Moon Bay.",
-      "url": "https://www.sfgate.com/bayarea/article/uc-mansion-piedmont-ritz-hmb-22594195.php",
-      "publishedAt": "2026-12-22T23:44:12+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "BAY AREA",
-      "source": "SFGATE",
-      "title": "San Ramon jolted by magnitude 3.8 earthquake hours after earlier quake",
-      "deck": "The earthquake struck at approximately 3:23 p.m. on Tuesday, according to the USGS.",
-      "url": "https://www.sfgate.com/bayarea/article/earthquake-san-ramon-22594265.php",
-      "publishedAt": "2026-12-22T23:43:47+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "BAY AREA",
-      "source": "SFGATE",
-      "title": "King tides close access to Fort Point, Hitchcock's iconic SF vista",
-      "deck": "The spot is a popular location for tourists visiting during the holidays.",
-      "url": "https://www.sfgate.com/bayarea/article/sf-fort-point-tides-22593559.php",
-      "publishedAt": "2026-12-22T20:03:22+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "BAY AREA",
-      "source": "SFGATE",
-      "title": "20-year-old dies on 'extremely hazardous' SoCal winter peak",
-      "deck": "California's winter storms create dangerous conditions on familiar hiking trails.",
-      "url": "https://www.sfgate.com/bayarea/article/hiker-death-mountain-22593548.php",
-      "publishedAt": "2026-12-22T18:20:18+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
-      "deck": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor.\u2026",
-      "url": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/",
-      "publishedAt": "2026-12-22T15:18:48+00:00"
     }
   ]
 }
