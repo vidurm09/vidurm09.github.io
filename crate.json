@@ -1,7 +1,18 @@
 {
-  "updatedAt": "2026-12-28T15:43:18.004639+00:00",
+  "updatedAt": "2026-12-29T01:32:38.590404+00:00",
   "sourceMode": "live",
   "youtubeSets": [
+    {
+      "id": "yt:4ecwDFguliw",
+      "videoId": "4ecwDFguliw",
+      "title": "Kal-El - Full Performance (Live on KEXP)",
+      "channel": "KEXP",
+      "genre": "PSYCH / INDIE",
+      "publishedAt": "2026-12-28T16:00:29+00:00",
+      "thumbnail": "https://i.ytimg.com/vi/4ecwDFguliw/hqdefault.jpg",
+      "watchUrl": "https://www.youtube.com/watch?v=4ecwDFguliw",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/4ecwDFguliw?rel=0"
+    },
     {
       "id": "yt:kxoQNk7pUSo",
       "videoId": "kxoQNk7pUSo",
@@ -45,17 +56,6 @@
       "thumbnail": "https://i.ytimg.com/vi/EZdiVGwQECI/hqdefault.jpg",
       "watchUrl": "https://www.youtube.com/watch?v=EZdiVGwQECI",
       "embedUrl": "https://www.youtube-nocookie.com/embed/EZdiVGwQECI?rel=0"
-    },
-    {
-      "id": "yt:FMIhm8c8ttY",
-      "videoId": "FMIhm8c8ttY",
-      "title": "Sunset Rollercoaster - Full Performance (Live on KEXP)",
-      "channel": "KEXP",
-      "genre": "PSYCH / INDIE",
-      "publishedAt": "2026-12-22T16:00:30+00:00",
-      "thumbnail": "https://i.ytimg.com/vi/FMIhm8c8ttY/hqdefault.jpg",
-      "watchUrl": "https://www.youtube.com/watch?v=FMIhm8c8ttY",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/FMIhm8c8ttY?rel=0"
     },
     {
       "id": "yt:p0eJQFhEOHw",
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 NTS GUIDE TO: TREASURE ISLE DUBS & VERSIONS (R)",
-      "subtitle": "60 minutes of dubs and versions from Duke Reid's Treasure Isle label, the legendary Jamaican record label and\u2026",
+      "title": "NTS 1 Live \u00b7 Mala Junta w/ J.Catriel (R)",
+      "subtitle": "Monthly mixes and \"Bad behaviour\" from the crew behind Berlin's acclaimed Mala Junta parties. Expect throwback trance,\u2026",
       "slug": "live-1",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/0f8c6f44-cd8b-4837-a029-3a0b1eb9bbdb_1785196800.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/73fbf741-a773-40c4-86dd-6bc631f36094_1773532800.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 Through the Monsoon W/ Andrea Costanza",
-      "subtitle": "Andrea Costanza presents Through the Monsoon, a cross-genre journey through his sonic worlds. Like being aboard a\u2026",
+      "title": "NTS 2 Live \u00b7 Seasonal Affective Distortion with Ciao Ciao",
+      "subtitle": "Watching the campfire, crackle slowly. Listening to the rain. Waves of static, sheets of fog. Hours pass. Deep in\u2026",
       "slug": "live-2",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/20496796-b2bc-40d1-b007-793a286b9394_1796169600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/33d341ce-6ef3-4b44-8f35-38c20a38275c_1796169600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"

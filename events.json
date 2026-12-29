@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T15:43:02.775423+00:00",
+  "updatedAt": "2026-12-29T01:32:25.660317+00:00",
   "items": [
     {
       "id": "19hz-d0230eb5ef",
@@ -1464,82 +1464,6 @@
       "summary": "SF Eagle \u00b7 San Francisco \u00b7 electro house, tech house, tribal house"
     },
     {
-      "id": "funcheap-6b40c93309",
-      "title": "HellaSecret Oakland New Year\u2019s Eve Comedy Bash 2027",
-      "url": "https://sf.funcheap.com/oakland-nye-hellasecret/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "Temescal",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Comedy",
-        "Eating & Drinking",
-        "In Person"
-      ],
-      "price": "$15",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Discover a hidden gem Temescal hotspot for Oaxacan tacos, small-batch mezcal, traditional mole, hilarious comedians & a countdown to 2027. Spend the last night of 2026 laughing,\u2026"
-    },
-    {
-      "id": "funcheap-c14a3d17a7",
-      "title": "New Year\u2019s Eve at Oakland Zoo\u2019s \u201cGlowfari\u201d 2026 Lights Festival",
-      "url": "https://sf.funcheap.com/new-years-eve-at-oakland-zoos-glowfari-2026-lights-festival/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Annual Event",
-        "Top Pick",
-        "Fairs & Festivals",
-        "In Person"
-      ],
-      "price": "$29.75",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-6cf4c331c3",
-      "title": "NYE at \u201cLightscape\u201d: Immersive Holiday Light Trail",
-      "url": "https://sf.funcheap.com/nye-at-lightscape-immersive-holiday-light-trail-golden-gate-park-2/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "Golden Gate Park",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "In Person",
-        "Kids & Families",
-        "Outdoors"
-      ],
-      "price": "$32",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-2f6c3e9dcc",
-      "title": "SF\u2019s Epic \u201cPhotosynthesis\u201d Light Show",
-      "url": "https://sf.funcheap.com/sfs-epic-photosynthesis-light-show-conservatory-of-flowers-12/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "Conservatory of Flowers",
-      "city": "San Francisco",
-      "tags": [
-        "Annual Event",
-        "Top Pick",
-        "Art & Museums",
-        "Christmas"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
       "id": "19hz-2f09a41166",
       "title": "Ayybo",
       "url": "https://wl.eventim.us/event/ayybo/708866?afflky=1015Folsom&nts_trk=a9e71352-915a-4f20-8ead-c18765e4a3cc",
@@ -1818,63 +1742,6 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "Public Works \u00b7 San Francisco \u00b7 breaks, funky house, electro house"
-    },
-    {
-      "id": "funcheap-a5d8214a34",
-      "title": "New Year\u2019s Day 2027: 7 Free Guided Walking Tours of SF",
-      "url": "https://sf.funcheap.com/new-years-day-2027-7-free-guided-walking-tours-of-sf/",
-      "date": "2027-01-01",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Annual Event",
-        "Top Pick",
-        "In Person",
-        "New Year's Day"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-3d4e0feb3a",
-      "title": "New Year\u2019s Day at Oakland Zoo\u2019s \u201cGlowfari\u201d 2026 Lights Festival",
-      "url": "https://sf.funcheap.com/new-years-day-at-oakland-zoos-glowfari-2026-lights-festival/",
-      "date": "2027-01-01",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Annual Event",
-        "Top Pick",
-        "Fairs & Festivals",
-        "In Person"
-      ],
-      "price": "$29.75",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-a007123768",
-      "title": "New Year\u2019s Day at \u201cLightscape\u201d: Immersive Holiday Light Trail",
-      "url": "https://sf.funcheap.com/new-years-day-at-lightscape-immersive-holiday-light-trail-2/",
-      "date": "2027-01-01",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "In Person",
-        "Kids & Families",
-        "Outdoors"
-      ],
-      "price": "$32",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
     },
     {
       "id": "19hz-047d4b8ab6",
@@ -2168,18 +2035,140 @@
       "summary": "Monarch \u00b7 San Francisco \u00b7 dubstep, bass music, trap"
     },
     {
-      "id": "funcheap-b75aabf93a",
-      "title": "New Year\u2019s 2027: SF\u2019s Free Guided Walking Tour Weekend",
-      "url": "https://sf.funcheap.com/new-years-2027-sfs-free-guided-walking-tour-weekend-49-tours-2/",
+      "id": "19hz-b2f78ef302",
+      "title": "The Hangover Party",
+      "url": "https://www.eventbrite.com/e/the-hangover-party-nye-weekend-tickets-2004857011290",
       "date": "2027-01-02",
-      "time": "",
-      "venue": "49 Tours",
+      "time": "(10pm-2am)",
+      "venue": "City Nights",
       "city": "San Francisco",
       "tags": [
-        "Annual Event",
+        "EDM",
+        "house",
+        "top 40",
+        "hip-hop"
+      ],
+      "price": "$13.11-49 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "City Nights \u00b7 San Francisco \u00b7 EDM, house, top 40"
+    },
+    {
+      "id": "19hz-2cf745a907",
+      "title": "::The Box:: w/ DJs Special Guest & Usual Suspects",
+      "url": "https://www.facebook.com/events/2136425490244447/",
+      "date": "2027-01-03",
+      "time": "(9:30pm-1:30am)",
+      "venue": "The Blue Lagoon",
+      "city": "Santa Cruz",
+      "tags": [
+        "goth",
+        "industrial",
+        "EBM",
+        "darkwave"
+      ],
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Blue Lagoon \u00b7 Santa Cruz \u00b7 goth, industrial, EBM"
+    },
+    {
+      "id": "19hz-db57682130",
+      "title": "Majitope & Fuse",
+      "url": "https://www.instagram.com/reel/DSk0L9Uklvc/",
+      "date": "2027-01-03",
+      "time": "(9pm)",
+      "venue": "Harlan Records",
+      "city": "San Francisco",
+      "tags": [
+        "house"
+      ],
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Harlan Records \u00b7 San Francisco \u00b7 house"
+    },
+    {
+      "id": "19hz-985c21825f",
+      "title": "Nora En Pure",
+      "url": "https://tixr.com/e/217285",
+      "date": "2027-01-03",
+      "time": "(10pm-2am)",
+      "venue": "The Midway",
+      "city": "San Francisco",
+      "tags": [
+        "progressive house"
+      ],
+      "price": "$28.31-70 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Midway \u00b7 San Francisco \u00b7 progressive house"
+    },
+    {
+      "id": "19hz-5f46bd2e50",
+      "title": "Rufus Du Sol, Dixon b2b Jimi Jules, Julya Karma, Riche",
+      "url": "https://www.tixr.com/groups/npulive/events/r-f-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-205796?axssid=token_4de70979bc03&locale=en-US&cid=edmtrain",
+      "date": "2027-01-03",
+      "time": "(4pm-11pm)",
+      "venue": "Pier 80 Warehouse",
+      "city": "San Francisco",
+      "tags": [
+        "deep house",
+        "minimal",
+        "tech house"
+      ],
+      "price": "$148-172+ | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Pier 80 Warehouse \u00b7 San Francisco \u00b7 deep house, minimal, tech house"
+    },
+    {
+      "id": "19hz-2d1a3f9c83",
+      "title": "Welcome Trans Friends: Heartpiece, Del, T$lur4u, Messiuhhh",
+      "url": "https://www.instagram.com/tranny.messiuhhhhhh/p/Dg8XuKmTioO/",
+      "date": "2027-01-05",
+      "time": "(2pm)",
+      "venue": "The Stud",
+      "city": "San Francisco",
+      "tags": [
+        "electropop",
+        "house",
+        "hard techno"
+      ],
+      "price": "",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Stud \u00b7 San Francisco \u00b7 electropop, house, hard techno"
+    },
+    {
+      "id": "19hz-c54bd475e0",
+      "title": "Downtown First Thursdays",
+      "url": "https://www.eventbrite.com/e/downtown-first-thursdays-official-after-party-sfs-1-street-party-tickets-2007432196739",
+      "date": "2027-01-07",
+      "time": "(5pm-12am)",
+      "venue": "Madarae",
+      "city": "San Francisco",
+      "tags": [
+        "house"
+      ],
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Madarae \u00b7 San Francisco \u00b7 house"
+    },
+    {
+      "id": "funcheap-b7d92f2570",
+      "title": "Bank of America\u2019s \u201cMuseums On Us\u201d Free Museum Weekend",
+      "url": "https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2027-14/",
+      "date": "2027-08-07",
+      "time": "",
+      "venue": "2027",
+      "city": "San Francisco",
+      "tags": [
         "Top Pick",
-        "In Person",
-        "New Year's Day"
+        "Art & Museums",
+        "East Bay",
+        "Free Museum Day"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
