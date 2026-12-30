@@ -1,42 +1,6 @@
 {
-  "updatedAt": "2026-12-29T14:38:49.506919+00:00",
+  "updatedAt": "2026-12-30T13:45:16.815103+00:00",
   "items": [
-    {
-      "id": "19hz-218df2ca73",
-      "title": "House/Not House - Huffy",
-      "url": "http://www.makeoutroom.com/calendar.html",
-      "date": "2026-12-29",
-      "time": "(9pm-2am)",
-      "venue": "Makeout Room",
-      "city": "San Francisco",
-      "tags": [
-        "house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Makeout Room \u00b7 San Francisco \u00b7 house"
-    },
-    {
-      "id": "19hz-4f86f34109",
-      "title": "Interzone: Darkwave End Of Year Party - Hex Embrace, Byter, Rafael Fierro",
-      "url": "https://ra.co/events/2596211",
-      "date": "2026-12-29",
-      "time": "(9pm-2am)",
-      "venue": "F8 1192 Folsom",
-      "city": "San Francisco",
-      "tags": [
-        "darkwave",
-        "goth",
-        "post-punk",
-        "industrial",
-        "EBM"
-      ],
-      "price": "free b4 10 / $5 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 darkwave, goth, post-punk"
-    },
     {
       "id": "19hz-5eb29281c3",
       "title": "BUNT. - San Jose Warehouse",
@@ -1691,6 +1655,196 @@
       "summary": "Public Works \u00b7 San Francisco \u00b7 breaks, funky house, electro house"
     },
     {
+      "id": "funcheap-01ee535f9d",
+      "title": "Free Castro Art Walk 2027",
+      "url": "https://sf.funcheap.com/free-castro-art-walk-2027-years-day/",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "New Year\u2019s Day",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Art & Museums",
+        "Community",
+        "In Person"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "The January 1 Castro Art Walk is a free community art event featuring nine gallery and merchant events across the Castro, with works in multiple mediums by local and international\u2026"
+    },
+    {
+      "id": "funcheap-6fb5b6f657",
+      "title": "Free New Year\u2019s Day 2027 Trivia Race in Downtown SF Park",
+      "url": "https://sf.funcheap.com/free-new-years-day-2027-trivia-race-in-downtown-sf-park-dec-31-jan-3/",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "Dec. 31-Jan. 3",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Downtown San Francisco",
+        "Fun & Games",
+        "In Person"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
+      "id": "funcheap-10be8ff161",
+      "title": "Friday Roller Disco on New Year\u2019s Day",
+      "url": "https://sf.funcheap.com/friday-roller-disco-years-day-sf/",
+      "date": "2027-01-01",
+      "time": "11:00 PM",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Adults Only",
+        "Fun & Games",
+        "In Person"
+      ],
+      "price": "$24.13",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Friday Roller Disco is an 18-and-over skating session at Church Of 8 Wheels in San Francisco. The session runs from 7:00 to 11:00 PM, with skate rentals available for $5.00 separately\u2026"
+    },
+    {
+      "id": "funcheap-2ee55f8d09",
+      "title": "Music For The Masses: Dark 80s New Wave / New Year\u2019s Nite 2027",
+      "url": "https://sf.funcheap.com/music-masses-dark-80s-wave-years-nite-2027-sf/",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Adults Only",
+        "Club / DJ",
+        "In Person"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Music For The Masses returns to Cat Club for a 21+ dark \u201980s new wave dance night with DJ Omar spinning artists including Depeche Mode, New Order, Joy Division, the Cure, Siouxsie and\u2026"
+    },
+    {
+      "id": "funcheap-6a9f3c60b4",
+      "title": "Pier 39 New Year\u2019s Day Hourly Snowfall & 60-Foot Tree",
+      "url": "https://sf.funcheap.com/pier-39-years-day-hourly-snowfall-60foot-tree-sf/",
+      "date": "2027-01-01",
+      "time": "9pm",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Kids & Families",
+        "New Year's Day"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Start the new year with a little waterfront winter. On Friday, January 1, PIER 39 makes it snow in the Entrance Plaza every hour from 5 to 9pm, with showings at 5, 6, 7, 8 and 9pm\u2026"
+    },
+    {
+      "id": "funcheap-d7693fe9cb",
+      "title": "R&B and Ribs NYD 2027 Day Party at 1015 Folsom",
+      "url": "https://sf.funcheap.com/rb-ribs-nyd-2027-day-party-1015-folsom-sf/",
+      "date": "2027-01-01",
+      "time": "7pm",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Adults Only",
+        "Club / DJ",
+        "Eating & Drinking",
+        "In Person"
+      ],
+      "price": "$48.03",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Ease into 2027 with an afternoon of R&B, dancing and barbecue in SoMa. R&B and Ribs returns for New Year\u2019s Day on Friday, January 1 from 2 to 7pm, and this year it moves indoors to\u2026"
+    },
+    {
+      "id": "funcheap-88cb950c8a",
+      "title": "SF\u2019s Best Happy Hour? $1 Drinks + DJs at \u201cBattle of the Decades\u201d",
+      "url": "https://sf.funcheap.com/sfs-happy-hour-1-drinks-djs-battle-decades-years-day-2027/",
+      "date": "2027-01-01",
+      "time": "10 PM",
+      "venue": "New Year\u2019s Day 2027",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Adults Only",
+        "Club / DJ",
+        "Eating & Drinking"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Monroe\u2019s weekly Friday Battle of the Decades dance party features DJs playing hits from the 1960s through the 2000s, followed by current music after 10 PM. Happy-hour specials\u2026"
+    },
+    {
+      "id": "funcheap-50078632a0",
+      "title": "Skylark New Year\u2019s Day 2027: Free Party w/ DJs",
+      "url": "https://sf.funcheap.com/skylark-years-day-2027-free-party-djs-sf/",
+      "date": "2027-01-01",
+      "time": "9:00 PM",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Adults Only",
+        "Club / DJ",
+        "Eating & Drinking"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Skylark Bar hosts a free, 21-and-over New Year\u2019s Day nightlife party with DJs Zo Rosales, KVC, and Banda playing hip-hop, R&B, Y2K, and party hits. The event runs from 9:00 PM to 2:00\u2026"
+    },
+    {
+      "id": "funcheap-62723a0279",
+      "title": "Soulstice: San Francisco\u2019s Immersive Holiday Festival in a Historic Mansion",
+      "url": "https://sf.funcheap.com/soulstice-san-franciscos-immersive-holiday-festival-historic-mansion/",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Eating & Drinking",
+        "Fairs & Festivals",
+        "In Person"
+      ],
+      "price": "$28.52",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "SOULSTICE is an immersive holiday festival at the Haas-Lilienthal House, where visitors can explore three stories of the 1886 Victorian mansion at their own pace. The experience\u2026"
+    },
+    {
+      "id": "funcheap-91f455745d",
+      "title": "\u201cClement Street Cleanup\u201d New Year\u2019s Day 2027: Free Food + Drinks for Volunteers",
+      "url": "https://sf.funcheap.com/clement-street-cleanup-years-day-2027-free-food-drinks-volunteers-sf/",
+      "date": "2027-01-01",
+      "time": "5:00 PM",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Charity & Volunteering",
+        "Community",
+        "Free Food"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Join a neighborhood cleanup beginning at Richmond Republic Draught House on Clement Street. Volunteers will clean the surrounding neighborhood from 4:00 to 5:00 PM, then gather\u2026"
+    },
+    {
       "id": "19hz-047d4b8ab6",
       "title": "Dance... 4 U",
       "url": "https://wl.eventim.us/event/dance-4-u-slayyyter-x-charli-xcx-night/708474?afflky=RickshawStop",
@@ -2034,150 +2188,6 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "Harlan Records \u00b7 San Francisco \u00b7 house"
-    },
-    {
-      "id": "19hz-985c21825f",
-      "title": "Nora En Pure",
-      "url": "https://tixr.com/e/217285",
-      "date": "2027-01-03",
-      "time": "(10pm-2am)",
-      "venue": "The Midway",
-      "city": "San Francisco",
-      "tags": [
-        "progressive house"
-      ],
-      "price": "$28.31-70 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Midway \u00b7 San Francisco \u00b7 progressive house"
-    },
-    {
-      "id": "19hz-5f46bd2e50",
-      "title": "Rufus Du Sol, Dixon b2b Jimi Jules, Julya Karma, Riche",
-      "url": "https://www.tixr.com/groups/npulive/events/r-f-s-du-sol-dj-set-dixon-b2b-jimi-jules-more-205796?axssid=token_4de70979bc03&locale=en-US&cid=edmtrain",
-      "date": "2027-01-03",
-      "time": "(4pm-11pm)",
-      "venue": "Pier 80 Warehouse",
-      "city": "San Francisco",
-      "tags": [
-        "deep house",
-        "minimal",
-        "tech house"
-      ],
-      "price": "$148-172+ | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Pier 80 Warehouse \u00b7 San Francisco \u00b7 deep house, minimal, tech house"
-    },
-    {
-      "id": "19hz-2d1a3f9c83",
-      "title": "Welcome Trans Friends: Heartpiece, Del, T$lur4u, Messiuhhh",
-      "url": "https://www.instagram.com/tranny.messiuhhhhhh/p/Dg8XuKmTioO/",
-      "date": "2027-01-05",
-      "time": "(2pm)",
-      "venue": "The Stud",
-      "city": "San Francisco",
-      "tags": [
-        "electropop",
-        "house",
-        "hard techno"
-      ],
-      "price": "",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Stud \u00b7 San Francisco \u00b7 electropop, house, hard techno"
-    },
-    {
-      "id": "19hz-c54bd475e0",
-      "title": "Downtown First Thursdays",
-      "url": "https://www.eventbrite.com/e/downtown-first-thursdays-official-after-party-sfs-1-street-party-tickets-2007432196739",
-      "date": "2027-01-07",
-      "time": "(5pm-12am)",
-      "venue": "Madarae",
-      "city": "San Francisco",
-      "tags": [
-        "house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Madarae \u00b7 San Francisco \u00b7 house"
-    },
-    {
-      "id": "19hz-fb18810a55",
-      "title": "Further Down: D!ana",
-      "url": "https://www.instagram.com/heavens_blade/p/Dg4TJfrG1fa/",
-      "date": "2027-01-07",
-      "time": "(9pm-1am)",
-      "venue": "There/There",
-      "city": "San Francisco",
-      "tags": [
-        "industrial",
-        "EBM",
-        "dark electro",
-        "new wave"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "There/There \u00b7 San Francisco \u00b7 industrial, EBM, dark electro"
-    },
-    {
-      "id": "funcheap-7c848413d9",
-      "title": "\u201cMortified Live\u201d 21st Anniversary Show at Sketchfest",
-      "url": "https://sf.funcheap.com/mortified-live-21st-anniversary-show-at-sketchfest-berkeley/",
-      "date": "2027-01-09",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Comedy",
-        "Discount Tix / Promo Codes",
-        "In Person"
-      ],
-      "price": "$20",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-2d19b55bc0",
-      "title": "$35 for Locally-Run Independent Internet Service",
-      "url": "https://sf.funcheap.com/35-for-locally-run-independent-internet-service-sf-bay-area-5/",
-      "date": "2027-01-15",
-      "time": "",
-      "venue": "SF + Bay Area",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Community",
-        "Fun & Games",
-        "In Person"
-      ],
-      "price": "$35",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-aac4d05e56",
-      "title": "Bank of America\u2019s \u201cMuseums On Us\u201d Free Museum Weekend",
-      "url": "https://sf.funcheap.com/bank-of-americas-museums-on-us-free-museum-weekend-2027-19/",
-      "date": "2027-10-03",
-      "time": "",
-      "venue": "2027",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Art & Museums",
-        "East Bay",
-        "Free Museum Day"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
     }
   ]
 }
