@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T23:10:44.933171+00:00",
+  "updatedAt": "2026-12-30T05:13:01.252229+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 MEENO WAVE (R)",
-      "subtitle": "Sacramento based producer Meeno Wave shares turbo charged cumbia and footwork style tracks from friends and\u2026",
+      "title": "NTS 1 Live \u00b7 NTS GUIDE TO: THE FOREST IS CRYING - BULGARIAN FOLK AND TRADITIONAL (R)",
+      "subtitle": "Journeying into the history of Bulgarian folk and traditional recordings featuring spectrum of local traditions and\u2026",
       "slug": "live-1",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/d26a9c08-c11a-4ac3-aa80-b8b4a6457067_1781049600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/4628f5c6-a40f-4953-9b62-5fbb9f239b23_1777593600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 sadsung by D",
-      "subtitle": "Beyond the duality of love into the existential longing of both relationship to person and place, this mix focuses on\u2026",
+      "title": "NTS 2 Live \u00b7 CAT TAIL RADIO W/ VIV FT. AC BASED",
+      "subtitle": "Woken from deep sleep, evening forest surrounding. Faint sounds of music and chatter from the campfire. Relieved to\u2026",
       "slug": "live-2",
-      "genre": "EDM / UKG",
+      "genre": "RAP",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/631cf357-b764-42db-adf3-aec93962a7b8_1796169600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/5a727bff-d535-479a-bb13-6289a24fb663_1796169600.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -325,19 +325,6 @@
   ],
   "albums": [
     {
-      "id": "alb:1884132534",
-      "artist": "SleepTherapy",
-      "title": "Thunderstorms For Sleep",
-      "genre": "EDM / UKG",
-      "releaseDate": "2026-03-03",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/81/72/6f8172ee-774c-2a59-7583-f7c736676694/992014.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/39/cf/3b39cf9b-64b5-6013-297d-8d36332f17bd/mzaf_2046314568466080883.plus.aac.p.m4a",
-      "previewTrack": "Thunderstorms To Sleep pt. 1",
-      "appleMusicUrl": "https://music.apple.com/us/album/thunderstorms-for-sleep/1884132534",
-      "spotifySearchUrl": "https://open.spotify.com/search/SleepTherapy%20Thunderstorms%20For%20Sleep",
-      "source": "Apple Music Charts"
-    },
-    {
       "id": "alb:1884730177",
       "artist": "Prospa",
       "title": "Free Your Mind",
@@ -403,6 +390,19 @@
       "source": "Curated Crate"
     },
     {
+      "id": "alb:1789395243",
+      "artist": "ANOTR",
+      "title": "On A Trip",
+      "genre": "EDM / UKG",
+      "releaseDate": "2025-01-31",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/ea/a0/c2eaa0de-9a41-8aa5-e500-8c1a283899d0/198704312908_Cover.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/8b/15/378b1570-9cb9-a9c4-9e9c-89db01ecfda5/mzaf_7622684842988564036.plus.aac.p.m4a",
+      "previewTrack": "SET IT ON FIRE",
+      "appleMusicUrl": "https://music.apple.com/us/album/set-it-on-fire/1789395243?i=1789395886&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/ANOTR%20On%20A%20Trip",
+      "source": "Curated Crate"
+    },
+    {
       "id": "alb:6774158732",
       "artist": "Vanishing Twin",
       "title": "Archives",
@@ -442,6 +442,19 @@
       "source": "Pitchfork Reviews"
     },
     {
+      "id": "alb:6832053191",
+      "artist": "Fucked Up",
+      "title": "Year of the Rooster",
+      "genre": "PSYCH / INDIE",
+      "releaseDate": "2026-11-13",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/0d/37/320d3740-7f98-f28b-9565-774c960eedf2/artwork.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/1a/ec/b11aecb0-40bd-dbc3-cd90-fba4b5be9d97/mzaf_12576869538238165230.plus.aac.p.m4a",
+      "previewTrack": "Clear is the Mirror",
+      "appleMusicUrl": "https://music.apple.com/us/album/clear-is-the-mirror/6832053191?i=6832053192&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/Fucked%20Up%20Year%20of%20the%20Rooster",
+      "source": "Pitchfork Reviews"
+    },
+    {
       "id": "alb:6810742990",
       "artist": "claire rousay & Martyna Basta",
       "title": "hotel room",
@@ -465,19 +478,6 @@
       "previewTrack": "Shelf Life",
       "appleMusicUrl": "https://music.apple.com/us/album/shelf-life/6819725427?i=6819725431&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Matilda%20Tj%C3%A4der%20SHELF%20LIFE",
-      "source": "Pitchfork Reviews"
-    },
-    {
-      "id": "alb:6782852893",
-      "artist": "Girl Ultra",
-      "title": "Rrromeo",
-      "genre": "PSYCH / INDIE",
-      "releaseDate": "2026-10-09",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/c9/79/9ac979e8-09de-e45d-26a9-7ab214663756/5054429206838.png/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/08/42/8e08424f-53b2-3d91-da2b-3c5beaa3456d/mzaf_12076587069091636344.plus.aac.p.m4a",
-      "previewTrack": "Rrromeo",
-      "appleMusicUrl": "https://music.apple.com/us/album/rrromeo/6782852893?i=6782852897&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/Girl%20Ultra%20Rrromeo",
       "source": "Pitchfork Reviews"
     },
     {
