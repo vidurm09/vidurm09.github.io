@@ -1,189 +1,6 @@
 {
-  "updatedAt": "2026-12-31T05:15:27.796373+00:00",
+  "updatedAt": "2026-12-31T13:57:46.271662+00:00",
   "items": [
-    {
-      "id": "19hz-5eb29281c3",
-      "title": "BUNT. - San Jose Warehouse",
-      "url": "https://www.eventbrite.com/e/bunt-san-jose-warehouse-1230-tickets-2003488243268",
-      "date": "2026-12-30",
-      "time": "(9pm)",
-      "venue": "TBA",
-      "city": "San Jose",
-      "tags": [
-        "electronic folk",
-        "hard techno",
-        "EDM",
-        "house"
-      ],
-      "price": "18+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "TBA \u00b7 San Jose \u00b7 electronic folk, hard techno, EDM"
-    },
-    {
-      "id": "19hz-3c1bc263eb",
-      "title": "Calitalo Disco: Nino Msk & Friends",
-      "url": "https://ra.co/events/2618204",
-      "date": "2026-12-30",
-      "time": "(10pm-2am)",
-      "venue": "Make-Out Room",
-      "city": "San Francisco",
-      "tags": [
-        "afrobeats",
-        "italo disco",
-        "funk",
-        "tropical disco",
-        "house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Make-Out Room \u00b7 San Francisco \u00b7 afrobeats, italo disco, funk"
-    },
-    {
-      "id": "19hz-286652d005",
-      "title": "Coflo",
-      "url": "https://www.eventbrite.com/e/strut-sf-f8-present-coflo-tickets-2006012165387",
-      "date": "2026-12-30",
-      "time": "(9pm-3am)",
-      "venue": "F8 1192 Folsom",
-      "city": "San Francisco",
-      "tags": [
-        "deep house",
-        "funky house"
-      ],
-      "price": "free w/rsvp b4 11pm / $10 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 deep house, funky house"
-    },
-    {
-      "id": "19hz-a6b40728ee",
-      "title": "Illenium",
-      "url": "https://www.ticketmaster.com/event/1C006537247E9E87",
-      "date": "2026-12-30",
-      "time": "(8pm)",
-      "venue": "Bill Graham Civic Auditorium",
-      "city": "San Francisco",
-      "tags": [
-        "dubstep",
-        "future bass"
-      ],
-      "price": "$166+ | 18+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Bill Graham Civic Auditorium \u00b7 San Francisco \u00b7 dubstep, future bass"
-    },
-    {
-      "id": "19hz-33738adc66",
-      "title": "Justice (DJ Set)",
-      "url": "https://www.axs.com/events/1629390/justice-dj-set-tickets?skin=clubdarc",
-      "date": "2026-12-30",
-      "time": "(8pm)",
-      "venue": "Shed A At Pier 48",
-      "city": "San Francisco",
-      "tags": [
-        "electro house",
-        "french touch"
-      ],
-      "price": "$150.59 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Shed A At Pier 48 \u00b7 San Francisco \u00b7 electro house, french touch"
-    },
-    {
-      "id": "19hz-4d86416d5c",
-      "title": "Nu Noize: Ethan Dreams, Shawn Looney, Marcus Lee, Trixamillion, Jake D, Knowpa Slaps, Mackswell",
-      "url": "https://www.eventbrite.com/e/nu-noize-tickets-2008079733539",
-      "date": "2026-12-30",
-      "time": "(9:30pm-2am)",
-      "venue": "Madrone Art Bar",
-      "city": "San Francisco",
-      "tags": [
-        "house",
-        "disco",
-        "hip-hop",
-        "club",
-        "pop"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Madrone Art Bar \u00b7 San Francisco \u00b7 house, disco, hip-hop"
-    },
-    {
-      "id": "19hz-24bed5acfa",
-      "title": "Rave & Buster's",
-      "url": "https://dice.fm/partner/tickets/event/bb22dm-bl-presents-rave-busters-milpitas-30th-dec-dave-busters-milpitas-san-jose-milpitas-tickets",
-      "date": "2026-12-30",
-      "time": "(9pm)",
-      "venue": "Dave & Buster's Milpitas",
-      "city": "San Jose",
-      "tags": [
-        "drum and bass",
-        "dancefloor drum and bass"
-      ],
-      "price": "$50 | 18+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Dave & Buster's Milpitas \u00b7 San Jose \u00b7 drum and bass, dancefloor drum and bass"
-    },
-    {
-      "id": "19hz-c3ca209c1e",
-      "title": "Sunset Channel",
-      "url": "https://www.eventbrite.com/e/rprts-sunset-channel-tickets-2005215462427",
-      "date": "2026-12-30",
-      "time": "(4pm-7pm)",
-      "venue": "Pier 23 Cafe Embarcadero",
-      "city": "San Francisco",
-      "tags": [
-        "UK garage",
-        "bassline",
-        "speed garage",
-        "house",
-        "dubstep"
-      ],
-      "price": "free with rsvp | All Ages",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Pier 23 Cafe Embarcadero \u00b7 San Francisco \u00b7 UK garage, bassline, speed garage"
-    },
-    {
-      "id": "19hz-8837754edc",
-      "title": "Takeover Wednesdays: Industry Night v DJ Mr. 45",
-      "url": "https://ra.co/events/2615228",
-      "date": "2026-12-30",
-      "time": "(7pm-11pm)",
-      "venue": "Cigar Bar & Grill",
-      "city": "San Francisco",
-      "tags": [
-        "house",
-        "disco",
-        "funk"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Cigar Bar & Grill \u00b7 San Francisco \u00b7 house, disco, funk"
-    },
-    {
-      "id": "19hz-1bbd256f00",
-      "title": "Thievery Corporation",
-      "url": "https://www.ticketweb.com/event/id/15082963",
-      "date": "2026-12-30",
-      "time": "(9pm)",
-      "venue": "The Independent",
-      "city": "San Francisco",
-      "tags": [
-        "downtempo",
-        "trip-hop",
-        "dub"
-      ],
-      "price": "$100 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Independent \u00b7 San Francisco \u00b7 downtempo, trip-hop, dub"
-    },
     {
       "id": "19hz-6721fa1a52",
       "title": "A Fresh Start: Rated R, Richard G",
@@ -1490,139 +1307,6 @@
       "summary": "SF Eagle \u00b7 San Francisco \u00b7 electro house, tech house, tribal house"
     },
     {
-      "id": "funcheap-79e2a0c96e",
-      "title": "Free New Year\u2019s Eve DJ Set w/ Bryan Noe 2026",
-      "url": "https://sf.funcheap.com/free-years-eve-dj-set-bryan-noe-2026-hotel-emblem/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "Hotel Emblem",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Club / DJ",
-        "Downtown San Francisco",
-        "Eating & Drinking"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Obscenity Bar at Hotel Emblem hosts a free early New Year\u2019s Eve gathering with craft cocktails and a DJ set by San Francisco\u2019s Bryan Noe. Noe will play soulful house, lounge, and\u2026"
-    },
-    {
-      "id": "funcheap-2997d76732",
-      "title": "Free NYE 2027 Party w/ Midnight Champagne Toast",
-      "url": "https://sf.funcheap.com/free-nye-2027-party-midnight-champagne-toast-carbon-lounge/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "Carbon Lounge",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Club / DJ",
-        "Eating & Drinking",
-        "In Person"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Carbon Lounge hosts an International New Year\u2019s Eve 2027 party with music including reggaeton, Top 40, salsa, bachata, Latin pop, guaracha, and South American hits. Free entry is\u2026"
-    },
-    {
-      "id": "funcheap-aa86012cf8",
-      "title": "Free \u201cGolden Rule\u201d NYE Party 2026 w/ DJ Keezy + Free Prize Rul",
-      "url": "https://sf.funcheap.com/free-golden-rule-nye-party-2026-dj-keezy-free-prize-rul-thrive-city/",
-      "date": "2026-12-31",
-      "time": "9 PM",
-      "venue": "Thrive City",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Club / DJ",
-        "Eating & Drinking",
-        "In Person"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Golden Rule at Thrive City hosts a free New Year\u2019s Eve party with an Oakland DJ Keezy set from 9 PM to 1 AM. The evening includes $10 Luxardo and Pernod Ricard drink specials, Luxardo\u2026"
-    },
-    {
-      "id": "funcheap-d3ad0b3917",
-      "title": "Hello NYE 2027: Hip Hop + Afrobeats Dance Party",
-      "url": "https://sf.funcheap.com/nye-2027-hip-hop-afrobeats-dance-party-oakland/",
-      "date": "2026-12-31",
-      "time": "9 PM",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Adults Only",
-        "Club / DJ",
-        "Eating & Drinking"
-      ],
-      "price": "$28.52",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Hello Stranger hosts a 21+ New Year\u2019s Eve dance party in Oakland with DJs H Holla and OhElKnows playing hip hop, R&B, Afrobeats, and reggaeton. The event runs from 9 PM to 2 AM and\u2026"
-    },
-    {
-      "id": "funcheap-387ea2a2c3",
-      "title": "New Year\u2019s Eve 2026/27 Folk Dance Party + Potluck in Live Oak Park",
-      "url": "https://sf.funcheap.com/years-eve-202627-folk-dance-party-potluck-live-oak-park-berkeley/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Community",
-        "Fun & Games",
-        "In Person"
-      ],
-      "price": "$12",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Berkeley Folk Dancers hosts an all-request New Year\u2019s Eve dance party at Live Oak Park. The program includes folk dances from the Balkans, Israel, Scandinavia, and beyond, taught step\u2026"
-    },
-    {
-      "id": "funcheap-92a4d9d83c",
-      "title": "New Year\u2019s Eve 2026: Tree Show + Snowfall Every Hour at Pier 39",
-      "url": "https://sf.funcheap.com/years-eve-2026-tree-show-snowfall-hour-pier-39-sf/",
-      "date": "2026-12-31",
-      "time": "9:00 PM",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "In Person",
-        "New Year's Eve",
-        "Other"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Experience artificial snowfall in PIER 39\u2019s Entrance Plaza on New Year\u2019s Eve. Snowfall is scheduled every hour from 5:00 to 9:00 PM as part of the pier\u2019s holiday-season programming.\u2026"
-    },
-    {
-      "id": "funcheap-130a20dcff",
-      "title": "NYE 2026: 8 Daytime Confetti Launches at Lawrence Hall of Science",
-      "url": "https://sf.funcheap.com/nye-2026-8-daytime-confetti-launches-lawrence-hall-science-berkeley/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Community",
-        "Geek Event",
-        "In Person"
-      ],
-      "price": "$27",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "The Lawrence Hall of Science hosts its annual family-friendly New Year\u2019s Eve celebration with eight colorful confetti launches and hands-on science discovery activities. Visitors\u2026"
-    },
-    {
       "id": "19hz-61c6f8f73c",
       "title": "Almas, Anderson Bourne, Treehaus B2B AKV",
       "url": "https://www.tixr.com/groups/1015/events/nye-official-after-party-w-polaris-220141",
@@ -2148,42 +1832,365 @@
       "summary": "Audio \u00b7 San Francisco \u00b7 tech house"
     },
     {
-      "id": "funcheap-465444a470",
-      "title": "Oakland Critical Mass",
-      "url": "https://sf.funcheap.com/oakland-critical-mass-first-friday-147/",
-      "date": "2027-03-05",
-      "time": "",
-      "venue": "First Friday",
+      "id": "19hz-2718a995b4",
+      "title": "Meikee Magnetic",
+      "url": "https://www.facebook.com/events/1518805500088575/",
+      "date": "2027-01-02",
+      "time": "(9:30pm)",
+      "venue": "Thriller Social Club",
       "city": "San Francisco",
       "tags": [
-        "Bike It",
-        "East Bay",
-        "Fun & Games",
-        "Kids & Families"
+        "hip-hop",
+        "mashups",
+        "top 40",
+        "house"
       ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Thriller Social Club \u00b7 San Francisco \u00b7 hip-hop, mashups, top 40"
     },
     {
-      "id": "funcheap-7f2524665b",
-      "title": "\u201cCastro Art Mart\u201d Mini Block Party on Noe St. (Every First Sunday) Back for April 2027?",
-      "url": "https://sf.funcheap.com/castro-art-mart-mini-block-party-on-noe-st-every-first-sunday-57/",
-      "date": "2027-04-04",
+      "id": "19hz-2a22b4853e",
+      "title": "Moviestar Planet Rave: Cndycattt, MDMAngel, 3x0rciqsm, DJ Froppi, Digitalfrequency, Iggybreaks",
+      "url": "https://www.instagram.com/raveologyinsession/p/Dg7t0gcu3tp/",
+      "date": "2027-01-02",
+      "time": "(9pm-3am)",
+      "venue": "3rd & Army",
+      "city": "San Francisco",
+      "tags": [
+        "gabber",
+        "hard dance",
+        "happy hardcore",
+        "hardstyle",
+        "hard techno",
+        "dubstep"
+      ],
+      "price": "$15 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "3rd & Army \u00b7 San Francisco \u00b7 gabber, hard dance, happy hardcore"
+    },
+    {
+      "id": "19hz-06d8513de0",
+      "title": "Necromancy",
+      "url": "https://www.etix.com/ticket/servlet/s/38226979",
+      "date": "2027-01-02",
+      "time": "(9pm)",
+      "venue": "The Press Club",
+      "city": "Sacramento",
+      "tags": [
+        "darkwave",
+        "goth",
+        "industrial",
+        "synthpop",
+        "EBM",
+        "dark 80s"
+      ],
+      "price": "$15 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Press Club \u00b7 Sacramento \u00b7 darkwave, goth, industrial"
+    },
+    {
+      "id": "19hz-e7a2a7716f",
+      "title": "Nye Do-Over: Bootie Mashup",
+      "url": "https://www.eventbrite.com/e/nye-do-over-bootie-mashup-tickets-2005750853797",
+      "date": "2027-01-02",
+      "time": "(9pm-2am)",
+      "venue": "Cat Club",
+      "city": "San Francisco",
+      "tags": [
+        "mashups",
+        "pop",
+        "EDM"
+      ],
+      "price": "$10 pre / $15 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Cat Club \u00b7 San Francisco \u00b7 mashups, pop, EDM"
+    },
+    {
+      "id": "19hz-1802a68124",
+      "title": "Oliver Smith, Bay Skies, Left On Read",
+      "url": "https://dice.fm/event/6adbdeb979b93500013b393f",
+      "date": "2027-01-02",
+      "time": "(10pm-4am)",
+      "venue": "Halcyon",
+      "city": "San Francisco",
+      "tags": [
+        "trance",
+        "progressive house"
+      ],
+      "price": "$12 b4 11 / $19-30 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Halcyon \u00b7 San Francisco \u00b7 trance, progressive house"
+    },
+    {
+      "id": "19hz-fc132e6698",
+      "title": "Pop Life",
+      "url": "https://www.facebook.com/events/1845355920015000/",
+      "date": "2027-01-02",
+      "time": "(9pm)",
+      "venue": "Madrone Art Bar",
+      "city": "San Francisco",
+      "tags": [
+        "disco",
+        "top 40",
+        "hip-hop",
+        "R&B"
+      ],
+      "price": "$10 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Madrone Art Bar \u00b7 San Francisco \u00b7 disco, top 40, hip-hop"
+    },
+    {
+      "id": "19hz-c8820d6ac7",
+      "title": "Project Tomb Rave: Briggs, CandyCat, Mysteriouswolfgyal, Cuntmille, Zero",
+      "url": "https://www.instagram.com/dyinginmytomb/p/DgjRH6tB-vp/",
+      "date": "2027-01-02",
+      "time": "(10pm-4am)",
+      "venue": "TBA",
+      "city": "San Francisco",
+      "tags": [
+        "hardcore",
+        "juke",
+        "footwork",
+        "hyperpop"
+      ],
+      "price": "$20-25 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "TBA \u00b7 San Francisco \u00b7 hardcore, juke, footwork"
+    },
+    {
+      "id": "19hz-7ff5ca42e3",
+      "title": "Rave Grave: Unoffical Teletech Afters - Afterbrn (Ankn B2B Kerosene), Axjaxx, DJ Simba, Geocash, Maka, Everfish, Sampphire, Scorpio,\u2026",
+      "url": "https://ra.co/events/2614307",
+      "date": "2027-01-02",
+      "time": "(9pm-3am)",
+      "venue": "F8 1192 Folsom",
+      "city": "San Francisco",
+      "tags": [
+        "house",
+        "techno",
+        "dubstep",
+        "bass music"
+      ],
+      "price": "$5.50-11.50 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 house, techno, dubstep"
+    },
+    {
+      "id": "19hz-964555a25d",
+      "title": "Reset 2027: ItsGmo, KLUSH, AfterPRTY, Sol8, Kasa Ma, Cozima",
+      "url": "https://www.eventbrite.com/e/reset-2027-tickets-2003748331198",
+      "date": "2027-01-02",
+      "time": "(9pm-2am)",
+      "venue": "Monarch",
+      "city": "San Francisco",
+      "tags": [
+        "dubstep",
+        "bass music",
+        "trap",
+        "house"
+      ],
+      "price": "$15-65 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Monarch \u00b7 San Francisco \u00b7 dubstep, bass music, trap"
+    },
+    {
+      "id": "19hz-7b2f8b36d9",
+      "title": "Sweater Funk Dance Party",
+      "url": "https://dice.fm/event/6af90b5963a151000138b87d",
+      "date": "2027-01-02",
+      "time": "(10pm-2am)",
+      "venue": "The Knockout",
+      "city": "San Francisco",
+      "tags": [
+        "boogie",
+        "funk",
+        "soul"
+      ],
+      "price": "$5.67 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Knockout \u00b7 San Francisco \u00b7 boogie, funk, soul"
+    },
+    {
+      "id": "19hz-b2f78ef302",
+      "title": "The Hangover Party",
+      "url": "https://www.eventbrite.com/e/the-hangover-party-nye-weekend-tickets-2004857011290",
+      "date": "2027-01-02",
+      "time": "(10pm-2am)",
+      "venue": "City Nights",
+      "city": "San Francisco",
+      "tags": [
+        "EDM",
+        "house",
+        "top 40",
+        "hip-hop"
+      ],
+      "price": "$13.11-49 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "City Nights \u00b7 San Francisco \u00b7 EDM, house, top 40"
+    },
+    {
+      "id": "funcheap-c4bbd6b305",
+      "title": "SF\u2019s Lake Merced 4.5-Mile Race",
+      "url": "https://sf.funcheap.com/sf-lake-merced-4-5-mile-race-jan-10/",
+      "date": "2027-01-10",
+      "time": "",
+      "venue": "Jan. 10",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Outdoors",
+        "Sponsored"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Kick off 2027 with a friendly, timed 5K race in Golden Gate Park. One flat, friendly loop around Lake Merced. 4.5 miles on the paved path all the way around the lake, with no hills\u2026"
+    },
+    {
+      "id": "funcheap-ff2c1bba2b",
+      "title": "2027 JFK Drive 8K Race",
+      "url": "https://sf.funcheap.com/2027-jfk-drive-8k-race-golden-gate-park-sf/",
+      "date": "2027-01-17",
+      "time": "",
+      "venue": "Golden Gate Park",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Outdoors",
+        "Sponsored"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "How long is 8K?? No one knows. It\u2019s just long enough to wonder why you didn\u2019t stop at a 5K, and not as long as the pain and suffering of a 10K. Just the right amount\u2026 some would say.\u2026"
+    },
+    {
+      "id": "funcheap-a82551509c",
+      "title": "2027 Sierra Point 5K + 10-Mile Race",
+      "url": "https://sf.funcheap.com/2027-sierra-point-5k-10mile-race-brisbane/",
+      "date": "2027-01-24",
+      "time": "",
+      "venue": "Brisbane",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Outdoors",
+        "Sponsored"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Join us for a flat, fast, and scenic out and back run along the beautiful Bay Trail. In a nutshell, you\u2019ll start, run south on the Bay Trail for either 5m or 1.55m, and return to the\u2026"
+    },
+    {
+      "id": "funcheap-a5cbe128d0",
+      "title": "2027 Lands End 5K Trail Run",
+      "url": "https://sf.funcheap.com/2027-sf-lands-end-5k-trail-run/",
+      "date": "2027-01-31",
       "time": "",
       "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
-        "Art & Museums",
-        "Block Party",
-        "In Person"
+        "In Person",
+        "Outdoors",
+        "Sponsored"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Cliffs, cypress and ocean views on the Lands End trail, winter edition. DSE Runners is a San Francisco running club that has put on low-cost Sunday races since 1966. Every race is\u2026"
+    },
+    {
+      "id": "funcheap-d00e12bb70",
+      "title": "2027 Valentine\u2019s Day Fort to Fort 10K Race",
+      "url": "https://sf.funcheap.com/2027-valentines-day-fort-to-fort-10k-race-sf/",
+      "date": "2027-02-14",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Outdoors",
+        "Sponsored"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Fort Mason to Fort Point and back. Bring your Valentine! The whole Crissy Field promenade, with the Golden Gate Bridge ahead of you all the way out. DSE Runners is a San Francisco\u2026"
+    },
+    {
+      "id": "funcheap-c185bc2713",
+      "title": "2027 Mission Bay Waterfront 5K Race",
+      "url": "https://sf.funcheap.com/2027-mission-bay-waterfront-5k-race-sf/",
+      "date": "2027-02-21",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Outdoors",
+        "Sponsored"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "A waterfront 5K from Crane Cove Park, with a loop around Oracle Park. DSE Runners is a San Francisco running club that has put on low-cost Sunday races since 1966. Every race is\u2026"
+    },
+    {
+      "id": "funcheap-2e016eb709",
+      "title": "2027 Twin Peaks 4-Mile Road Race",
+      "url": "https://sf.funcheap.com/2027-twin-peaks-4mile-road-race-sf/",
+      "date": "2027-02-28",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "Outdoors",
+        "Sponsored"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "The view from the top is worth it. Probably. Four hilly miles on city streets, up and over Twin Peaks. DSE Runners is a San Francisco running club that has put on low-cost Sunday\u2026"
+    },
+    {
+      "id": "funcheap-e201aefaff",
+      "title": "FREE TIX: \u201cDrunk Theatre\u201d SF\u2019s Wildest Holiday Comedy Show",
+      "url": "https://sf.funcheap.com/drunk-theatre-sf-wildest-comedy-show-may-15/",
+      "date": "2027-05-15",
+      "time": "",
+      "venue": "May 15",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Comedy",
+        "In Person",
+        "Sponsored"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": ""
+      "summary": "A comedian takes five shots of whiskey in a row and tries to perform an improvised play with five sober comedians. What could go wrong?! Drunk Theatre is the entirely improvised,\u2026"
     }
   ]
 }

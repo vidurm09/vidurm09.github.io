@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:15:50.414684+00:00",
+  "updatedAt": "2026-12-31T13:57:54.377505+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 DARE BALOGUN (R)",
-      "subtitle": "British-Nigerian DJ Dare Balogun traces the journey of African rhythm across time and space, exploring how traditional\u2026",
+      "title": "NTS 1 Live \u00b7 GREAT SOUTHERN LANDS W/ JAMES W (R)",
+      "subtitle": "Recorded live from Naarm/Melbourne, Great Southern Lands is an excursion through the deep Australian and New Zealand\u2026",
       "slug": "live-1",
-      "genre": "EDM / UKG",
+      "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/44984b57-4d31-40ee-9804-f3b6e48a28ed_1791590400.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/bca087fb-a348-401c-a086-f1d6b34feb3d_1789603200.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 In Need of a Lie Down w/ Sandettie",
-      "subtitle": "A largely instrumental mix of songs I steep in as the weather gets cooler. Mournful, deliberate, no rude shocks in\u2026",
+      "title": "NTS 2 Live \u00b7 SAD SONGS w/ NECIM",
+      "subtitle": "A collection of outsider folk songs found in an abandoned house somewhere in Vilnius, on dusty tapes of cracked home\u2026",
       "slug": "live-2",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/579b2bcd-8e14-4087-82d8-3a86eb908e1f_1796688000.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/9c686fa8-04cd-4ffd-b529-6234841138fa_1796169600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -325,6 +325,19 @@
   ],
   "albums": [
     {
+      "id": "alb:1884132534",
+      "artist": "SleepTherapy",
+      "title": "Thunderstorms For Sleep",
+      "genre": "EDM / UKG",
+      "releaseDate": "2026-03-03",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/81/72/6f8172ee-774c-2a59-7583-f7c736676694/992014.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/39/cf/3b39cf9b-64b5-6013-297d-8d36332f17bd/mzaf_2046314568466080883.plus.aac.p.m4a",
+      "previewTrack": "Thunderstorms To Sleep pt. 1",
+      "appleMusicUrl": "https://music.apple.com/us/album/thunderstorms-for-sleep/1884132534",
+      "spotifySearchUrl": "https://open.spotify.com/search/SleepTherapy%20Thunderstorms%20For%20Sleep",
+      "source": "Apple Music Charts"
+    },
+    {
       "id": "alb:1884730177",
       "artist": "Prospa",
       "title": "Free Your Mind",
@@ -387,19 +400,6 @@
       "previewTrack": "I Guess We're Not The Same",
       "appleMusicUrl": "https://music.apple.com/us/album/i-guess-were-not-the-same/1837402685?i=1837402879&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Sammy%20Virji%20Same%20Day%20Cleaning",
-      "source": "Curated Crate"
-    },
-    {
-      "id": "alb:1789395243",
-      "artist": "ANOTR",
-      "title": "On A Trip",
-      "genre": "EDM / UKG",
-      "releaseDate": "2025-01-31",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/ea/a0/c2eaa0de-9a41-8aa5-e500-8c1a283899d0/198704312908_Cover.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/8b/15/378b1570-9cb9-a9c4-9e9c-89db01ecfda5/mzaf_7622684842988564036.plus.aac.p.m4a",
-      "previewTrack": "SET IT ON FIRE",
-      "appleMusicUrl": "https://music.apple.com/us/album/set-it-on-fire/1789395243?i=1789395886&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/ANOTR%20On%20A%20Trip",
       "source": "Curated Crate"
     },
     {
