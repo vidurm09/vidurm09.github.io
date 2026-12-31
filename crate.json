@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T13:57:54.377505+00:00",
+  "updatedAt": "2026-12-31T23:13:26.368748+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 GREAT SOUTHERN LANDS W/ JAMES W (R)",
-      "subtitle": "Recorded live from Naarm/Melbourne, Great Southern Lands is an excursion through the deep Australian and New Zealand\u2026",
+      "title": "NTS 1 Live \u00b7 NTS guide to French Touch (R)",
+      "subtitle": "\"We give a French touch to house\" A two hour ride through the wave of French house music that captivated dancefloors\u2026",
       "slug": "live-1",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/bca087fb-a348-401c-a086-f1d6b34feb3d_1789603200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/db7058fb-c5f9-464b-bb44-ebdd8b599271_1769472000.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 SAD SONGS w/ NECIM",
-      "subtitle": "A collection of outsider folk songs found in an abandoned house somewhere in Vilnius, on dusty tapes of cracked home\u2026",
+      "title": "NTS 2 Live \u00b7 Contre Jour w/ Jay David",
+      "subtitle": "Leftfield pop and hypnotic electronics, where the shape of a song comes through more than its details. Half-familiar,\u2026",
       "slug": "live-2",
-      "genre": "EDM / UKG",
+      "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/9c686fa8-04cd-4ffd-b529-6234841138fa_1796169600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/389d646a-959e-4107-8c60-bce6b1823194_1796169600.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -455,19 +455,6 @@
       "source": "Pitchfork Reviews"
     },
     {
-      "id": "alb:6843773001",
-      "artist": "dating",
-      "title": "kindofwhitetiger - Single",
-      "genre": "PSYCH / INDIE",
-      "releaseDate": "2026-12-30",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/8a/0f/938a0f29-c5fa-01dd-0a8d-0669f785859d/7333613344432.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/79/d9/6779d932-7bca-842b-d612-bf63c621a1dc/mzaf_8875931752569152075.plus.aac.p.m4a",
-      "previewTrack": "kindofwhitetiger",
-      "appleMusicUrl": "https://music.apple.com/us/album/kindofwhitetiger/6843773001?i=6843773002&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/dating%20kindofwhitetiger%20-%20Single",
-      "source": "Stereogum"
-    },
-    {
       "id": "alb:6810742990",
       "artist": "claire rousay & Martyna Basta",
       "title": "hotel room",
@@ -478,6 +465,19 @@
       "previewTrack": "zoom",
       "appleMusicUrl": "https://music.apple.com/us/album/zoom/6810742990?i=6810742995&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/claire%20rousay%20%26%20Martyna%20Basta%20hotel%20room",
+      "source": "Pitchfork Reviews"
+    },
+    {
+      "id": "alb:6819725427",
+      "artist": "Matilda Tj\u00e4der",
+      "title": "SHELF LIFE",
+      "genre": "PSYCH / INDIE",
+      "releaseDate": "2026-10-16",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/27/5f/33275f6f-bcff-0ebe-4c4c-c0cd44f9e60d/5050580881495.png/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/79/b9/2679b988-fa6e-cc83-377e-e05673cd9d49/mzaf_5260867126276501831.plus.aac.p.m4a",
+      "previewTrack": "Shelf Life",
+      "appleMusicUrl": "https://music.apple.com/us/album/shelf-life/6819725427?i=6819725431&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/Matilda%20Tj%C3%A4der%20SHELF%20LIFE",
       "source": "Pitchfork Reviews"
     },
     {
