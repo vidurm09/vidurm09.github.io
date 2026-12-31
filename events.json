@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:01:49.147481+00:00",
+  "updatedAt": "2026-12-31T05:15:27.796373+00:00",
   "items": [
     {
       "id": "19hz-5eb29281c3",
@@ -951,6 +951,43 @@
       "summary": "Shed A At Pier 48 \u00b7 San Francisco \u00b7 UK garage, downtempo, house"
     },
     {
+      "id": "19hz-7c0b9bd903",
+      "title": "Jhonniedamnd",
+      "url": "https://jhonniethebudda.eventbrite.com",
+      "date": "2026-12-31",
+      "time": "(10pm-2am)",
+      "venue": "The Budda Nightclub",
+      "city": "San Francisco",
+      "tags": [
+        "hip-hop"
+      ],
+      "price": "$28.52 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Budda Nightclub \u00b7 San Francisco \u00b7 hip-hop"
+    },
+    {
+      "id": "19hz-5d9737a2e1",
+      "title": "Kandi Kountdown Warehouse Rave: Yuba, Moxbpm, Besitos, Estrella, Ihaveabomb, Gemstonebullets",
+      "url": "https://posh.vip/e/kandi-kountdown-nye-26",
+      "date": "2026-12-31",
+      "time": "(10pm)",
+      "venue": "TBA",
+      "city": "San Francisco",
+      "tags": [
+        "hardcore",
+        "hard dance",
+        "happy hardcore",
+        "drum and bass",
+        "tribe",
+        "hardtek"
+      ],
+      "price": "$22.99 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "TBA \u00b7 San Francisco \u00b7 hardcore, hard dance, happy hardcore"
+    },
+    {
       "id": "19hz-9cd16f441b",
       "title": "Le Youth, Maj",
       "url": "https://www.tixr.com/groups/alldayallnight/events/nye-w-le-youth-at-hotel-via-rooftop-210980",
@@ -1453,50 +1490,31 @@
       "summary": "SF Eagle \u00b7 San Francisco \u00b7 electro house, tech house, tribal house"
     },
     {
-      "id": "funcheap-fdca4b1044",
-      "title": "$10 Tix: SF\u2019s New Year\u2019s Eve Comedy Bash 2027 + FREE After Party",
-      "url": "https://sf.funcheap.com/10-tix-sfs-new-years-eve-comedy-bash-2027-free-after-party-the-function-2/",
+      "id": "funcheap-79e2a0c96e",
+      "title": "Free New Year\u2019s Eve DJ Set w/ Bryan Noe 2026",
+      "url": "https://sf.funcheap.com/free-years-eve-dj-set-bryan-noe-2026-hotel-emblem/",
       "date": "2026-12-31",
       "time": "",
-      "venue": "The Function",
+      "venue": "Hotel Emblem",
       "city": "San Francisco",
       "tags": [
-        "Top Pick",
-        "Comedy",
-        "Discount Tix / Promo Codes",
-        "Downtown San Francisco"
-      ],
-      "price": "$10",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-694a0caa90",
-      "title": "Free 2026 NYE Bash at \u201cDetour\u201d: Free Arcade Games, Confetti Cannons & DJ",
-      "url": "https://sf.funcheap.com/free-arcade-game-nye-detour-confetti-cannons-djs-sf/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Annual Event",
         "Top Pick",
         "Club / DJ",
-        "Fun & Games"
+        "Downtown San Francisco",
+        "Eating & Drinking"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": "Join us for our 11th annual New Years bash at The Detour restaurant arcade bar! We are a fast casual dining experience with more of a bar vibe. Come hungry and enjoy our Pan-Pacific\u2026"
+      "summary": "Obscenity Bar at Hotel Emblem hosts a free early New Year\u2019s Eve gathering with craft cocktails and a DJ set by San Francisco\u2019s Bryan Noe. Noe will play soulful house, lounge, and\u2026"
     },
     {
-      "id": "funcheap-e47e5c77ab",
-      "title": "Free Steampunk NYE 2026/27 w/ DJ Ace Boogie",
-      "url": "https://sf.funcheap.com/free-steampunk-nye-202627-dj-ace-boogie-alchemist-bar-lounge/",
+      "id": "funcheap-2997d76732",
+      "title": "Free NYE 2027 Party w/ Midnight Champagne Toast",
+      "url": "https://sf.funcheap.com/free-nye-2027-party-midnight-champagne-toast-carbon-lounge/",
       "date": "2026-12-31",
       "time": "",
-      "venue": "Alchemist Bar & Lounge",
+      "venue": "Carbon Lounge",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
@@ -1507,45 +1525,102 @@
       "price": "FREE",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": "Alchemist Bar & Lounge hosts a free New Year\u2019s Eve celebration in SoMa with DJ Ace Boogie, handcrafted cocktails for purchase, and a complimentary champagne toast at midnight. The\u2026"
+      "summary": "Carbon Lounge hosts an International New Year\u2019s Eve 2027 party with music including reggaeton, Top 40, salsa, bachata, Latin pop, guaracha, and South American hits. Free entry is\u2026"
     },
     {
-      "id": "funcheap-37a6b01e41",
-      "title": "New Year\u2019s Eve 2026 Roller Disco + Balloon Drop",
-      "url": "https://sf.funcheap.com/years-eve-2026-roller-disco-balloon-drop-church-8-wheels/",
+      "id": "funcheap-aa86012cf8",
+      "title": "Free \u201cGolden Rule\u201d NYE Party 2026 w/ DJ Keezy + Free Prize Rul",
+      "url": "https://sf.funcheap.com/free-golden-rule-nye-party-2026-dj-keezy-free-prize-rul-thrive-city/",
       "date": "2026-12-31",
-      "time": "7:00 PM",
-      "venue": "Church of 8 Wheels",
+      "time": "9 PM",
+      "venue": "Thrive City",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
-        "Fun & Games",
-        "In Person",
-        "Kids & Families"
+        "Club / DJ",
+        "Eating & Drinking",
+        "In Person"
       ],
-      "price": "$34.67",
+      "price": "FREE",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": "Church Of 8 Wheels hosts an all-ages New Year\u2019s Eve roller-skating session from 7:00 PM to 12:30 AM, with D. Miles Jr. as host. The evening includes a midnight balloon drop and\u2026"
+      "summary": "Golden Rule at Thrive City hosts a free New Year\u2019s Eve party with an Oakland DJ Keezy set from 9 PM to 1 AM. The evening includes $10 Luxardo and Pernod Ricard drink specials, Luxardo\u2026"
     },
     {
-      "id": "funcheap-64ce91f3d8",
-      "title": "New Year\u2019s Eve Around The World 2026/27: 3 Kid-Friendly Countdowns",
-      "url": "https://sf.funcheap.com/years-eve-world-202627-3-kidfriendly-countdowns-san-mateo/",
+      "id": "funcheap-d3ad0b3917",
+      "title": "Hello NYE 2027: Hip Hop + Afrobeats Dance Party",
+      "url": "https://sf.funcheap.com/nye-2027-hip-hop-afrobeats-dance-party-oakland/",
+      "date": "2026-12-31",
+      "time": "9 PM",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Adults Only",
+        "Club / DJ",
+        "Eating & Drinking"
+      ],
+      "price": "$28.52",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Hello Stranger hosts a 21+ New Year\u2019s Eve dance party in Oakland with DJs H Holla and OhElKnows playing hip hop, R&B, Afrobeats, and reggaeton. The event runs from 9 PM to 2 AM and\u2026"
+    },
+    {
+      "id": "funcheap-387ea2a2c3",
+      "title": "New Year\u2019s Eve 2026/27 Folk Dance Party + Potluck in Live Oak Park",
+      "url": "https://sf.funcheap.com/years-eve-202627-folk-dance-party-potluck-live-oak-park-berkeley/",
       "date": "2026-12-31",
       "time": "",
-      "venue": "San Mateo",
+      "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
-        "Geek Event",
-        "In Person",
-        "Kids & Families"
+        "Community",
+        "Fun & Games",
+        "In Person"
       ],
-      "price": "$29.95",
+      "price": "$12",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": "CuriOdyssey hosts a daytime New Year\u2019s Eve celebration for children with three countdowns tied to places that reach midnight before the Bay Area. Activities include learning about\u2026"
+      "summary": "Berkeley Folk Dancers hosts an all-request New Year\u2019s Eve dance party at Live Oak Park. The program includes folk dances from the Balkans, Israel, Scandinavia, and beyond, taught step\u2026"
+    },
+    {
+      "id": "funcheap-92a4d9d83c",
+      "title": "New Year\u2019s Eve 2026: Tree Show + Snowfall Every Hour at Pier 39",
+      "url": "https://sf.funcheap.com/years-eve-2026-tree-show-snowfall-hour-pier-39-sf/",
+      "date": "2026-12-31",
+      "time": "9:00 PM",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "In Person",
+        "New Year's Eve",
+        "Other"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "Experience artificial snowfall in PIER 39\u2019s Entrance Plaza on New Year\u2019s Eve. Snowfall is scheduled every hour from 5:00 to 9:00 PM as part of the pier\u2019s holiday-season programming.\u2026"
+    },
+    {
+      "id": "funcheap-130a20dcff",
+      "title": "NYE 2026: 8 Daytime Confetti Launches at Lawrence Hall of Science",
+      "url": "https://sf.funcheap.com/nye-2026-8-daytime-confetti-launches-lawrence-hall-science-berkeley/",
+      "date": "2026-12-31",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Community",
+        "Geek Event",
+        "In Person"
+      ],
+      "price": "$27",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "The Lawrence Hall of Science hosts its annual family-friendly New Year\u2019s Eve celebration with eight colorful confetti launches and hands-on science discovery activities. Visitors\u2026"
     },
     {
       "id": "19hz-61c6f8f73c",
@@ -1883,25 +1958,6 @@
       "summary": "Reunion Underground \u00b7 Sacramento \u00b7 hard techno, hard dance, drum and bass"
     },
     {
-      "id": "funcheap-50078632a0",
-      "title": "Skylark New Year\u2019s Day 2027: Free Party w/ DJs",
-      "url": "https://sf.funcheap.com/skylark-years-day-2027-free-party-djs-sf/",
-      "date": "2027-01-01",
-      "time": "9:00 PM",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Adults Only",
-        "Club / DJ",
-        "Eating & Drinking"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Skylark Bar hosts a free, 21-and-over New Year\u2019s Day nightlife party with DJs Zo Rosales, KVC, and Banda playing hip-hop, R&B, Y2K, and party hits. The event runs from 9:00 PM to 2:00\u2026"
-    },
-    {
       "id": "19hz-047d4b8ab6",
       "title": "Dance... 4 U",
       "url": "https://wl.eventim.us/event/dance-4-u-slayyyter-x-charli-xcx-night/708474?afflky=RickshawStop",
@@ -2027,7 +2083,7 @@
     {
       "id": "19hz-3cccc4d4ce",
       "title": "Hoax",
-      "url": "https://www.eventbrite.com/e/afro-house-w-hoax-belgium-armada-free-entry-2x1-drinks-tickets-2008096140613",
+      "url": "https://posh.vip/e/hoax-afro-house-house-at-madarae?t=19hz",
       "date": "2027-01-02",
       "time": "(9pm-3am)",
       "venue": "Madarae",
@@ -2092,71 +2148,29 @@
       "summary": "Audio \u00b7 San Francisco \u00b7 tech house"
     },
     {
-      "id": "19hz-2718a995b4",
-      "title": "Meikee Magnetic",
-      "url": "https://www.facebook.com/events/1518805500088575/",
-      "date": "2027-01-02",
-      "time": "(9:30pm)",
-      "venue": "Thriller Social Club",
-      "city": "San Francisco",
-      "tags": [
-        "hip-hop",
-        "mashups",
-        "top 40",
-        "house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Thriller Social Club \u00b7 San Francisco \u00b7 hip-hop, mashups, top 40"
-    },
-    {
-      "id": "19hz-2a22b4853e",
-      "title": "Moviestar Planet Rave: Cndycattt, MDMAngel, 3x0rciqsm, DJ Froppi, Digitalfrequency, Iggybreaks",
-      "url": "https://www.instagram.com/raveologyinsession/p/Dg7t0gcu3tp/",
-      "date": "2027-01-02",
-      "time": "(9pm-3am)",
-      "venue": "3rd & Army",
-      "city": "San Francisco",
-      "tags": [
-        "gabber",
-        "hard dance",
-        "happy hardcore",
-        "hardstyle",
-        "hard techno",
-        "dubstep"
-      ],
-      "price": "$15 | 18+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "3rd & Army \u00b7 San Francisco \u00b7 gabber, hard dance, happy hardcore"
-    },
-    {
-      "id": "19hz-06d8513de0",
-      "title": "Necromancy",
-      "url": "https://www.etix.com/ticket/servlet/s/38226979",
-      "date": "2027-01-02",
-      "time": "(9pm)",
-      "venue": "The Press Club",
-      "city": "Sacramento",
-      "tags": [
-        "darkwave",
-        "goth",
-        "industrial",
-        "synthpop",
-        "EBM",
-        "dark 80s"
-      ],
-      "price": "$15 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Press Club \u00b7 Sacramento \u00b7 darkwave, goth, industrial"
-    },
-    {
-      "id": "funcheap-b90480f52a",
-      "title": "North Beach First Fridays Art Crawl",
-      "url": "https://sf.funcheap.com/north-beach-first-fridays-art-crawl-sf-142/",
+      "id": "funcheap-465444a470",
+      "title": "Oakland Critical Mass",
+      "url": "https://sf.funcheap.com/oakland-critical-mass-first-friday-147/",
       "date": "2027-03-05",
+      "time": "",
+      "venue": "First Friday",
+      "city": "San Francisco",
+      "tags": [
+        "Bike It",
+        "East Bay",
+        "Fun & Games",
+        "Kids & Families"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
+      "id": "funcheap-7f2524665b",
+      "title": "\u201cCastro Art Mart\u201d Mini Block Party on Noe St. (Every First Sunday) Back for April 2027?",
+      "url": "https://sf.funcheap.com/castro-art-mart-mini-block-party-on-noe-st-every-first-sunday-57/",
+      "date": "2027-04-04",
       "time": "",
       "venue": "San Francisco",
       "city": "San Francisco",
@@ -2165,25 +2179,6 @@
         "Art & Museums",
         "Block Party",
         "In Person"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-7303a76316",
-      "title": "\u201cOakland First Fridays\u201d Street Festival",
-      "url": "https://sf.funcheap.com/oakland-first-fridays-street-festival-87/",
-      "date": "2027-03-05",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Art & Museums",
-        "Club / DJ",
-        "East Bay"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
