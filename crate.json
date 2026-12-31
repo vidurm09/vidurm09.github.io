@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T13:45:31.769327+00:00",
+  "updatedAt": "2026-12-31T00:02:00.012121+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 IN FOCUS: DONNA REGINA (R)",
-      "subtitle": "Formed in Cologne by husband-and-wife Regina and G\u00fcnther Janssen in the early 1990s, Donna Regina materialised during\u2026",
+      "title": "NTS 1 Live \u00b7 NTS GUIDE TO: '90S & '00S JAPANESE TECHNO (R)",
+      "subtitle": "Two hours of selections from an inventive era in Japanese techno records - selected and mixed by Carpainter.",
       "slug": "live-1",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/7aee0388-2252-42b1-8811-74f38576ecc3_1781568000.png",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/370f62e1-107b-4312-83a6-1b37fa11fcde_1786924800.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 SI PICA, CURA W/ JOANINHA",
-      "subtitle": "It must sting before it heals. Music across genres to heal your wounds.",
+      "title": "NTS 2 Live \u00b7 Enjoy the silence w/ Pher",
+      "subtitle": "reflecting loss through sounds",
       "slug": "live-2",
-      "genre": "EDM / UKG",
+      "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/9d98a61d-ae4c-4f99-ad48-e4c1054eff87_1796169600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/bab75bb4-b782-4fdc-ba66-84d0da57546a_1796169600.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -455,6 +455,19 @@
       "source": "Pitchfork Reviews"
     },
     {
+      "id": "alb:6843773001",
+      "artist": "dating",
+      "title": "kindofwhitetiger - Single",
+      "genre": "PSYCH / INDIE",
+      "releaseDate": "2026-12-30",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/93/8a/0f/938a0f29-c5fa-01dd-0a8d-0669f785859d/7333613344432.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/79/d9/6779d932-7bca-842b-d612-bf63c621a1dc/mzaf_8875931752569152075.plus.aac.p.m4a",
+      "previewTrack": "kindofwhitetiger",
+      "appleMusicUrl": "https://music.apple.com/us/album/kindofwhitetiger/6843773001?i=6843773002&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/dating%20kindofwhitetiger%20-%20Single",
+      "source": "Stereogum"
+    },
+    {
       "id": "alb:6810742990",
       "artist": "claire rousay & Martyna Basta",
       "title": "hotel room",
@@ -465,19 +478,6 @@
       "previewTrack": "zoom",
       "appleMusicUrl": "https://music.apple.com/us/album/zoom/6810742990?i=6810742995&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/claire%20rousay%20%26%20Martyna%20Basta%20hotel%20room",
-      "source": "Pitchfork Reviews"
-    },
-    {
-      "id": "alb:6819725427",
-      "artist": "Matilda Tj\u00e4der",
-      "title": "SHELF LIFE",
-      "genre": "PSYCH / INDIE",
-      "releaseDate": "2026-10-16",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/27/5f/33275f6f-bcff-0ebe-4c4c-c0cd44f9e60d/5050580881495.png/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/79/b9/2679b988-fa6e-cc83-377e-e05673cd9d49/mzaf_5260867126276501831.plus.aac.p.m4a",
-      "previewTrack": "Shelf Life",
-      "appleMusicUrl": "https://music.apple.com/us/album/shelf-life/6819725427?i=6819725431&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/Matilda%20Tj%C3%A4der%20SHELF%20LIFE",
       "source": "Pitchfork Reviews"
     },
     {
