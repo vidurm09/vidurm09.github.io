@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T14:36:33.679087+00:00",
+  "updatedAt": "2027-01-01T23:18:07.369156+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 MISSISSIPPI RECORDS (R)",
-      "subtitle": "Mississippi Records - Excavating the future since 2005. From the host: \"Songs of beauty, joy, and sorrow for the\u2026",
+      "title": "NTS 1 Live \u00b7 SHUKAI - EASTERN BLOC MUSIC OF THE 1980S (R)",
+      "subtitle": "A unique dip into the musical history of Ukraine with archival label Shukai, journeying back to the \u201890s, playing\u2026",
       "slug": "live-1",
-      "genre": "RAP",
+      "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/9b811eb5-052f-4cdd-8645-fad7f8c58222_1782086400.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/e0eb42a3-2bec-4ea4-98ce-cd00ce043f90_1790035200.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 ALLEINSAMKEIT W/ DAVYBABY",
-      "subtitle": "This mix draws on a certain sense of isolation one is confronted with living alone for the first time in early\u2026",
+      "title": "NTS 2 Live \u00b7 Train Without Passengers w/ Andres H. Covarrubias",
+      "subtitle": "All aboard, no one around. A train without passengers, moving through an uncertain landscape. Songs of longing,\u2026",
       "slug": "live-2",
       "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/147a6704-815f-4897-94c3-64285e4615b3_1796169600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/8111224f-3a9e-407d-b95f-58691e043fb0_1796169600.tiff",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -442,6 +442,19 @@
       "source": "Pitchfork Reviews"
     },
     {
+      "id": "alb:6850143739",
+      "artist": "Parannoul",
+      "title": "Haneul Haneul - EP",
+      "genre": "PSYCH / INDIE",
+      "releaseDate": "2027-01-01",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6a/7c/0d/6a7c0d88-e0c3-66a1-31a7-8b2844e57397/8800430251537.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/85/c4/2c85c498-79c7-0a2c-83cf-a6f4848e7eb8/mzaf_10281525849798551300.plus.aac.p.m4a",
+      "previewTrack": "Haneul Haneul",
+      "appleMusicUrl": "https://music.apple.com/us/album/haneul-haneul/6850143739?i=6850143740&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/Parannoul%20Haneul%20Haneul%20-%20EP",
+      "source": "Stereogum"
+    },
+    {
       "id": "alb:6832053191",
       "artist": "Fucked Up",
       "title": "Year of the Rooster",
@@ -465,19 +478,6 @@
       "previewTrack": "zoom",
       "appleMusicUrl": "https://music.apple.com/us/album/zoom/6810742990?i=6810742995&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/claire%20rousay%20%26%20Martyna%20Basta%20hotel%20room",
-      "source": "Pitchfork Reviews"
-    },
-    {
-      "id": "alb:6819725427",
-      "artist": "Matilda Tj\u00e4der",
-      "title": "SHELF LIFE",
-      "genre": "PSYCH / INDIE",
-      "releaseDate": "2026-10-16",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/27/5f/33275f6f-bcff-0ebe-4c4c-c0cd44f9e60d/5050580881495.png/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/79/b9/2679b988-fa6e-cc83-377e-e05673cd9d49/mzaf_5260867126276501831.plus.aac.p.m4a",
-      "previewTrack": "Shelf Life",
-      "appleMusicUrl": "https://music.apple.com/us/album/shelf-life/6819725427?i=6819725431&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/Matilda%20Tj%C3%A4der%20SHELF%20LIFE",
       "source": "Pitchfork Reviews"
     },
     {

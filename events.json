@@ -1,82 +1,6 @@
 {
-  "updatedAt": "2027-01-01T14:36:24.135529+00:00",
+  "updatedAt": "2027-01-01T23:17:57.822908+00:00",
   "items": [
-    {
-      "id": "funcheap-e8fcca12d3",
-      "title": "2026 Black Tie New Year\u2019s Eve w/ Balloon Drop at The Clift Redwood/Velvet Rooms",
-      "url": "https://sf.funcheap.com/2026-black-tie-years-eve-balloon-drop-clift-redwoodvelvet-rooms-sf/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Adults Only",
-        "Club / DJ",
-        "Downtown San Francisco"
-      ],
-      "price": "$23.18",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "The 10th annual Black Tie New Year\u2019s Eve party takes over the Redwood and Velvet Rooms at The Clift Royal Sonesta Hotel. The 21+ event features DJs playing Top 40, pop, house, EDM and\u2026"
-    },
-    {
-      "id": "funcheap-48f41d2e26",
-      "title": "New Year\u2019s Eve 2026: No-Cover House Music + Countdown at The Sea Star",
-      "url": "https://sf.funcheap.com/years-eve-2026-nocover-house-music-countdown-sea-star-dogpatch/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "Dogpatch",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Adults Only",
-        "Club / DJ",
-        "In Person"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Ring in 2027 at The Sea Star in Dogpatch with DJ Lillyfield playing tech house and soulful house. The 21+ no-cover event includes a midnight countdown followed by \u201cAuld Lang Syne.\u201d\u2026"
-    },
-    {
-      "id": "funcheap-a179337027",
-      "title": "New Year\u2019s Eve East Coast (6-9p) Happy Hour w/ DJ Allier",
-      "url": "https://sf.funcheap.com/years-eve-east-coast-69p-happy-hour-dj-allier-mission-district/",
-      "date": "2026-12-31",
-      "time": "",
-      "venue": "Mission District",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Adults Only",
-        "Club / DJ",
-        "Eating & Drinking"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Pop\u2019s Bar hosts an early New Year\u2019s Eve happy hour in the Mission District with no cover and a video-mix set by DJ Allier. The 21+ event runs from 6 to 9 p.m., timed for an East Coast\u2026"
-    },
-    {
-      "id": "funcheap-952ada6888",
-      "title": "Pop\u2019s Bar New Year\u2019s Eve 2026: No-Cover Dance Party",
-      "url": "https://sf.funcheap.com/pops-bar-years-eve-2026-nocover-dance-party-sf/",
-      "date": "2026-12-31",
-      "time": "9 PM",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Club / DJ",
-        "In Person",
-        "New Year's Eve"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "Pop\u2019s Bar in the Mission hosts a free New Year\u2019s Eve dance party starting at 9 PM. DJs will play 1990s and 2000s hip-hop, funk, soul, boogie, and old and new music selections; the\u2026"
-    },
     {
       "id": "19hz-61c6f8f73c",
       "title": "Almas, Anderson Bourne, Treehaus B2B AKV",
@@ -861,6 +785,25 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "City Nights \u00b7 San Francisco \u00b7 EDM, house, top 40"
+    },
+    {
+      "id": "funcheap-3b3bd9953f",
+      "title": "Sunset Afro/Latin House Session at Grizzly Peak Vista Point",
+      "url": "https://sf.funcheap.com/sunset-afrolatin-house-session-grizzly-peak-vista-point-berkeley/",
+      "date": "2027-01-02",
+      "time": "3:00 PM",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Club / DJ",
+        "In Person",
+        "Outdoors"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "An outdoor sunset music gathering at Grizzly Peak Vista Point on January 2, spinning 3-step, Afro/Latin house and more. The gathering begins at 3:00 PM and continues until sunset.\u2026"
     },
     {
       "id": "19hz-2cf745a907",
@@ -2117,6 +2060,63 @@
       "summary": "Gray Area \u00b7 San Francisco \u00b7 live electronic, ambient, experimental"
     },
     {
+      "id": "19hz-ee15e04103",
+      "title": "Nocturnal Desire: Famer, Deathfetish, Cuntmille, Rich Tu$hawn",
+      "url": "https://posh.vip/e/nocturnaldesire",
+      "date": "2027-01-14",
+      "time": "(9pm-2am)",
+      "venue": "Reunion Underground",
+      "city": "Sacramento",
+      "tags": [
+        "goth",
+        "hard techno",
+        "industrial",
+        "darkwave"
+      ],
+      "price": "$7-20 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Reunion Underground \u00b7 Sacramento \u00b7 goth, hard techno, industrial"
+    },
+    {
+      "id": "funcheap-d3849d5e19",
+      "title": "SF Sketchfest 2027",
+      "url": "https://sf.funcheap.com/sf-sketchfest-2027-jan-14-31/",
+      "date": "2027-01-14",
+      "time": "",
+      "venue": "Jan. 14-31",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Comedy",
+        "Fairs & Festivals",
+        "SF Sketchfest"
+      ],
+      "price": "$35",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
+      "id": "funcheap-a0135b9795",
+      "title": "2027 Chinese New Year Flower Market Fair: San Francisco",
+      "url": "https://sf.funcheap.com/2027-chinese-new-year-flower-market-fair-san-francisco-jan-30-31/",
+      "date": "2027-01-30",
+      "time": "",
+      "venue": "Jan. 30-31",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Eating & Drinking",
+        "Fairs & Festivals",
+        "In Person"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
       "id": "funcheap-919e581850",
       "title": "History Museum: Free First Fridays",
       "url": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
@@ -2155,23 +2155,23 @@
       "summary": ""
     },
     {
-      "id": "funcheap-e8bef840ca",
-      "title": "South First Fridays Art Walk",
-      "url": "https://sf.funcheap.com/south-first-fridays-art-walk-san-jose-158/",
-      "date": "2027-03-05",
+      "id": "funcheap-d73f12115d",
+      "title": "5th Annual Gilman District Street Fair 2027",
+      "url": "https://sf.funcheap.com/5th-annual-gilman-district-street-fair-2027-berkeley/",
+      "date": "2027-04-25",
       "time": "",
-      "venue": "San Jose",
+      "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
         "Art & Museums",
-        "In Person",
-        "Live Music"
+        "Community",
+        "Eating & Drinking"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": ""
+      "summary": "The 5th Annual Gilman District Street Fair takes place in Berkeley with a variety of vendors, live music, beer, wineries, food, family activities, and local arts. Vendor-space\u2026"
     }
   ]
 }
