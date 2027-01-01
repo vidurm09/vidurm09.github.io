@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:13:16.910399+00:00",
+  "updatedAt": "2027-01-01T05:38:48.524545+00:00",
   "items": [
     {
       "id": "19hz-6721fa1a52",
@@ -104,22 +104,6 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "Destapas \u00b7 San Francisco \u00b7 house, tech house"
-    },
-    {
-      "id": "19hz-bf6d17717c",
-      "title": "All Vinyl DJ Sets",
-      "url": "https://www.exploretock.com/barshiru/",
-      "date": "2026-12-31",
-      "time": "(6pm)",
-      "venue": "Bar Shiru",
-      "city": "Oakland",
-      "tags": [
-        "multigenre dance"
-      ],
-      "price": "$75+ | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Bar Shiru \u00b7 Oakland \u00b7 multigenre dance"
     },
     {
       "id": "19hz-a775512467",
@@ -2127,56 +2111,77 @@
       "summary": "There/There \u00b7 Oakland \u00b7 club, hyperpop"
     },
     {
-      "id": "funcheap-c185bc2713",
-      "title": "2027 Mission Bay Waterfront 5K Race",
-      "url": "https://sf.funcheap.com/2027-mission-bay-waterfront-5k-race-sf/",
-      "date": "2027-02-21",
-      "time": "",
-      "venue": "San Francisco",
+      "id": "19hz-2718a995b4",
+      "title": "Meikee Magnetic",
+      "url": "https://www.facebook.com/events/1518805500088575/",
+      "date": "2027-01-02",
+      "time": "(9:30pm)",
+      "venue": "Thriller Social Club",
       "city": "San Francisco",
       "tags": [
-        "Top Pick",
-        "In Person",
-        "Outdoors",
-        "Sponsored"
+        "hip-hop",
+        "mashups",
+        "top 40",
+        "house"
       ],
-      "price": "$10",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "A waterfront 5K from Crane Cove Park, with a loop around Oracle Park. DSE Runners is a San Francisco running club that has put on low-cost Sunday races since 1966. Every race is\u2026"
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Thriller Social Club \u00b7 San Francisco \u00b7 hip-hop, mashups, top 40"
     },
     {
-      "id": "funcheap-2e016eb709",
-      "title": "2027 Twin Peaks 4-Mile Road Race",
-      "url": "https://sf.funcheap.com/2027-twin-peaks-4mile-road-race-sf/",
-      "date": "2027-02-28",
-      "time": "",
-      "venue": "San Francisco",
+      "id": "19hz-2a22b4853e",
+      "title": "Moviestar Planet Rave: Cndycattt, MDMAngel, 3x0rciqsm, DJ Froppi, Digitalfrequency, Iggybreaks",
+      "url": "https://www.instagram.com/raveologyinsession/p/Dg7t0gcu3tp/",
+      "date": "2027-01-02",
+      "time": "(9pm-3am)",
+      "venue": "3rd & Army",
       "city": "San Francisco",
       "tags": [
-        "Top Pick",
-        "In Person",
-        "Outdoors",
-        "Sponsored"
+        "gabber",
+        "hard dance",
+        "happy hardcore",
+        "hardstyle",
+        "hard techno",
+        "dubstep"
       ],
-      "price": "$10",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "The view from the top is worth it. Probably. Four hilly miles on city streets, up and over Twin Peaks. DSE Runners is a San Francisco running club that has put on low-cost Sunday\u2026"
+      "price": "$15 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "3rd & Army \u00b7 San Francisco \u00b7 gabber, hard dance, happy hardcore"
     },
     {
-      "id": "funcheap-d0c72ea930",
-      "title": "\u201cCastro Art Mart\u201d Mini Block Party on Noe St.",
-      "url": "https://sf.funcheap.com/castro-art-mart-mini-block-party-on-noe-st-every-first-sunday-53/",
-      "date": "2027-05-02",
+      "id": "funcheap-919e581850",
+      "title": "History Museum: Free First Fridays",
+      "url": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
+      "date": "2027-03-05",
       "time": "",
-      "venue": "Every First Sunday",
+      "venue": "Redwood City",
+      "city": "San Francisco",
+      "tags": [
+        "Art & Museums",
+        "Free Museum Day",
+        "History",
+        "In Person"
+      ],
+      "price": "FREE",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
+    },
+    {
+      "id": "funcheap-e8bef840ca",
+      "title": "South First Fridays Art Walk",
+      "url": "https://sf.funcheap.com/south-first-fridays-art-walk-san-jose-158/",
+      "date": "2027-03-05",
+      "time": "",
+      "venue": "San Jose",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
         "Art & Museums",
-        "Block Party",
-        "In Person"
+        "In Person",
+        "Live Music"
       ],
       "price": "FREE",
       "source": "SF Funcheap",
