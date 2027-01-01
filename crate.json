@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:39:12.465032+00:00",
+  "updatedAt": "2027-01-01T14:36:33.679087+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 MOIN (R)",
-      "subtitle": "A bi-montly collage of acoustic and electronic sound in our current orbit. Probs seasonal. Sometimes fickle.",
+      "title": "NTS 1 Live \u00b7 MISSISSIPPI RECORDS (R)",
+      "subtitle": "Mississippi Records - Excavating the future since 2005. From the host: \"Songs of beauty, joy, and sorrow for the\u2026",
       "slug": "live-1",
       "genre": "RAP",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/df4ad27b-00b4-4111-a6f4-b39a92ba1eab_1793577600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/9b811eb5-052f-4cdd-8645-fad7f8c58222_1782086400.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 Neptune's Foam: The Strange Beauty of Charlie McAlister",
-      "subtitle": "Discover the beautifully strange world of Charlie McAlister. A pioneer of underground cassette music, Charlie lived\u2026",
+      "title": "NTS 2 Live \u00b7 ALLEINSAMKEIT W/ DAVYBABY",
+      "subtitle": "This mix draws on a certain sense of isolation one is confronted with living alone for the first time in early\u2026",
       "slug": "live-2",
       "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/a410918b-f536-4425-a524-0868a0b5a2ad_1796169600.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/147a6704-815f-4897-94c3-64285e4615b3_1796169600.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -325,6 +325,19 @@
   ],
   "albums": [
     {
+      "id": "alb:6845787214",
+      "artist": "Joe Kay",
+      "title": "NYE 2027: Soulection (DJ Mix)",
+      "genre": "EDM / UKG",
+      "releaseDate": "2026-12-31",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/300x300bb.jpg",
+      "previewUrl": "",
+      "previewTrack": "",
+      "appleMusicUrl": "https://music.apple.com/us/album/nye-2027-soulection-dj-mix/6845787214",
+      "spotifySearchUrl": "https://open.spotify.com/search/Joe%20Kay%20NYE%202027%3A%20Soulection%20%28DJ%20Mix%29",
+      "source": "Apple Music Charts"
+    },
+    {
       "id": "alb:1884730177",
       "artist": "Prospa",
       "title": "Free Your Mind",
@@ -387,19 +400,6 @@
       "previewTrack": "I Guess We're Not The Same",
       "appleMusicUrl": "https://music.apple.com/us/album/i-guess-were-not-the-same/1837402685?i=1837402879&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Sammy%20Virji%20Same%20Day%20Cleaning",
-      "source": "Curated Crate"
-    },
-    {
-      "id": "alb:1789395243",
-      "artist": "ANOTR",
-      "title": "On A Trip",
-      "genre": "EDM / UKG",
-      "releaseDate": "2025-01-31",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/ea/a0/c2eaa0de-9a41-8aa5-e500-8c1a283899d0/198704312908_Cover.jpg/300x300bb.jpg",
-      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/8b/15/378b1570-9cb9-a9c4-9e9c-89db01ecfda5/mzaf_7622684842988564036.plus.aac.p.m4a",
-      "previewTrack": "SET IT ON FIRE",
-      "appleMusicUrl": "https://music.apple.com/us/album/set-it-on-fire/1789395243?i=1789395886&uo=4",
-      "spotifySearchUrl": "https://open.spotify.com/search/ANOTR%20On%20A%20Trip",
       "source": "Curated Crate"
     },
     {

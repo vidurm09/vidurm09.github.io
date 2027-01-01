@@ -1,6 +1,204 @@
 {
-  "updatedAt": "2027-01-01T05:38:47.440309+00:00",
+  "updatedAt": "2027-01-01T14:36:23.133180+00:00",
   "items": [
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "What\u2019s on now at San Francisco museums, January 2027",
+      "deck": "New reviews of Dewey Crumpler at MoAD and Sarah Sze at SF MOMA. Don't miss two excellent shows closing soon at the Asian Art Museum. What\u2019s on now at San Francisco museums,\u2026",
+      "url": "https://missionlocal.org/2027/01/whats-on-now-at-san-francisco-museums-january-2027/",
+      "publishedAt": "2027-01-01T14:30:13+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Byron Murphy II was \"pissed off\" over Pro Bowl snub",
+      "deck": "Seahawks defensive tackle Byron Murphy II was convinced he'd make it to the Pro Bowl this year.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/byron-murphy-ii-was-pissed-off-over-pro-bowl-snub",
+      "publishedAt": "2027-01-01T13:41:20+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Ole Miss DT Will Echoles declares for the 2027 draft",
+      "deck": "Defensive tackle Will Echoles waited until Ole Miss played its bowl game to declare his plans for the 2027 season, but he didn't waste much time after the final whistle.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ole-miss-dt-will-echoles-declares-for-draft",
+      "publishedAt": "2027-01-01T13:02:24+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "localhost has automatic subdomains",
+      "deck": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 135 # Comments: 38",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "publishedAt": "2027-01-01T12:46:10+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Ravens' five losses after being up at least seven points in fourth quarter is most since 1970",
+      "deck": "The Ravens' final game of 2026 came to a fitting end.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-five-losses-after-being-up-at-least-seven-points-in-fourth-quarter-is-most-since-1970",
+      "publishedAt": "2027-01-01T12:45:46+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "How not to release historic source code (2024)",
+      "deck": "Article URL: https://www.os2museum.com/wp/how-not-to-release-historic-source-code/ Comments URL: https://news.ycombinator.com/item?id=51146010 Points: 39 # Comments: 12",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "publishedAt": "2027-01-01T12:23:28+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "deck": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your\u2026",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "publishedAt": "2027-01-01T12:02:37+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
+      "deck": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable,\u2026",
+      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+      "publishedAt": "2027-01-01T12:00:55+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "\u2018How we gonna pay\u2019: \u2018Rent\u2019 comes to San Francisco at an apt moment",
+      "deck": "\u201cRent\u201d transports the audience to New York City at the end of the millennium. Actors in San Francisco today say the musical's themes are still relevant. \u2018How we gonna pay\u2019:\u2026",
+      "url": "https://missionlocal.org/2027/01/rent-san-francisco-playhouse/",
+      "publishedAt": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "BAY AREA",
+      "source": "SFGATE",
+      "title": "New California laws for 2027 include booster seats for some teens",
+      "deck": "A new set of laws just went into effect in California on Jan. 1.",
+      "url": "https://www.sfgate.com/bayarea/article/new-california-laws-january-2027-22601442.php",
+      "publishedAt": "2027-01-01T12:00:00+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "F1 2026 recap: Red Bull recovers from \"tough\" start to earn 2027 favourites tag",
+      "deck": "Red Bull knew it was in for a ride when star driver Max Verstappen delivered a scathing review of the 2026 Formula 1 regulations during pre-season testing. \u201cTo drive, not a\u2026",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-red-bull-recovers-from-tough-start-to-earn-2027-favourites-tag/10884391/",
+      "publishedAt": "2027-01-01T11:01:40+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "deck": "Article URL: https://github.com/ianchitdas/Cadence Comments URL: https://news.ycombinator.com/item?id=51145206 Points: 30 # Comments: 12",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "publishedAt": "2027-01-01T10:46:35+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Joe Burrow has four 400-yard games this season, all other NFL QBs combined have two",
+      "deck": "Bengals quarterback Joe Burrow passed for 410 yards in Thursday night's win over the Ravens, the fourth time this season he has topped the 400-yard mark.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/joe-burrow-has-four-400-yard-games-this-season-all-other-nfl-qbs-combined-have-two",
+      "publishedAt": "2027-01-01T09:46:32+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
+      "deck": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 \u2013 something he spoke openly about in an\u2026",
+      "url": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/",
+      "publishedAt": "2027-01-01T09:12:13+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "The dream Max Verstappen shared with Dietrich Mateschitz and why he may never drive for Ferrari",
+      "deck": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 \u2013 something he spoke openly about in an\u2026",
+      "url": "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/",
+      "publishedAt": "2027-01-01T09:08:35+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Blendy, CAD for Android",
+      "deck": "Running CAD on Android is one of those things that you don\u2019t often do, and doesn\u2019t sound entirely sane. However sometimes it\u2019s very handy, which is where [Filip Polasik]\u2019s\u2026",
+      "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
+      "publishedAt": "2027-01-01T09:00:28+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "Six key questions ahead of F1 2027",
+      "deck": "A new Formula 1 season brings with it a host of key questions that will be answered over the next few months",
+      "url": "https://www.the-race.com/formula-1/six-key-questions-ahead-of-f1-2027/",
+      "publishedAt": "2027-01-01T08:17:07+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "deck": "Article URL: https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home Comments URL: https://news.ycombinator.com/item?id=51144190 Points: 174 # Comments: 52",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "publishedAt": "2027-01-01T08:13:18+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "deck": "Article URL: https://github.com/openai/codex/issues/71902 Comments URL: https://news.ycombinator.com/item?id=51143884 Points: 696 # Comments: 159",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "publishedAt": "2027-01-01T07:21:10+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "DIY E-Paper Clamshell Typer",
+      "deck": "What has a 4.26 inch e-paper display, ESP32-S3 brain, 40 key mechanical keyboard and a 3D printed clamshell design? This Tiny E-Ink Typer that [HVT Lab] designed and built.\u2026",
+      "url": "https://hackaday.com/2026/12/31/diy-e-paper-clamshell-typer/",
+      "publishedAt": "2027-01-01T06:00:44+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "deck": "Article URL: https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/ Comments URL: https://news.ycombinator.com/item?id=51143406 Points: 325 # Comments: 98",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "publishedAt": "2027-01-01T05:54:22+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "NFL Playoff Picture 2026: Updated AFC and NFC standings, bracket, tiebreakers for Week 17",
+      "deck": "Week 17 started in Cincinnati, where the Bengals clinched the AFC North by beating the Ravens.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/nfl-playoff-picture-2026-updated-afc-and-nfc-standings-bracket-tiebreakers-for-week-17",
+      "publishedAt": "2027-01-01T05:32:00+00:00"
+    },
     {
       "cat": "TECH",
       "tag": "MAKER \u00b7 TECH",
@@ -24,7 +222,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "The Joy of Kintsugi",
-      "deck": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 20 # Comments: 1",
+      "deck": "Article URL: https://www.autodidacts.io/the-joy-of-kintsugi/ Comments URL: https://news.ycombinator.com/item?id=51142878 Points: 97 # Comments: 26",
       "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
       "publishedAt": "2027-01-01T04:28:53+00:00"
     },
@@ -113,17 +311,8 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "The Rest Is Noise",
-      "deck": "Article URL: https://blog.coredump.cx/p/the-rest-is-noise Comments URL: https://news.ycombinator.com/item?id=51141353 Points: 18 # Comments: 2",
-      "url": "https://blog.coredump.cx/p/the-rest-is-noise",
-      "publishedAt": "2027-01-01T01:23:40+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
       "title": "Keeping SSH keys off my laptop",
-      "deck": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 47 # Comments: 9",
+      "deck": "Article URL: https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/ Comments URL: https://news.ycombinator.com/item?id=51141224 Points: 170 # Comments: 79",
       "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
       "publishedAt": "2027-01-01T01:13:03+00:00"
     },
@@ -147,39 +336,12 @@
     },
     {
       "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "The $25B Eigenvector (2006) [pdf]",
-      "deck": "Article URL: https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf Comments URL: https://news.ycombinator.com/item?id=51140829 Points: 78 # Comments: 31",
-      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
-      "publishedAt": "2027-01-01T00:33:49+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Chase McLaughlin \"frustrated\" and \"disappointed\" Bucs haven't offered contract extension",
-      "deck": "Chase McLaughlin became the first Buccaneers kicker to earn Pro Bowl honors since Martin Gramatica in 2000.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chase-mclaughlin-frustrated-and-disappointed-bucs-havent-offered-contract-extension",
-      "publishedAt": "2027-01-01T00:23:30+00:00"
-    },
-    {
-      "cat": "TECH",
       "tag": "MAKER \u00b7 TECH",
       "source": "Adafruit",
       "title": "Raspberry Pi Zero/W, 2 Snap-Fit Case \u2013 PETG for Heat Resistance #3DThursday #3DPrinting",
       "deck": "Shared by Stamatis Sarlis on Maker World: Raspberry Pi Zero, Zero W, Zero 2/W case. Print with PETG for heat resistance. Download the files and learn more Every Thursday is\u2026",
       "url": "https://blog.adafruit.com/2026/12/31/raspberry-pi-zero-w-2-snap-fit-case-petg-for-heat-resistance-3dthursday-3dprinting/",
       "publishedAt": "2027-01-01T00:07:09+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Thursday Night Football: Bud Dupree officially active, will make his Bengals debut",
-      "deck": "The Bengals elevated defensive lineman Bud Dupree for Thursday Night Football.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/thursday-night-football-bud-dupree-officially-active-will-make-his-bengals-debut",
-      "publishedAt": "2027-01-01T00:03:09+00:00"
     },
     {
       "cat": "TECH",
@@ -189,33 +351,6 @@
       "deck": "With Espressif\u2019s ESP32-S3 MCU being one of the most cost-effective ways to add significant processing power as well as Wi-Fi and Bluetooth LE functionality to a project,\u2026",
       "url": "https://hackaday.com/2026/12/31/a-look-inside-the-esp32-s3s-multi-die-package/",
       "publishedAt": "2027-01-01T00:00:51+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "What do people do all day?",
-      "deck": "Article URL: https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/ Comments URL: https://news.ycombinator.com/item?id=51140369 Points: 295 # Comments: 255",
-      "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
-      "publishedAt": "2026-12-31T23:45:18+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Chuba Hubbard on Pro Bowl snub: I don't play for those things, I play to help my team win",
-      "deck": "Panthers running back Chuba Hubbard wasn't one of the three NFC Pro Bowl running backs despite being second in the conference in rushing yards, rushing touchdowns, scrimmage\u2026",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/chuba-hubbard-on-pro-bowl-snub-i-dont-play-for-those-things-i-play-to-help-my-team-win",
-      "publishedAt": "2026-12-31T23:20:51+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Cowboys place Shavon Revel, Luke Schoonmaker, Jonathan Mingo on IR",
-      "deck": "The Cowboys placed three players on season-ending injured reserve Wednesday.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-place-shavon-revel-luke-schoonmaker-jonathan-mingo-on-ir",
-      "publishedAt": "2026-12-31T22:46:18+00:00"
     },
     {
       "cat": "SF",
@@ -240,7 +375,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Open Problems in History",
-      "deck": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 124 # Comments: 40",
+      "deck": "The list is at https://historyproblems.com/ Comments URL: https://news.ycombinator.com/item?id=51139625 Points: 196 # Comments: 52",
       "url": "https://historyproblems.com/about",
       "publishedAt": "2026-12-31T22:28:34+00:00"
     },
@@ -257,24 +392,6 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-      "deck": "Article URL: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions Comments URL:\u2026",
-      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-      "publishedAt": "2026-12-31T22:05:10+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
-      "deck": "Article URL: https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf Comments URL:\u2026",
-      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
-      "publishedAt": "2026-12-31T22:05:00+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
       "title": "Ask HN: Good alternatives to Claude?",
       "deck": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable;\u2026",
       "url": "https://news.ycombinator.com/item?id=51139409",
@@ -284,17 +401,8 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "Fil-C Forks",
-      "deck": "Article URL: https://fil-c.org/forks Comments URL: https://news.ycombinator.com/item?id=51139180 Points: 119 # Comments: 4",
-      "url": "https://fil-c.org/forks",
-      "publishedAt": "2026-12-31T21:41:33+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
       "title": "Squid reveal a different evolutionary route to complex nervous systems",
-      "deck": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 24 # Comments: 0",
+      "deck": "Article URL: https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/ Comments URL: https://news.ycombinator.com/item?id=51139122 Points: 139 # Comments: 21",
       "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
       "publishedAt": "2026-12-31T21:37:17+00:00"
     },
@@ -321,7 +429,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Grok 5",
-      "deck": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 839 # Comments: 604",
+      "deck": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 1096 # Comments: 757",
       "url": "https://spacexsi.com/news/grok-5",
       "publishedAt": "2026-12-31T20:43:39+00:00"
     },
@@ -338,19 +446,10 @@
       "cat": "TECH",
       "tag": "TECH",
       "source": "Hacker News",
-      "title": "Humans will walk on the moon again before HS2 is finished",
-      "deck": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 71\u2026",
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "deck": "Article URL: https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished Comments URL: https://news.ycombinator.com/item?id=51137603 Points: 130\u2026",
       "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
       "publishedAt": "2026-12-31T19:26:24+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "The Last Shelf \u2013 A Project to Decentralize Anna's Archive",
-      "deck": "Article URL: https://thelastshelf.org/ Comments URL: https://news.ycombinator.com/item?id=51137492 Points: 98 # Comments: 5",
-      "url": "https://thelastshelf.org/",
-      "publishedAt": "2026-12-31T19:19:02+00:00"
     },
     {
       "cat": "TECH",
@@ -470,15 +569,6 @@
       "publishedAt": "2026-12-31T15:14:33+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "Paper Cup Holds a Tune",
-      "deck": "Many of us may remember suspending a taut string between two paper cups or tin cans to make a string telephone. The back-and-forth motion of the transmitting cup\u2019s base is\u2026",
-      "url": "https://hackaday.com/2026/12/31/paper-cup-holds-a-tune/",
-      "publishedAt": "2026-12-31T15:00:58+00:00"
-    },
-    {
       "cat": "MUSIC",
       "tag": "MUSIC",
       "source": "Stereogum",
@@ -551,15 +641,6 @@
       "publishedAt": "2026-12-31T12:00:03+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "Found on a CD: The Source For Microsoft Windows 3.1",
-      "deck": "Over Christmas, the source code for Microsoft Windows 3.1 was put up as a torrent on archive.org by a user called [cysjunk]. It\u2019s purported to be the version shipped with\u2026",
-      "url": "https://hackaday.com/2026/12/31/found-on-a-cd-the-source-for-microsoft-windows-3-1/",
-      "publishedAt": "2026-12-31T12:00:01+00:00"
-    },
-    {
       "cat": "SF",
       "tag": "SAN FRANCISCO",
       "source": "Mission Local",
@@ -603,15 +684,6 @@
       "deck": "For a team that effectively made one race start across its two cars for the opening two rounds, McLaren ending the year with three grand prix wins, one sprint win and nine\u2026",
       "url": "https://www.motorsport.com/f1/news/f1-2026-recap-mclarens-title-defence-falls-flat-in-a-season-of-contrasts/10884639/",
       "publishedAt": "2026-12-31T09:13:06+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "The Morris Worm Source Code Surfaces",
-      "deck": "These days, a malicious piece of software isn\u2019t earth-shattering news. But in 1988, [Robert Morris] made big news. His self-replicating \u201cworm\u201d was made for\u2026",
-      "url": "https://hackaday.com/2026/12/31/the-morris-worm-source-code-surfaces/",
-      "publishedAt": "2026-12-31T09:00:12+00:00"
     },
     {
       "cat": "F1",
@@ -810,24 +882,6 @@
       "deck": "Former Formula 1 driver Bruno Senna has opened up on the mental state that allowed his uncle, three-time champion and F1 legend Ayrton Senna, to produce one of the greatest\u2026",
       "url": "https://www.motorsport.com/f1/news/ayrton-sennas-monaco-qualifying-lap-flow-explained-by-nephew-bruno-senna/10885618/",
       "publishedAt": "2026-12-30T18:00:02+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "F1 2026 Recap: Racing Bulls leads the midfield after best-ever season",
-      "deck": "Following four sixth-place finishes through its existence, Racing Bulls went one step further and led Formula 1's midfield for the very first time. The Anglo-Italian team\u2026",
-      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-racing-bulls-leads-the-midfield-after-best-ever-season/10885610/",
-      "publishedAt": "2026-12-30T17:00:05+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "Max Verstappen edges champion Kimi Antonelli to win F1 team bosses\u2019 2026 vote",
-      "deck": "Max Verstappen missed out on a fifth Formula 1 title in 2026, finishing 101 points behind new champion Kimi Antonelli. Even so, the pitwall still treats him as the\u2026",
-      "url": "https://www.motorsport.com/f1/news/max-verstappen-edges-champion-kimi-antonelli-to-win-f1-team-bosses-2026-vote-for-a-sixth-straight-y/10885565/",
-      "publishedAt": "2026-12-30T14:00:02+00:00"
     },
     {
       "cat": "NFL",
@@ -1172,15 +1226,6 @@
       "publishedAt": "2026-12-28T22:33:43+00:00"
     },
     {
-      "cat": "SF",
-      "tag": "SAN FRANCISCO",
-      "source": "Mission Local",
-      "title": "\u2018Dewey Crumpler: Sonic Lineages\u2019 at the Museum of the African Diaspora",
-      "deck": "The works in this exhibition evoke motion, instability and mystery. \u2018Dewey Crumpler: Sonic Lineages\u2019 at the Museum of the African Diaspora",
-      "url": "https://missionlocal.org/2026/12/dewey-crumpler-sonic-lineages-at-the-museum-of-the-african-diaspora/",
-      "publishedAt": "2026-12-28T17:00:00+00:00"
-    },
-    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Autosport",
@@ -1188,15 +1233,6 @@
       "deck": "\u201cIt\u2019s better to be alone than in bad company,\u201d a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some\u2026",
       "url": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/",
       "publishedAt": "2026-12-28T15:00:03+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "SAN FRANCISCO",
-      "source": "Mission Local",
-      "title": "Q&A: Nancy Pelosi has a few more things to say",
-      "deck": "In one of the final interviews of her nearly 40-year run as a member of congress, Speaker Emerita Nancy Pelosi reflected on her time representing San Francisco, and the\u2026",
-      "url": "https://missionlocal.org/2026/12/nancy-pelosi-roundtable-outgoing/",
-      "publishedAt": "2026-12-28T12:00:00+00:00"
     },
     {
       "cat": "SF",
@@ -1314,42 +1350,6 @@
       "deck": "For Sergio Perez, Cadillac\u2019s ongoing brake issues through the 2026 Formula 1 season summed up the key challenges facing the team behind the scenes. Something which might\u2026",
       "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/",
       "publishedAt": "2026-12-26T15:00:02+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
-      "deck": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers\u2019 and constructors\u2019 titles struggled in Formula\u2026",
-      "url": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/",
-      "publishedAt": "2026-12-26T13:00:03+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "BAY AREA",
-      "source": "SFGATE",
-      "title": "Recently ID'd Oklahoma Jane Doe had heartbreaking life in Northern California",
-      "deck": "The woman was known for decades only as \"Birdie Doe.\"",
-      "url": "https://www.sfgate.com/bayarea/article/oklahoma-birdie-doe-california-22595983.php",
-      "publishedAt": "2026-12-26T12:00:00+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "The Race",
-      "title": "Why Alonso's actually F1 2026's third-best driver",
-      "deck": "Among The Race's end-of-season F1 driver rankings submissions, one choice stood out. We asked Mark Hughes for his rationale for putting Fernando Alonso third",
-      "url": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/",
-      "publishedAt": "2026-12-26T10:39:51+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Autosport",
-      "title": "Honda details the reasons behind its struggles in F1 2026",
-      "deck": "The first year of Honda\u2019s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the\u2026",
-      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/",
-      "publishedAt": "2026-12-26T09:35:49+00:00"
     }
   ]
 }
