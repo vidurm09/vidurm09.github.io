@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:17:57.822908+00:00",
+  "updatedAt": "2027-01-02T05:01:52.298181+00:00",
   "items": [
     {
       "id": "19hz-61c6f8f73c",
@@ -352,6 +352,25 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "Reunion Underground \u00b7 Sacramento \u00b7 hard techno, hard dance, drum and bass"
+    },
+    {
+      "id": "funcheap-e37d08e6df",
+      "title": "\u201cWalnut Creek on Ice\u201d on New Year\u2019s Day 2027 ($25 Skate & Slide)",
+      "url": "https://sf.funcheap.com/walnut-creek-on-ice-on-new-years-day-2027-25-skate-slide/",
+      "date": "2027-01-01",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Annual Event",
+        "Top Pick",
+        "Christmas",
+        "Fun & Games"
+      ],
+      "price": "$23.95",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
     },
     {
       "id": "19hz-047d4b8ab6",
@@ -785,25 +804,6 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "City Nights \u00b7 San Francisco \u00b7 EDM, house, top 40"
-    },
-    {
-      "id": "funcheap-3b3bd9953f",
-      "title": "Sunset Afro/Latin House Session at Grizzly Peak Vista Point",
-      "url": "https://sf.funcheap.com/sunset-afrolatin-house-session-grizzly-peak-vista-point-berkeley/",
-      "date": "2027-01-02",
-      "time": "3:00 PM",
-      "venue": "San Francisco",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Club / DJ",
-        "In Person",
-        "Outdoors"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": "An outdoor sunset music gathering at Grizzly Peak Vista Point on January 2, spinning 3-step, Afro/Latin house and more. The gathering begins at 3:00 PM and continues until sunset.\u2026"
     },
     {
       "id": "19hz-2cf745a907",
@@ -2079,99 +2079,97 @@
       "summary": "Reunion Underground \u00b7 Sacramento \u00b7 goth, hard techno, industrial"
     },
     {
-      "id": "funcheap-d3849d5e19",
-      "title": "SF Sketchfest 2027",
-      "url": "https://sf.funcheap.com/sf-sketchfest-2027-jan-14-31/",
+      "id": "19hz-caa0fc0f5a",
+      "title": "Oksional: Fuse, Justyn Myers",
+      "url": "https://ra.co/events/2579452",
       "date": "2027-01-14",
-      "time": "",
-      "venue": "Jan. 14-31",
+      "time": "(8pm-12am)",
+      "venue": "Mothership",
       "city": "San Francisco",
       "tags": [
+        "house",
+        "disco"
+      ],
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Mothership \u00b7 San Francisco \u00b7 house, disco"
+    },
+    {
+      "id": "funcheap-049ce77a0a",
+      "title": "\u201cWalnut Creek on Ice\u201d Final Day of 2027",
+      "url": "https://sf.funcheap.com/walnut-creek-on-ice-final-day-of-2027/",
+      "date": "2027-01-18",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Annual Event",
         "Top Pick",
-        "Comedy",
-        "Fairs & Festivals",
-        "SF Sketchfest"
+        "Christmas",
+        "Fun & Games"
       ],
-      "price": "$35",
+      "price": "$23.95",
       "source": "SF Funcheap",
       "cat": "SF",
       "summary": ""
     },
     {
-      "id": "funcheap-a0135b9795",
-      "title": "2027 Chinese New Year Flower Market Fair: San Francisco",
-      "url": "https://sf.funcheap.com/2027-chinese-new-year-flower-market-fair-san-francisco-jan-30-31/",
-      "date": "2027-01-30",
-      "time": "",
-      "venue": "Jan. 30-31",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Eating & Drinking",
-        "Fairs & Festivals",
-        "In Person"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-919e581850",
-      "title": "History Museum: Free First Fridays",
-      "url": "https://sf.funcheap.com/history-museum-free-first-fridays-redwood-city-141/",
-      "date": "2027-03-05",
-      "time": "",
-      "venue": "Redwood City",
-      "city": "San Francisco",
-      "tags": [
-        "Art & Museums",
-        "Free Museum Day",
-        "History",
-        "In Person"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-18c85a62d4",
-      "title": "Oakland Art Murmur",
-      "url": "https://sf.funcheap.com/oakland-art-murmur-first-fridays-art-walk-139/",
-      "date": "2027-03-05",
-      "time": "",
-      "venue": "First Fridays Art Walk",
-      "city": "San Francisco",
-      "tags": [
-        "Top Pick",
-        "Art & Museums",
-        "Block Party",
-        "East Bay"
-      ],
-      "price": "FREE",
-      "source": "SF Funcheap",
-      "cat": "SF",
-      "summary": ""
-    },
-    {
-      "id": "funcheap-d73f12115d",
-      "title": "5th Annual Gilman District Street Fair 2027",
-      "url": "https://sf.funcheap.com/5th-annual-gilman-district-street-fair-2027-berkeley/",
-      "date": "2027-04-25",
+      "id": "funcheap-244f885f97",
+      "title": "21st \u201cLost Landscapes of San Francisco\u201d Rare Home Movie Screening",
+      "url": "https://sf.funcheap.com/lost-landscapes-san-francisco-2027-archival-film-sf/",
+      "date": "2027-01-19",
       "time": "",
       "venue": "San Francisco",
       "city": "San Francisco",
       "tags": [
         "Top Pick",
         "Art & Museums",
-        "Community",
-        "Eating & Drinking"
+        "In Person",
+        "Movies"
       ],
-      "price": "FREE",
+      "price": "$10",
       "source": "SF Funcheap",
       "cat": "SF",
-      "summary": "The 5th Annual Gilman District Street Fair takes place in Berkeley with a variety of vendors, live music, beer, wineries, food, family activities, and local arts. Vendor-space\u2026"
+      "summary": "Lost Landscapes of San Francisco is an archival film screening at the Internet Archive presented by Rick Prelinger. The 21st edition draws from home movies, government and industrial\u2026"
+    },
+    {
+      "id": "funcheap-274e55e5f6",
+      "title": "The Last Ever \u201cLost Landscapes of San Francisco\u201d Rare Home Movie Screening?",
+      "url": "https://sf.funcheap.com/lost-landscapes-san-francisco-rare-home-movie-screening-sf/",
+      "date": "2027-01-21",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Art & Museums",
+        "In Person",
+        "Movies"
+      ],
+      "price": "$10",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": "The Internet Archive hosts an encore screening of Lost Landscapes of San Francisco, Rick Prelinger\u2019s 21st annual archival-film program exploring the city\u2019s life, landscape and labor.\u2026"
+    },
+    {
+      "id": "funcheap-120681cd50",
+      "title": "$5 Off: \u201cThe Ritual\u201d Comedy Show in The Mission",
+      "url": "https://sf.funcheap.com/5-off-the-ritual-comedy-show-in-the-mission-sf-99/",
+      "date": "2027-03-12",
+      "time": "",
+      "venue": "San Francisco",
+      "city": "San Francisco",
+      "tags": [
+        "Top Pick",
+        "Comedy",
+        "Discount Tix / Promo Codes",
+        "In Person"
+      ],
+      "price": "$12.16",
+      "source": "SF Funcheap",
+      "cat": "SF",
+      "summary": ""
     }
   ]
 }

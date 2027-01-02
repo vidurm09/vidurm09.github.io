@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:18:07.369156+00:00",
+  "updatedAt": "2027-01-02T05:02:24.803889+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 SHUKAI - EASTERN BLOC MUSIC OF THE 1980S (R)",
-      "subtitle": "A unique dip into the musical history of Ukraine with archival label Shukai, journeying back to the \u201890s, playing\u2026",
+      "title": "NTS 1 Live \u00b7 LUKE MELE (R)",
+      "subtitle": "Soft-touch home listening selections live from LA every month with Luke Mele. Traversing ambient, jazz, guitar tones\u2026",
       "slug": "live-1",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/e0eb42a3-2bec-4ea4-98ce-cd00ce043f90_1790035200.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/dbad6f2e-a3f6-4e14-a171-8b65a34f50c5_1775606400.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 Train Without Passengers w/ Andres H. Covarrubias",
-      "subtitle": "All aboard, no one around. A train without passengers, moving through an uncertain landscape. Songs of longing,\u2026",
+      "title": "NTS 2 Live \u00b7 Organ Music for Dark Days w/ Mitch",
+      "subtitle": "The organ is the breath and the pulse, the wind and the mountain, the leaves and the roots. Here is an hour of organ\u2026",
       "slug": "live-2",
-      "genre": "PSYCH / INDIE",
+      "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/8111224f-3a9e-407d-b95f-58691e043fb0_1796169600.tiff",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/b7b33b37-7d1b-4f53-a770-707dcd590707_1797984000.jpeg",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"
@@ -325,19 +325,6 @@
   ],
   "albums": [
     {
-      "id": "alb:6845787214",
-      "artist": "Joe Kay",
-      "title": "NYE 2027: Soulection (DJ Mix)",
-      "genre": "EDM / UKG",
-      "releaseDate": "2026-12-31",
-      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/0f/51/130f5148-5708-d261-7d31-057eea8d2033/1a618b1e-6ed4-46ec-b9dc-4c280cc656d2.jpg/300x300bb.jpg",
-      "previewUrl": "",
-      "previewTrack": "",
-      "appleMusicUrl": "https://music.apple.com/us/album/nye-2027-soulection-dj-mix/6845787214",
-      "spotifySearchUrl": "https://open.spotify.com/search/Joe%20Kay%20NYE%202027%3A%20Soulection%20%28DJ%20Mix%29",
-      "source": "Apple Music Charts"
-    },
-    {
       "id": "alb:1884730177",
       "artist": "Prospa",
       "title": "Free Your Mind",
@@ -400,6 +387,19 @@
       "previewTrack": "I Guess We're Not The Same",
       "appleMusicUrl": "https://music.apple.com/us/album/i-guess-were-not-the-same/1837402685?i=1837402879&uo=4",
       "spotifySearchUrl": "https://open.spotify.com/search/Sammy%20Virji%20Same%20Day%20Cleaning",
+      "source": "Curated Crate"
+    },
+    {
+      "id": "alb:1789395243",
+      "artist": "ANOTR",
+      "title": "On A Trip",
+      "genre": "EDM / UKG",
+      "releaseDate": "2025-01-31",
+      "artworkUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/ea/a0/c2eaa0de-9a41-8aa5-e500-8c1a283899d0/198704312908_Cover.jpg/300x300bb.jpg",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/8b/15/378b1570-9cb9-a9c4-9e9c-89db01ecfda5/mzaf_7622684842988564036.plus.aac.p.m4a",
+      "previewTrack": "SET IT ON FIRE",
+      "appleMusicUrl": "https://music.apple.com/us/album/set-it-on-fire/1789395243?i=1789395886&uo=4",
+      "spotifySearchUrl": "https://open.spotify.com/search/ANOTR%20On%20A%20Trip",
       "source": "Curated Crate"
     },
     {
