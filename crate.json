@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T05:02:24.803889+00:00",
+  "updatedAt": "2027-01-02T13:08:01.602159+00:00",
   "sourceMode": "live",
   "youtubeSets": [
     {
@@ -204,24 +204,24 @@
   "ntsMixes": [
     {
       "id": "nts:live-1",
-      "title": "NTS 1 Live \u00b7 LUKE MELE (R)",
-      "subtitle": "Soft-touch home listening selections live from LA every month with Luke Mele. Traversing ambient, jazz, guitar tones\u2026",
+      "title": "NTS 1 Live \u00b7 IMAGE SEARCH (R)",
+      "subtitle": "Themed mixes, hidden gems, bedroom demos, interviews and other odds and ends once a month. Email:\u2026",
       "slug": "live-1",
-      "genre": "EDM / UKG",
+      "genre": "PSYCH / INDIE",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/dbad6f2e-a3f6-4e14-a171-8b65a34f50c5_1775606400.png",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/992ef3e9-6c9b-4f92-8eac-f677409477f5_1768348800.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream",
       "url": "https://www.nts.live/1",
       "source": "NTS Radio Live"
     },
     {
       "id": "nts:live-2",
-      "title": "NTS 2 Live \u00b7 Organ Music for Dark Days w/ Mitch",
-      "subtitle": "The organ is the breath and the pulse, the wind and the mountain, the leaves and the roots. Here is an hour of organ\u2026",
+      "title": "NTS 2 Live \u00b7 BLUE HOUR W/ MESAJAH",
+      "subtitle": "\u201cI don\u2019t know what I feel or what I want to feel. [\u2026] All the accumulated bitterness of my life strips off, before my\u2026",
       "slug": "live-2",
       "genre": "EDM / UKG",
       "isLiveChannel": true,
-      "artwork": "https://media2.ntslive.co.uk/resize/800x800/b7b33b37-7d1b-4f53-a770-707dcd590707_1797984000.jpeg",
+      "artwork": "https://media2.ntslive.co.uk/resize/800x800/0a1483fc-5b65-4f9d-a86b-71b04b7f7cb2_1796169600.png",
       "streamUrl": "https://stream-relay-geo.ntslive.net/stream2",
       "url": "https://www.nts.live/2",
       "source": "NTS Radio Live"

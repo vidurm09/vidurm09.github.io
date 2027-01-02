@@ -1,358 +1,6 @@
 {
-  "updatedAt": "2027-01-02T05:01:52.298181+00:00",
+  "updatedAt": "2027-01-02T13:07:48.708964+00:00",
   "items": [
-    {
-      "id": "19hz-61c6f8f73c",
-      "title": "Almas, Anderson Bourne, Treehaus B2B AKV",
-      "url": "https://www.tixr.com/groups/1015/events/nye-official-after-party-w-polaris-220141",
-      "date": "2027-01-01",
-      "time": "(1:30am-4:30am)",
-      "venue": "1015 Folsom",
-      "city": "San Francisco",
-      "tags": [
-        "tech house",
-        "minimal",
-        "deep house"
-      ],
-      "price": "$31.15-37.35 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "1015 Folsom \u00b7 San Francisco \u00b7 tech house, minimal, deep house"
-    },
-    {
-      "id": "19hz-2f09a41166",
-      "title": "Ayybo",
-      "url": "https://wl.eventim.us/event/ayybo/708866?afflky=1015Folsom&nts_trk=a9e71352-915a-4f20-8ead-c18765e4a3cc",
-      "date": "2027-01-01",
-      "time": "(10pm)",
-      "venue": "1015 Folsom",
-      "city": "San Francisco",
-      "tags": [
-        "house"
-      ],
-      "price": "$43-55 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "1015 Folsom \u00b7 San Francisco \u00b7 house"
-    },
-    {
-      "id": "19hz-06e42567a0",
-      "title": "Beltran (Open To Close)",
-      "url": "https://www.axs.com/events/1629416",
-      "date": "2027-01-01",
-      "time": "(8pm)",
-      "venue": "Shed A At Pier 48",
-      "city": "San Francisco",
-      "tags": [
-        "tech house"
-      ],
-      "price": "$68-85 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Shed A At Pier 48 \u00b7 San Francisco \u00b7 tech house"
-    },
-    {
-      "id": "19hz-b846897397",
-      "title": "Boof: New Year's Day: flirty800, Memphy, Josh Steers, Beverly Chills, Arreola Grande, koreaboo",
-      "url": "https://shotgun.live/events/boof-new-years-day",
-      "date": "2027-01-01",
-      "time": "(8pm-3am)",
-      "venue": "The Foundry",
-      "city": "San Francisco",
-      "tags": [
-        "techno",
-        "house",
-        "club",
-        "pop"
-      ],
-      "price": "$30-50 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Foundry \u00b7 San Francisco \u00b7 techno, house, club"
-    },
-    {
-      "id": "19hz-1837d45820",
-      "title": "Down Get Down!",
-      "url": "https://www.eventbrite.com/e/strut-sf-f8-present-nyd-sun-down-get-down-tickets-2006011875520",
-      "date": "2027-01-01",
-      "time": "(9pm-3am)",
-      "venue": "F8 1192 Folsom",
-      "city": "San Francisco",
-      "tags": [
-        "house"
-      ],
-      "price": "free w/rsvp b4 10pm / $10 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 house"
-    },
-    {
-      "id": "19hz-2140ace138",
-      "title": "First Offense: A Delinquent New Year - The Purge, Angel Cannon, Gothparade, Chilman Gun, Koga",
-      "url": "https://www.gatherevents.online/event/MNeN-edmtrain",
-      "date": "2027-01-01",
-      "time": "(10pm-3am)",
-      "venue": "Club Six",
-      "city": "San Francisco",
-      "tags": [
-        "hardstyle",
-        "hard techno",
-        "hard dance"
-      ],
-      "price": "$20-35 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Club Six \u00b7 San Francisco \u00b7 hardstyle, hard techno, hard dance"
-    },
-    {
-      "id": "19hz-c3b04ff2cc",
-      "title": "Illenium",
-      "url": "https://www.ticketmaster.com/event/1C00653D9D023EF4",
-      "date": "2027-01-01",
-      "time": "(8pm)",
-      "venue": "Bill Graham Civic Auditorium",
-      "city": "San Francisco",
-      "tags": [
-        "dubstep",
-        "future bass"
-      ],
-      "price": "$166+ | 18+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Bill Graham Civic Auditorium \u00b7 San Francisco \u00b7 dubstep, future bass"
-    },
-    {
-      "id": "19hz-0c3a9eab5e",
-      "title": "It's A New Day + Breakfast Of Champions 2027 Block Party",
-      "url": "https://www.eventbrite.com/e/its-a-new-day-breakfast-of-champions-2027-block-party-tickets-1997327862403",
-      "date": "2027-01-01",
-      "time": "(4am-9pm)",
-      "venue": "The Great Northern",
-      "city": "San Francisco",
-      "tags": [
-        "funky house",
-        "tech house",
-        "UK garage",
-        "breaks"
-      ],
-      "price": "21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Great Northern \u00b7 San Francisco \u00b7 funky house, tech house, UK garage"
-    },
-    {
-      "id": "19hz-3e34e3cd56",
-      "title": "Jus Dance Feat. Mr. V",
-      "url": "https://www.eventbrite.com/e/jus-dance-feat-mr-v-tickets-2007180288274",
-      "date": "2027-01-01",
-      "time": "(9pm-12am)",
-      "venue": "Cardiff Lounge",
-      "city": "Campbell",
-      "tags": [
-        "deep house",
-        "funky house",
-        "disco"
-      ],
-      "price": "free w/rsvp | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Cardiff Lounge \u00b7 Campbell \u00b7 deep house, funky house, disco"
-    },
-    {
-      "id": "19hz-a667078615",
-      "title": "New Year's Day : Sunrise Street Fest 2027 - DJ Garth, Donald Glaude, DJ Meikee Magnetic, Frank Nitty, Kwashi, Womp-Life",
-      "url": "https://ra.co/events/2593280",
-      "date": "2027-01-01",
-      "time": "(6am-8pm)",
-      "venue": "Multiple Venues on 11th St",
-      "city": "San Francisco",
-      "tags": [
-        "house",
-        "tech house",
-        "dubstep",
-        "multigenre EDM"
-      ],
-      "price": "free",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Multiple Venues on 11th St \u00b7 San Francisco \u00b7 house, tech house, dubstep"
-    },
-    {
-      "id": "19hz-8ac8c8bf56",
-      "title": "Night One: DJ Zay, Btrixx, Starkilla",
-      "url": "https://www.instagram.com/faces.nightclub/p/DhjF7klNdGH/",
-      "date": "2027-01-01",
-      "time": "(9pm-1:30am)",
-      "venue": "Faces Nightclub",
-      "city": "Sacramento",
-      "tags": [
-        "house",
-        "club"
-      ],
-      "price": "free b4 10pm | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Faces Nightclub \u00b7 Sacramento \u00b7 house, club"
-    },
-    {
-      "id": "19hz-8ed2e0a38b",
-      "title": "Nyx: Late Night Clubbing # 105B w/ Lucati, Jjko, Lucas Eroles, J. Little",
-      "url": "https://posh.vip/e/nyx-late-night-clubbing-09b-thursday-w-surprise-guest?t=nyxweb",
-      "date": "2027-01-01",
-      "time": "(1am)",
-      "venue": "TBA",
-      "city": "San Francisco",
-      "tags": [
-        "house",
-        "tech house"
-      ],
-      "price": "21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "TBA \u00b7 San Francisco \u00b7 house, tech house"
-    },
-    {
-      "id": "19hz-54915caf45",
-      "title": "Paolo Ferrara, Rawb, Nova",
-      "url": "https://dice.fm/event/6adbddf2e8b6fe0001ac5ddb",
-      "date": "2027-01-01",
-      "time": "(10pm-4am)",
-      "venue": "Halcyon",
-      "city": "San Francisco",
-      "tags": [
-        "hard trance",
-        "big room hard techno"
-      ],
-      "price": "$17 b4 11 / $23-66 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Halcyon \u00b7 San Francisco \u00b7 hard trance, big room hard techno"
-    },
-    {
-      "id": "19hz-9288236490",
-      "title": "Re:Fresh - Madeon, DJ_Dave",
-      "url": "https://ra.co/events/2609047",
-      "date": "2027-01-01",
-      "time": "(8pm)",
-      "venue": "The Midway",
-      "city": "San Francisco",
-      "tags": [
-        "dancepop",
-        "house"
-      ],
-      "price": "$49+ | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Midway \u00b7 San Francisco \u00b7 dancepop, house"
-    },
-    {
-      "id": "19hz-db990f8fc7",
-      "title": "Residual Resonance: Kaltron, Pumatron B2B Lana, Garrison, Junior Devega B2B Aunty Jacky, Aj Fox, Rockbottom, Vince Lombardi B2B Diego\u2026",
-      "url": "https://hmnievents.com/new-year-day-2027",
-      "date": "2027-01-01",
-      "time": "(6am-4pm)",
-      "venue": "TBA",
-      "city": "Sacramento",
-      "tags": [
-        "house"
-      ],
-      "price": "free | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "TBA \u00b7 Sacramento \u00b7 house"
-    },
-    {
-      "id": "19hz-ee789fffc2",
-      "title": "Sosa, Maj",
-      "url": "https://www.tixr.com/groups/alldayallnight/events/sosa-at-audio-sf-new-years-day-214550",
-      "date": "2027-01-01",
-      "time": "(9:30pm-2:30am)",
-      "venue": "Audio Nightclub",
-      "city": "San Francisco",
-      "tags": [
-        "tech house"
-      ],
-      "price": "$30-49 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Audio Nightclub \u00b7 San Francisco \u00b7 tech house"
-    },
-    {
-      "id": "19hz-fbd3867ae3",
-      "title": "Sunset Sound System NYD Afterparty: Nicolas Lutz, Still Rollin' (Stacy Christine & DJ Kerry), Call & Response (Tooth, 93FM, & Garrison),\u2026",
-      "url": "https://ra.co/events/2599383",
-      "date": "2027-01-01",
-      "time": "(8pm-3am)",
-      "venue": "The Great Northern",
-      "city": "San Francisco",
-      "tags": [
-        "deep house",
-        "funky house",
-        "tech house",
-        "electro",
-        "techno"
-      ],
-      "price": "$38.25-48.75 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "The Great Northern \u00b7 San Francisco \u00b7 deep house, funky house, tech house"
-    },
-    {
-      "id": "19hz-3a10f15edf",
-      "title": "Supper Of Survivors 2027",
-      "url": "https://www.tixr.com/groups/publicsf/events/brass-tax-presents-supper-of-survivors-xiv-217766",
-      "date": "2027-01-01",
-      "time": "(4pm)",
-      "venue": "Public Works",
-      "city": "San Francisco",
-      "tags": [
-        "breaks",
-        "funky house",
-        "electro house",
-        "tech house"
-      ],
-      "price": "$32+ | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Public Works \u00b7 San Francisco \u00b7 breaks, funky house, electro house"
-    },
-    {
-      "id": "19hz-b4ff93e7d0",
-      "title": "Taahaa & Ashkan, Amiss, Miss Gigi b2b DJ Afrooz",
-      "url": "https://www.eventbrite.com/e/taahaa-ashkan-persianarabiclatin-afro-house-free-list-2x1-drinks-tickets-2008091599029",
-      "date": "2027-01-01",
-      "time": "(9pm-3am)",
-      "venue": "Madarae",
-      "city": "San Francisco",
-      "tags": [
-        "afro house",
-        "Arabic house",
-        "latin house",
-        "Persian house"
-      ],
-      "price": "free w/rsvp b4 11pm / $15-60 | 21+",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Madarae \u00b7 San Francisco \u00b7 afro house, Arabic house, latin house"
-    },
-    {
-      "id": "19hz-05b6429ab2",
-      "title": "Vamps and Bass: Kosmikonic, Carascene, Hare Trigger, Neon.Jelly",
-      "url": "https://posh.vip/e/vamps-and-bass-1",
-      "date": "2027-01-01",
-      "time": "(8:30pm-1:30am)",
-      "venue": "Reunion Underground",
-      "city": "Sacramento",
-      "tags": [
-        "hard techno",
-        "hard dance",
-        "drum and bass"
-      ],
-      "price": "$5-23",
-      "source": "19hz",
-      "cat": "ELECTRONIC",
-      "summary": "Reunion Underground \u00b7 Sacramento \u00b7 hard techno, hard dance, drum and bass"
-    },
     {
       "id": "funcheap-e37d08e6df",
       "title": "\u201cWalnut Creek on Ice\u201d on New Year\u2019s Day 2027 ($25 Skate & Slide)",
@@ -2094,6 +1742,370 @@
       "source": "19hz",
       "cat": "ELECTRONIC",
       "summary": "Mothership \u00b7 San Francisco \u00b7 house, disco"
+    },
+    {
+      "id": "19hz-0f62397835",
+      "title": "2000's Rave",
+      "url": "https://www.etix.com/ticket/p/83871597/2000s-rave-santa-cruz-the-catalyst?partner_id=100&_gl=1%2A1swqdg9%2A_ga%2AMTI4MTI3NDA5OC4xNzkzMzkzMDYz%2A_ga_81NEYGEKWH%2AczE3OTQwNzY3MDQkbzIwMCRnMSR0MTc5NDA3OTM3NiRqNTUkbDAkaDc3Nzk2ODI0NQ..%2A_ga_E195L308Y1%2AczE3OTQwNzY3MDQkbzE4JGcxJHQxNzk0MDc5Mzc2JGo1NSRsMCRoMTM4OTMzOTM1Mw..&_ga=2.200019373.2043452145.1794071640-1281274098.1793393063",
+      "date": "2027-01-15",
+      "time": "(9pm)",
+      "venue": "The Catalyst Club",
+      "city": "Santa Cruz",
+      "tags": [
+        "EDM mashups",
+        "pop EDM"
+      ],
+      "price": "$27+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Catalyst Club \u00b7 Santa Cruz \u00b7 EDM mashups, pop EDM"
+    },
+    {
+      "id": "19hz-77f9f3f915",
+      "title": "After Life: Dark Electronica Experience",
+      "url": "https://www.dnalounge.com/calendar/2027/01-15d.html",
+      "date": "2027-01-15",
+      "time": "(9:30pm-2am)",
+      "venue": "DNA Lounge",
+      "city": "San Francisco",
+      "tags": [
+        "downtempo",
+        "witch house",
+        "midtempo",
+        "darkwave",
+        "industrial",
+        "synthwave"
+      ],
+      "price": "$10 pre / $15 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "DNA Lounge \u00b7 San Francisco \u00b7 downtempo, witch house, midtempo"
+    },
+    {
+      "id": "19hz-9cf362f1ad",
+      "title": "Andrew Bayer: A Light That Guides Weary Travelers Home",
+      "url": "https://www.tixr.com/groups/midwaysf/events/andrew-bayer-a-light-that-guides-weary-travelers-home-206477",
+      "date": "2027-01-15",
+      "time": "(9pm-2am)",
+      "venue": "The Midway Gods and Monsters",
+      "city": "San Francisco",
+      "tags": [
+        "trance",
+        "electro house",
+        "progressive house"
+      ],
+      "price": "$24-35+ | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Midway Gods and Monsters \u00b7 San Francisco \u00b7 trance, electro house, progressive house"
+    },
+    {
+      "id": "19hz-c76b55e38f",
+      "title": "Apres Ski w/ Proppa, Rayskii, Zac Black, Chango",
+      "url": "https://spkeasy.com/event/EVE-6X1TQ5",
+      "date": "2027-01-15",
+      "time": "(9:30pm-1:30am)",
+      "venue": "Mix Downtown",
+      "city": "Sacramento",
+      "tags": [
+        "house",
+        "UK garage",
+        "latin",
+        "bounce",
+        "EDM",
+        "open format"
+      ],
+      "price": "$17-27 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Mix Downtown \u00b7 Sacramento \u00b7 house, UK garage, latin"
+    },
+    {
+      "id": "19hz-e21a5e3bc7",
+      "title": "Artifakts X Parkbreezy X Late Night Radio",
+      "url": "https://ra.co/events/2566998",
+      "date": "2027-01-15",
+      "time": "(9pm-3am)",
+      "venue": "Public Works",
+      "city": "San Francisco",
+      "tags": [
+        "downtempo",
+        "hip-hop",
+        "dubstep",
+        "bass music"
+      ],
+      "price": "$32+ | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Public Works \u00b7 San Francisco \u00b7 downtempo, hip-hop, dubstep"
+    },
+    {
+      "id": "19hz-23ad593fa7",
+      "title": "Black Rave Culture",
+      "url": "https://ra.co/events/2588847",
+      "date": "2027-01-15",
+      "time": "(9:30pm-2am)",
+      "venue": "Audio",
+      "city": "San Francisco",
+      "tags": [
+        "club music",
+        "house",
+        "techno",
+        "footwork",
+        "UK garage",
+        "baile funk"
+      ],
+      "price": "$17 pre | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Audio \u00b7 San Francisco \u00b7 club music, house, techno"
+    },
+    {
+      "id": "19hz-a19be94650",
+      "title": "Digital Heart Break",
+      "url": "https://www.instagram.com/p/DhPcTuBORoq/",
+      "date": "2027-01-15",
+      "time": "(8:30pm-1:30am)",
+      "venue": "Reunion Underground",
+      "city": "Sacramento",
+      "tags": [
+        "melodic dubstep",
+        "color bass",
+        "complextro"
+      ],
+      "price": "",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Reunion Underground \u00b7 Sacramento \u00b7 melodic dubstep, color bass, complextro"
+    },
+    {
+      "id": "19hz-11aef22ea1",
+      "title": "Dor Danino",
+      "url": "https://posh.vip/f/10489b?t=19hz",
+      "date": "2027-01-15",
+      "time": "(9pm-3am)",
+      "venue": "Madarae",
+      "city": "San Francisco",
+      "tags": [
+        "indie dance",
+        "progressive house"
+      ],
+      "price": "$10 b4 11 w rsvp / $14-28 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Madarae \u00b7 San Francisco \u00b7 indie dance, progressive house"
+    },
+    {
+      "id": "19hz-500cc3f15d",
+      "title": "Gothic-Lolita Fashion Ball - Anime Night / Dancing Ghosts: Xander, Chat Noir, Hopeless, Nako",
+      "url": "https://www.facebook.com/events/1629463945536193/",
+      "date": "2027-01-15",
+      "time": "(9:30pm)",
+      "venue": "Cat Club",
+      "city": "San Francisco",
+      "tags": [
+        "darkwave",
+        "synthpop",
+        "industrial",
+        "electro",
+        "goth"
+      ],
+      "price": "$7 b4 10 / $10 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Cat Club \u00b7 San Francisco \u00b7 darkwave, synthpop, industrial"
+    },
+    {
+      "id": "19hz-3dbb318fc9",
+      "title": "Hawthorn Feat. Nate Rioz + Special Guests",
+      "url": "https://www.eventbrite.com/e/hawthorn-feat-nate-rioz-special-guests-tickets-2007907839399",
+      "date": "2027-01-15",
+      "time": "(10pm-2am)",
+      "venue": "Hawthorn",
+      "city": "San Francisco",
+      "tags": [
+        "hip-hop",
+        "top 40",
+        "house",
+        "tech house",
+        "EDM"
+      ],
+      "price": "free w/rsvp b4 11pm / $15 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Hawthorn \u00b7 San Francisco \u00b7 hip-hop, top 40, house"
+    },
+    {
+      "id": "19hz-705ef051ad",
+      "title": "J. Worra + Shiba San",
+      "url": "https://www.tixr.com/groups/1015/events/j-worra-shiba-san-215228",
+      "date": "2027-01-15",
+      "time": "(10pm-2am)",
+      "venue": "1015 Folsom",
+      "city": "San Francisco",
+      "tags": [
+        "tech house"
+      ],
+      "price": "$22-33 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "1015 Folsom \u00b7 San Francisco \u00b7 tech house"
+    },
+    {
+      "id": "19hz-6248d84189",
+      "title": "Jus Dance Feat. Rated R",
+      "url": "https://www.eventbrite.com/e/jus-dance-feat-rated-r-tickets-2007180966302",
+      "date": "2027-01-15",
+      "time": "(10pm-12am)",
+      "venue": "Cardiff Lounge",
+      "city": "Campbell",
+      "tags": [
+        "deep house",
+        "tech house",
+        "disco"
+      ],
+      "price": "free w/rsvp | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Cardiff Lounge \u00b7 Campbell \u00b7 deep house, tech house, disco"
+    },
+    {
+      "id": "19hz-e382808416",
+      "title": "Laura Van Dam, Melevate, Chanse",
+      "url": "https://dice.fm/event/6aee747180664100018c5996",
+      "date": "2027-01-15",
+      "time": "(10pm-4am)",
+      "venue": "Halcyon",
+      "city": "San Francisco",
+      "tags": [
+        "trance",
+        "progressive house"
+      ],
+      "price": "$12 b4 11 / $19-30 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Halcyon \u00b7 San Francisco \u00b7 trance, progressive house"
+    },
+    {
+      "id": "19hz-f3ceaa0d61",
+      "title": "Love T.K.O. Disco Dance Party!",
+      "url": "https://dice.fm/event/6b209f9ed18f6b0001f7faf5",
+      "date": "2027-01-15",
+      "time": "(9pm)",
+      "venue": "The Knockout",
+      "city": "San Francisco",
+      "tags": [
+        "disco",
+        "house",
+        "funk"
+      ],
+      "price": "free | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Knockout \u00b7 San Francisco \u00b7 disco, house, funk"
+    },
+    {
+      "id": "19hz-f93c81935b",
+      "title": "Mike Servito",
+      "url": "https://ra.co/events/2597736",
+      "date": "2027-01-15",
+      "time": "(10pm-4am)",
+      "venue": "F8 1192 Folsom",
+      "city": "San Francisco",
+      "tags": [
+        "techno",
+        "tech house"
+      ],
+      "price": "$15.01 b4 11 / $20 b4 12 / $25 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "F8 1192 Folsom \u00b7 San Francisco \u00b7 techno, tech house"
+    },
+    {
+      "id": "19hz-82635f5019",
+      "title": "Mort Garson - Plantasia + Selected Works : Listen | Envelop SF",
+      "url": "https://www.eventbrite.com/e/mort-garson-plantasia-selected-works-listen-envelop-sf-230pm-tickets-2007041635560",
+      "date": "2027-01-15",
+      "time": "(2:30pm-3:45pm)",
+      "venue": "Envelop At The Midway",
+      "city": "San Francisco",
+      "tags": [
+        "experimental",
+        "ambient"
+      ],
+      "price": "$27.13 | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "Envelop At The Midway \u00b7 San Francisco \u00b7 experimental, ambient"
+    },
+    {
+      "id": "19hz-ae42c68f0d",
+      "title": "Mph",
+      "url": "https://www.axs.com/events/1629410",
+      "date": "2027-01-15",
+      "time": "(8:30pm)",
+      "venue": "The Regency Ballroom",
+      "city": "San Francisco",
+      "tags": [
+        "tech house"
+      ],
+      "price": "$42-60 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Regency Ballroom \u00b7 San Francisco \u00b7 tech house"
+    },
+    {
+      "id": "19hz-db155f5a30",
+      "title": "Smokedope2016 Rave: 999Otham, tommyhil, Mysteriouswolfgyal, lur0mi1",
+      "url": "https://www.instagram.com/unityhardcore/p/DhA8GMHu01M/",
+      "date": "2027-01-15",
+      "time": "(9pm)",
+      "venue": "TBA",
+      "city": "Oakland",
+      "tags": [
+        "hard dance",
+        "hard techno",
+        "electropop",
+        "hyperpop",
+        "club",
+        "tech house"
+      ],
+      "price": "$10 in theme / $15 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "TBA \u00b7 Oakland \u00b7 hard dance, hard techno, electropop"
+    },
+    {
+      "id": "19hz-11616579b0",
+      "title": "STS9",
+      "url": "https://www.ticketmaster.com/event/1C006519D1229AEE",
+      "date": "2027-01-15",
+      "time": "(8pm)",
+      "venue": "The Castro Theatre",
+      "city": "San Francisco",
+      "tags": [
+        "jamtronica"
+      ],
+      "price": "$64-180 | 18+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Castro Theatre \u00b7 San Francisco \u00b7 jamtronica"
+    },
+    {
+      "id": "19hz-8b8c96cf36",
+      "title": "Subculture Vs Kearnage: Karney, Joint Operations Centre, John O'Callaghan, Bryan Kearney, Key4050",
+      "url": "https://tixr.com/e/214806",
+      "date": "2027-01-15",
+      "time": "(9pm-2am)",
+      "venue": "The Midway",
+      "city": "San Francisco",
+      "tags": [
+        "trance"
+      ],
+      "price": "$25-56+ | 21+",
+      "source": "19hz",
+      "cat": "ELECTRONIC",
+      "summary": "The Midway \u00b7 San Francisco \u00b7 trance"
     },
     {
       "id": "funcheap-049ce77a0a",

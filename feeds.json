@@ -1,6 +1,168 @@
 {
-  "updatedAt": "2027-01-02T05:01:50.913522+00:00",
+  "updatedAt": "2027-01-02T13:07:47.960599+00:00",
   "items": [
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "deck": "Article URL: https://42-decks.vercel.app/ Comments URL: https://news.ycombinator.com/item?id=51159201 Points: 3 # Comments: 2",
+      "url": "https://42-decks.vercel.app/",
+      "publishedAt": "2027-01-02T12:08:03+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Click Companion to Satisfy the Mechanical Itch on the Go",
+      "deck": "There\u2019s not much more satisfying than the good ole\u2019 click from a mechanical keyboard. Ever had an itch to bring the keyboard with you? Probably not, but why not just \u2026read\u2026",
+      "url": "https://hackaday.com/2027/01/02/click-companion-to-satisfy-the-mechanical-itch-on-the-go/",
+      "publishedAt": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Q&A: Jane Kim talks insurance, money and people power",
+      "deck": "Jane Kim will regulate California's insurance market starting Jan. 4. She spoke to Mission Local about what she plans to do with this position. Q&A: Jane Kim talks\u2026",
+      "url": "https://missionlocal.org/2027/01/jane-kim-california-insurance-commissioner-interview/",
+      "publishedAt": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "cat": "SF",
+      "tag": "SAN FRANCISCO",
+      "source": "Mission Local",
+      "title": "Coolbean",
+      "deck": "On 22nd and Mission Streets. Photo by Alexis H. Coolbean",
+      "url": "https://missionlocal.org/2027/01/coolbean/",
+      "publishedAt": "2027-01-02T12:00:00+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "deck": "Article URL: https://data.pewdiepie.com/ Comments URL: https://news.ycombinator.com/item?id=51159124 Points: 64 # Comments: 33",
+      "url": "https://data.pewdiepie.com/",
+      "publishedAt": "2027-01-02T11:58:16+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "deck": "Article URL: https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/ Comments URL: https://news.ycombinator.com/item?id=51159069\u2026",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "publishedAt": "2027-01-02T11:48:35+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "TAG Heuer celebrates 56 of F1\u2019s 77 world titles with Heroes of Speed theme",
+      "deck": "TAG Heuer has opened 2027 with a new theme, Heroes of Speed while also making a rather large claim about its place in Formula 1 history. Of the 77 F1 world championships\u2026",
+      "url": "https://www.motorsport.com/f1/news/tag-heuer-celebrates-56-of-f1s-77-world-titles-with-heroes-of-speed-theme/10885974/",
+      "publishedAt": "2027-01-02T11:08:40+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "Valtteri Bottas: Cadillac reliability failures cost me 50% of the season",
+      "deck": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more\u2026",
+      "url": "https://www.motorsport.com/f1/news/valtteri-bottas-cadillac-reliability-failures-cost-me-50-of-the-season-/10885969/",
+      "publishedAt": "2027-01-02T11:00:16+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Autosport",
+      "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+      "deck": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more\u2026",
+      "url": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/",
+      "publishedAt": "2027-01-02T11:00:11+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Commanders play up or down to the level of their opponent like no other NFL team",
+      "deck": "The Commanders have beaten the 11-5 Bengals, 10-5 Vikings, 10-5 Seahawks, and 8-6-1 Giants, and lost to the 3-12 Titans, 4-11 Falcons, 4-11 Eagles, 4-11 Colts, and 5-10\u2026",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/commanders-play-up-or-down-to-the-level-of-their-opponent-like-no-other-nfl-team",
+      "publishedAt": "2027-01-02T10:16:58+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "Motorsport",
+      "title": "F1 2026 recap: Stronger Ferrari showing ends in classic Maranello maelstrom",
+      "deck": "Innovative but flawed, is one way of summing up Ferrari's 2026 Formula 1 season. The past campaign was a crucial one for the Scuderia to demonstrate tangible progress under\u2026",
+      "url": "https://www.motorsport.com/f1/news/f1-2026-recap-stronger-ferrari-showing-ends-in-classic-maranello-maelstrom/10885928/",
+      "publishedAt": "2027-01-02T09:35:00+00:00"
+    },
+    {
+      "cat": "NFL",
+      "tag": "NFL",
+      "source": "ProFootballTalk",
+      "title": "Patrick Mahomes set to surpass Peyton Manning for most passing yards in first 10 years",
+      "deck": "Counting the playoffs, Mahomes has 45,499 passing yards in his 10-year career. Manning had 45,524 yards in his first 10 years.",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/patrick-mahomes-set-to-surpass-peyton-manning-for-most-passing-yards-in-first-10-years",
+      "publishedAt": "2027-01-02T09:11:26+00:00"
+    },
+    {
+      "cat": "F1",
+      "tag": "FORMULA 1",
+      "source": "The Race",
+      "title": "How McLaren lost Lewis Hamilton",
+      "deck": "It felt improbable that Lewis Hamilton would win only one title with a McLaren team that had guided his career. Yet his Mercedes move may be F1's most inspired",
+      "url": "https://www.the-race.com/formula-1/how-mclaren-lost-lewis-hamilton/",
+      "publishedAt": "2027-01-02T09:08:52+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Open Source DIY Smart Candle",
+      "deck": "There is no shortage of LED candle options, but what if you want to control one via your Home Assistant? [Localized Tech] set out to solve this problem. [Localized Tech]\u2026",
+      "url": "https://hackaday.com/2027/01/02/open-source-diy-smart-candle/",
+      "publishedAt": "2027-01-02T09:00:59+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "deck": "Article URL: https://font.subf.dev/?v=8 Comments URL: https://news.ycombinator.com/item?id=51157653 Points: 126 # Comments: 39",
+      "url": "https://font.subf.dev/?v=8",
+      "publishedAt": "2027-01-02T08:15:53+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "HARDWARE",
+      "source": "Hackaday",
+      "title": "Eight Bits, Eight CPUs, One Mini-Mainframe",
+      "deck": "Back in the day, mainframes were, generally speaking, huge, expensive, mutli-user machines that took up whole server rooms. There\u2019d be a processor in one cabinet, storage in\u2026",
+      "url": "https://hackaday.com/2027/01/01/eight-bits-eight-cpus-one-mini-mainframe/",
+      "publishedAt": "2027-01-02T06:00:28+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "deck": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 393 # Comments: 149",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "publishedAt": "2027-01-02T05:49:21+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "deck": "Article URL: https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf Comments URL: https://news.ycombinator.com/item?id=51156396 Points: 54 # Comments:\u2026",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "publishedAt": "2027-01-02T04:43:15+00:00"
+    },
     {
       "cat": "NFL",
       "tag": "NFL",
@@ -15,7 +177,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "StarCraft Ghost Full Game Restored (Mostly)",
-      "deck": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 5 # Comments: 1",
+      "deck": "Article URL: https://ghost.hack.build Comments URL: https://news.ycombinator.com/item?id=51156201 Points: 214 # Comments: 76",
       "url": "https://ghost.hack.build",
       "publishedAt": "2027-01-02T04:13:42+00:00"
     },
@@ -42,7 +204,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Stewart Brand has died",
-      "deck": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 183 #\u2026",
+      "deck": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ http://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.ht... Comments URL:\u2026",
       "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
       "publishedAt": "2027-01-02T02:42:33+00:00"
     },
@@ -51,7 +213,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
-      "deck": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 173 # Comments: 83",
+      "deck": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 356 # Comments: 188",
       "url": "https://www.petervijeh.com/projects/iran-strike",
       "publishedAt": "2027-01-02T01:59:26+00:00"
     },
@@ -69,7 +231,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "2026 in LLMs: The year of tools in a loop",
-      "deck": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 112 # Comments: 45",
+      "deck": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 313 # Comments: 157",
       "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
       "publishedAt": "2027-01-02T01:14:47+00:00"
     },
@@ -90,15 +252,6 @@
       "deck": "Sharing a Ferrari garage with a seven-time world champion was always going to test even the calmest partnership. After a bruising second season alongside Lewis Hamilton,\u2026",
       "url": "https://www.motorsport.com/f1/news/charles-leclerc-opens-up-on-racing-childhood-hero-lewis-hamilton-and-why-support-ferrari-first-matt/10885865/",
       "publishedAt": "2027-01-02T01:00:02+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "OpenAudible has been discontinued",
-      "deck": "Article URL: https://openaudible.org/ Comments URL: https://news.ycombinator.com/item?id=51154626 Points: 58 # Comments: 28",
-      "url": "https://openaudible.org/",
-      "publishedAt": "2027-01-02T00:52:42+00:00"
     },
     {
       "cat": "MUSIC",
@@ -126,15 +279,6 @@
       "deck": "Do you like soldering piles of through hole components? Do you scoff at using modern microcontrollers for every project? Do you like LEDs? If you answered yes to any of\u2026",
       "url": "https://hackaday.com/2027/01/01/old-school-no-code-animated-led-sign/",
       "publishedAt": "2027-01-02T00:00:21+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Outperforming Rust's HashMap with 300 Lines of C",
-      "deck": "Article URL: https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/ Comments URL: https://news.ycombinator.com/item?id=51153896 Points: 50 # Comments: 24",
-      "url": "https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/",
-      "publishedAt": "2027-01-01T23:40:58+00:00"
     },
     {
       "cat": "NFL",
@@ -173,15 +317,6 @@
       "publishedAt": "2027-01-01T22:18:02+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Weirdstuff Warehouse Reopens",
-      "deck": "Article URL: https://weirdstuff.com/ Comments URL: https://news.ycombinator.com/item?id=51152947 Points: 64 # Comments: 20",
-      "url": "https://weirdstuff.com/",
-      "publishedAt": "2027-01-01T22:17:40+00:00"
-    },
-    {
       "cat": "NFL",
       "tag": "NFL",
       "source": "ProFootballTalk",
@@ -212,28 +347,19 @@
       "cat": "NFL",
       "tag": "NFL",
       "source": "ProFootballTalk",
-      "title": "Giants place J.J. McCarthy on injured reserve",
-      "deck": "The Giants are going to have to go on an extended playoff run in order for J.J.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-place-j-j-mccarthy-on-injured-reserve",
-      "publishedAt": "2027-01-01T21:56:41+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
-      "title": "Raiders place CB Taron Johnson on injured reserve",
-      "deck": "The Raiders will not have one of their veteran defensive players for the rest of the season.",
-      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/raiders-place-cb-taron-johnson-on-injured-reserve",
-      "publishedAt": "2027-01-01T21:55:00+00:00"
-    },
-    {
-      "cat": "NFL",
-      "tag": "NFL",
-      "source": "ProFootballTalk",
       "title": "James Pearce goes unclaimed on waivers",
       "deck": "James Pearce is now a free agent.",
       "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/james-pearce-goes-unclaimed-on-waivers",
       "publishedAt": "2027-01-01T21:50:46+00:00"
+    },
+    {
+      "cat": "TECH",
+      "tag": "TECH",
+      "source": "Hacker News",
+      "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+      "deck": "Article URL: https://spacexsi.com/legal/terms-of-service Comments URL: https://news.ycombinator.com/item?id=51152617 Points: 228 # Comments: 41",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "publishedAt": "2027-01-01T21:44:14+00:00"
     },
     {
       "cat": "MUSIC",
@@ -264,15 +390,6 @@
     },
     {
       "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Helios (YC F26) Is Hiring a Founding Engineer in Boston",
-      "deck": "Article URL: https://www.heliosinc.ai/engineer Comments URL: https://news.ycombinator.com/item?id=51152127 Points: 0 # Comments: 0",
-      "url": "https://www.heliosinc.ai/engineer",
-      "publishedAt": "2027-01-01T21:00:50+00:00"
-    },
-    {
-      "cat": "TECH",
       "tag": "HARDWARE",
       "source": "Hackaday",
       "title": "HENON \u2013 A CubeSat In Harm\u2019s Way",
@@ -294,7 +411,7 @@
       "tag": "TECH",
       "source": "Hacker News",
       "title": "Detecting speech without AI in just 18 KiB of C",
-      "deck": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 180 # Comments: 31",
+      "deck": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 257 # Comments: 47",
       "url": "https://arxiv.org/abs/2612.49265",
       "publishedAt": "2027-01-01T20:54:03+00:00"
     },
@@ -333,15 +450,6 @@
       "deck": "",
       "url": "https://stereogum.com/2688324/the-smile-are-working-on-a-new-album/news/",
       "publishedAt": "2027-01-01T18:52:01+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "Tell HN: Travis CI shutting down by July 2027",
-      "deck": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team\u2026",
-      "url": "https://news.ycombinator.com/item?id=51150413",
-      "publishedAt": "2027-01-01T18:48:35+00:00"
     },
     {
       "cat": "F1",
@@ -389,15 +497,6 @@
       "publishedAt": "2027-01-01T17:52:42+00:00"
     },
     {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "TRELLIS.3",
-      "deck": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 740 # Comments: 243",
-      "url": "https://microsoft.github.io/TRELLIS.3/",
-      "publishedAt": "2027-01-01T17:06:58+00:00"
-    },
-    {
       "cat": "F1",
       "tag": "FORMULA 1",
       "source": "Motorsport",
@@ -405,15 +504,6 @@
       "deck": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who\u2026",
       "url": "https://www.motorsport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885888/",
       "publishedAt": "2027-01-01T16:59:59+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "TECH",
-      "source": "Hacker News",
-      "title": "The Kernel is Optional: Running wi-fi drivers in userspace [video]",
-      "deck": "Article URL: https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace Comments URL: https://news.ycombinator.com/item?id=51148809 Points:\u2026",
-      "url": "https://media.ccc.de/v/40c3-2663-the-kernel-is-optional-running-wi-fi-drivers-in-userspace",
-      "publishedAt": "2027-01-01T16:58:18+00:00"
     },
     {
       "cat": "MUSIC",
@@ -432,15 +522,6 @@
       "deck": "",
       "url": "https://stereogum.com/2687436/the-who-are-making-a-new-album/news/",
       "publishedAt": "2027-01-01T15:29:27+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "This Week In Security: Anacron Backdoor, Ansible Galaxy Breach, German Root Shells, MrBeast Spies",
-      "deck": "2026 was \u201ckind of a lot\u201d when it comes to security, but, don\u2019t worry: there\u2019s no indication that 2027 will be any better, so, buckle up I guess? In the \u2026read more",
-      "url": "https://hackaday.com/2027/01/01/this-week-in-security-anacron-backdoor-ansible-galaxy-breach-german-root-shells-mrbeast-spies/",
-      "publishedAt": "2027-01-01T15:00:59+00:00"
     },
     {
       "cat": "F1",
@@ -468,15 +549,6 @@
       "deck": "New reviews of Dewey Crumpler at MoAD and Sarah Sze at SF MOMA. Don't miss two excellent shows closing soon at the Asian Art Museum. What\u2019s on now at San Francisco museums,\u2026",
       "url": "https://missionlocal.org/2027/01/whats-on-now-at-san-francisco-museums-january-2027/",
       "publishedAt": "2027-01-01T14:30:13+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "Nanopositioner Precisely Slides to the Right, Slides to the Left",
-      "deck": "[Edwin En-Te Hwu] and collaborators noticed the growing applications that require devices with nanoscale resolution and long working distances, so they made a 3D printable,\u2026",
-      "url": "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
-      "publishedAt": "2027-01-01T12:00:55+00:00"
     },
     {
       "cat": "SF",
@@ -522,15 +594,6 @@
       "deck": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 \u2013 something he spoke openly about in an\u2026",
       "url": "https://www.motorsport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885790/",
       "publishedAt": "2027-01-01T09:08:35+00:00"
-    },
-    {
-      "cat": "TECH",
-      "tag": "HARDWARE",
-      "source": "Hackaday",
-      "title": "Blendy, CAD for Android",
-      "deck": "Running CAD on Android is one of those things that you don\u2019t often do, and doesn\u2019t sound entirely sane. However sometimes it\u2019s very handy, which is where [Filip Polasik]\u2019s\u2026",
-      "url": "https://hackaday.com/2027/01/01/blendy-cad-for-android/",
-      "publishedAt": "2027-01-01T09:00:28+00:00"
     },
     {
       "cat": "F1",
@@ -702,33 +765,6 @@
       "deck": "Four-time Formula 1 champion Max Verstappen has revealed that racing on the Nordschleife helped keep him in F1 during the opening months of 2026. Verstappen made the\u2026",
       "url": "https://www.motorsport.com/f1/news/max-verstappen-reveals-what-stopped-him-from-f1-exit-in-2026/10885739/",
       "publishedAt": "2026-12-31T14:00:04+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "F1 power units in 2026: The striking differences between manufacturers",
-      "deck": "Only three drivers made it through the first season under Formula 1's new power unit regulations without exceeding their allocation of power unit components, as every other\u2026",
-      "url": "https://www.motorsport.com/f1/news/f1-power-units-in-2026-the-striking-differences-between-manufacturers/10885711/",
-      "publishedAt": "2026-12-31T13:30:05+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "Isack Hadjar reveals the lucky charm that never leaves his pre-race routine",
-      "deck": "Red Bull Formula 1 driver Isack Hadjar never goes racing without a lucky charm he has owned since he was five, and it always has to sit in the same spot. The French-Algerian\u2026",
-      "url": "https://www.motorsport.com/f1/news/isack-hadjar-reveals-the-lucky-charm-that-never-leaves-his-pre-race-routine/10885737/",
-      "publishedAt": "2026-12-31T13:00:03+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "Motorsport",
-      "title": "LEGO\u2019s new F1 collector\u2019s pack puts the whole 2026 grid in one box",
-      "deck": "LEGO has announced a new Speed Champions F1 Collector\u2019s Pack, which features every car and every driver from the 2026 Formula 1 grid. The LEGO Speed Champions F1 Collector\u2019s\u2026",
-      "url": "https://www.motorsport.com/f1/news/legos-new-f1-collectors-pack-puts-the-whole-2026-grid-in-one-box/10885734/",
-      "publishedAt": "2026-12-31T12:24:35+00:00"
     },
     {
       "cat": "F1",
@@ -1191,15 +1227,6 @@
     },
     {
       "cat": "SF",
-      "tag": "SAN FRANCISCO",
-      "source": "Mission Local",
-      "title": "Autopsy: Bullet that killed Olivia Kim Quinn traveled \u2018left to right\u2019",
-      "deck": "No charges yet filed following fatal Dec. 11 encounter between Lowell High educator, off-duty CBP officer Autopsy: Bullet that killed Olivia Kim Quinn traveled \u2018left to right\u2019",
-      "url": "https://missionlocal.org/2026/12/olivia-kim-quinn-autopsy/",
-      "publishedAt": "2026-12-29T02:48:43+00:00"
-    },
-    {
-      "cat": "SF",
       "tag": "BAY AREA",
       "source": "SFGATE",
       "title": "Storm winds blow train cars off Northern California bridge",
@@ -1215,15 +1242,6 @@
       "deck": "For the organizers of \u00bfPorQu\u00e9No?, a long-held plan to throw their festival by the sea is about to become reality.",
       "url": "https://edm.com/events/tulum-porqueno-festival-2027/",
       "publishedAt": "2026-12-29T00:09:55+00:00"
-    },
-    {
-      "cat": "SF",
-      "tag": "SAN FRANCISCO",
-      "source": "Mission Local",
-      "title": "Free S.F. Muni rides on New Year\u2019s Eve",
-      "deck": "SFMTA will also run extra buses and trains to handle expected crowds. Fares are free from 8 p.m. Thursday to 5 a.m. Friday. Free S.F. Muni rides on New Year\u2019s Eve",
-      "url": "https://missionlocal.org/2026/12/free-s-f-muni-rides-on-new-years-eve/",
-      "publishedAt": "2026-12-28T23:42:31+00:00"
     },
     {
       "cat": "MUSIC",
@@ -1332,24 +1350,6 @@
       "deck": "In the build-up to the sweeping changes to the technical regulations, both on the chassis and power unit sides, there were two major concerns in the Formula 1 paddock.\u2026",
       "url": "https://www.autosport.com/f1/news/fia-pleased-with-one-aspect-of-f1-2026-regulations/10885112/",
       "publishedAt": "2026-12-27T09:54:44+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "The Race",
-      "title": "What's really behind Haas's multi-million dollar F1 problem",
-      "deck": "Haas had a big issue trusting its two F1 cars would behave the same. That was characterised as a parts inconsistency problem, but there was far more to it",
-      "url": "https://www.the-race.com/formula-1/whats-really-behind-haass-multi-million-dollar-f1-problem/",
-      "publishedAt": "2026-12-27T08:58:23+00:00"
-    },
-    {
-      "cat": "F1",
-      "tag": "FORMULA 1",
-      "source": "The Race",
-      "title": "Farewell 1000cc: How MotoGP's greatest bikes were spoiled",
-      "deck": "MotoGP peaked in its 1000cc era - then aero, ride-height devices and overwhelmed tyres intervened",
-      "url": "https://www.the-race.com/motogp/farewell-1000cc-how-motogps-greatest-bikes-were-spoiled/",
-      "publishedAt": "2026-12-27T06:09:35+00:00"
     }
   ]
 }
